@@ -1,0 +1,534 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "Deschutes_River_Conservancy"
+    },
+    {
+      "id": "Forage_Information_System"
+    },
+    {
+      "id": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "id": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Stevens_Water"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "AgAID_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Stevens_Water"
+    }
+  ]
+}

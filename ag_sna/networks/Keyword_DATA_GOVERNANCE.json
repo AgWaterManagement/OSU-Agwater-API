@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "id": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "id": "Oregon_Department_of_Energy"
+    },
+    {
+      "id": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "id": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "id": "Portland_Environmental_Services"
+    },
+    {
+      "id": "Veterinary_Medical_Examining_Board"
+    }
+  ],
+  "links": [
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Portland_Environmental_Services",
+      "target": "Veterinary_Medical_Examining_Board"
+    }
+  ]
+}

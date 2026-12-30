@@ -1,0 +1,4662 @@
+{
+  "nodes": [
+    {
+      "id": "Adelante_Mujeres"
+    },
+    {
+      "id": "American_Red_Cross"
+    },
+    {
+      "id": "Autism_Society_of_Oregon"
+    },
+    {
+      "id": "Beef_Northwest"
+    },
+    {
+      "id": "Beef_Northwest_Feeders"
+    },
+    {
+      "id": "CareOregon"
+    },
+    {
+      "id": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "id": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility"
+    },
+    {
+      "id": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "id": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "id": "Columbia_Riverkeeper"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "id": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "id": "Global_Electronics_Council"
+    },
+    {
+      "id": "Gordon_Food_Service_Store"
+    },
+    {
+      "id": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "id": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "id": "Learning_Gardens_Laboratory"
+    },
+    {
+      "id": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "National_Audubon_Society"
+    },
+    {
+      "id": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "id": "Natural_Plant_Products"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "id": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Ocean_Outcomes"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Coast_Community_Action"
+    },
+    {
+      "id": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "id": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "id": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "id": "Oregon_Rural_Action"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Organic_Materials_Review_Institute"
+    },
+    {
+      "id": "Redmond_Wastewater_Division"
+    },
+    {
+      "id": "The_Environmental_Center"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "id": "Verde_PDX"
+    },
+    {
+      "id": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "id": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "id": "Western_Environmental_Law_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "Adelante_Mujeres",
+      "target": "American_Red_Cross"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Autism_Society_of_Oregon"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Beef_Northwest"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Beef_Northwest_Feeders"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "CareOregon"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Autism_Society_of_Oregon"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Beef_Northwest"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Beef_Northwest_Feeders"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "CareOregon"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Beef_Northwest"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Beef_Northwest_Feeders"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "CareOregon"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Autism_Society_of_Oregon",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Beef_Northwest_Feeders"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "CareOregon"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "CareOregon"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "CareOregon",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "CareOregon",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "CareOregon",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "CareOregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "CareOregon",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "CareOregon",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "CareOregon",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "CareOregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "CareOregon",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "CareOregon",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "CareOregon",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Global_Electronics_Council"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Gordon_Food_Service_Store"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Global_Electronics_Council",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Habitat_for_Humanity_West_Tuality"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Gordon_Food_Service_Store",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Habitat_for_Humanity_West_Tuality",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "National_Network_of_Abortion_Funds"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "National_Network_of_Abortion_Funds",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "North_Coffee_Lake_Wetlands_Natural_Area"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Northwest_Mothers_Milk_Bank"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "North_Coffee_Lake_Wetlands_Natural_Area",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Northwest_Mothers_Milk_Bank",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Coast_Community_Action"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Oregon_Coast_Community_Action",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Rural_Action"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Rural_Action",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Rural_Action",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Rural_Action",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Oregon_Rural_Action",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_Rural_Action",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Rural_Action",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Rural_Action",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Rural_Action",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Rural_Action",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Oregon_Rural_Action",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Oregon_Rural_Action",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Oregon_Rural_Action",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Verde_PDX",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Verde_PDX",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Verde_PDX",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Veterinary_Medical_Examining_Board",
+      "target": "West_Tuality_Habitat_for_Humanity"
+    },
+    {
+      "source": "Veterinary_Medical_Examining_Board",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "West_Tuality_Habitat_for_Humanity",
+      "target": "Western_Environmental_Law_Center"
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "nodes": [
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Forests_Forever"
+    },
+    {
+      "id": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "id": "New_Buildings_Institute"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "id": "Oregon_Department_of_Energy"
+    },
+    {
+      "id": "Oregon_Department_of_Forestry"
+    },
+    {
+      "id": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "id": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "id": "Oregon_Forests_Forever"
+    },
+    {
+      "id": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "id": "Roseburg_Forest_Products"
+    },
+    {
+      "id": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "id": "The_Oregon_Biodiversity_Information_Center's"
+    }
+  ],
+  "links": [
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Roseburg_Forest_Products",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Roseburg_Forest_Products",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    }
+  ]
+}

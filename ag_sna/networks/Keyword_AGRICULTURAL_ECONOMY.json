@@ -1,0 +1,6111 @@
+{
+  "nodes": [
+    {
+      "id": "1000_Friends_of_Oregon"
+    },
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "Central_Oregon_Landwatch"
+    },
+    {
+      "id": "Deschutes_River_Conservancy"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Family_Farm_Alliance"
+    },
+    {
+      "id": "Friends_of_Family_Farmers"
+    },
+    {
+      "id": "Gorge_Grown_Food_Network"
+    },
+    {
+      "id": "Grande_Ronde_Model_Watershed"
+    },
+    {
+      "id": "Grande_Ronde_Model_Watershed_Foundation"
+    },
+    {
+      "id": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "id": "High_Desert_Partnership"
+    },
+    {
+      "id": "Klamath_Water_Users_Association"
+    },
+    {
+      "id": "Linn_County_Farm_Bureau"
+    },
+    {
+      "id": "Malheur_Watershed_Council"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "id": "National_Farm_to_School_Network"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Farm_to_School"
+    },
+    {
+      "id": "Oregon_Food_to_School"
+    },
+    {
+      "id": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "id": "Oregon_Seed_Association"
+    },
+    {
+      "id": "Oregon_Seed_Council"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Taste"
+    },
+    {
+      "id": "Oregon_Wheat"
+    },
+    {
+      "id": "Oregon_Wheat_Commission"
+    },
+    {
+      "id": "Oregon_Wheat_Foundation"
+    },
+    {
+      "id": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "SCBGP"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "id": "The_Freshwater_Trust"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "The_Oregon_Seed_Association"
+    },
+    {
+      "id": "The_Oregon_Seed_Council"
+    },
+    {
+      "id": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Western_Rivers_Conservancy"
+    }
+  ],
+  "links": [
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "4-H_Deschutes_County"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Central_Oregon_Landwatch"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Grande_Ronde_Model_Watershed"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Grande_Ronde_Model_Watershed_Foundation"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "SCBGP"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Central_Oregon_Landwatch"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Grande_Ronde_Model_Watershed"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Grande_Ronde_Model_Watershed_Foundation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Grande_Ronde_Model_Watershed"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Grande_Ronde_Model_Watershed_Foundation"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Grande_Ronde_Model_Watershed"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Grande_Ronde_Model_Watershed_Foundation"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Grande_Ronde_Model_Watershed"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Grande_Ronde_Model_Watershed_Foundation"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Grande_Ronde_Model_Watershed"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Grande_Ronde_Model_Watershed_Foundation"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Grande_Ronde_Model_Watershed"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Grande_Ronde_Model_Watershed_Foundation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Grande_Ronde_Model_Watershed"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Grande_Ronde_Model_Watershed_Foundation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Grande_Ronde_Model_Watershed"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Grande_Ronde_Model_Watershed_Foundation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Grande_Ronde_Model_Watershed"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Grande_Ronde_Model_Watershed_Foundation"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Grande_Ronde_Model_Watershed_Foundation"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Grande_Ronde_Model_Watershed_Foundation",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "SCBGP"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "SCBGP"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "The_Oregon_Seed_Council",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "The_Oregon_Seed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Oregon_Seed_Council",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Western_Rivers_Conservancy"
+    }
+  ]
+}

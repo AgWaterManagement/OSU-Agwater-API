@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "Our_Streets"
+    },
+    {
+      "id": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "id": "Stone_Coat_Countertops"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Stone_Coat_Countertops"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "Stone_Coat_Countertops"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Stone_Coat_Countertops"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Stone_Coat_Countertops",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Stone_Coat_Countertops",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    }
+  ]
+}

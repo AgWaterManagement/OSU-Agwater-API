@@ -1,0 +1,259 @@
+{
+  "nodes": [
+    {
+      "id": "Confederated_Tribes_of_Warm_Springs"
+    },
+    {
+      "id": "Coos_Watershed_Association"
+    },
+    {
+      "id": "Geo-Logic_Associates_Inc"
+    },
+    {
+      "id": "Hoyt_Arboretum"
+    },
+    {
+      "id": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "id": "Ocean_Outcomes"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Oregon_Forests_Forever"
+    },
+    {
+      "id": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "id": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "id": "Simnasho_Longhouse"
+    }
+  ],
+  "links": [
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Coos_Watershed_Association"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Geo-Logic_Associates_Inc"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Coos_Watershed_Association",
+      "target": "Geo-Logic_Associates_Inc"
+    },
+    {
+      "source": "Coos_Watershed_Association",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Coos_Watershed_Association",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Coos_Watershed_Association",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Coos_Watershed_Association",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Coos_Watershed_Association",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Coos_Watershed_Association",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Coos_Watershed_Association",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Coos_Watershed_Association",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Geo-Logic_Associates_Inc",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Geo-Logic_Associates_Inc",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Geo-Logic_Associates_Inc",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Geo-Logic_Associates_Inc",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Geo-Logic_Associates_Inc",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Geo-Logic_Associates_Inc",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Geo-Logic_Associates_Inc",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Geo-Logic_Associates_Inc",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Simnasho_Longhouse"
+    }
+  ]
+}

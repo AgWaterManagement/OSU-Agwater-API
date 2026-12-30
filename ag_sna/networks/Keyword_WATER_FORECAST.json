@@ -1,0 +1,306 @@
+{
+  "nodes": [
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "id": "Deschutes_River_Conservancy"
+    },
+    {
+      "id": "Family_Farm_Alliance"
+    },
+    {
+      "id": "Klamath_Water_Users_Association"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Owyhee_Irrigation_District"
+    },
+    {
+      "id": "The_Freshwater_Trust"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "id": "Wildwood_Recreation_Site"
+    }
+  ],
+  "links": [
+    {
+      "source": "AgAID_Institute",
+      "target": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Owyhee_Irrigation_District",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Owyhee_Irrigation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Owyhee_Irrigation_District",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Owyhee_Irrigation_District",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "Wildwood_Recreation_Site"
+    }
+  ]
+}

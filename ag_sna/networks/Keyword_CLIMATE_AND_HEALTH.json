@@ -1,0 +1,601 @@
+{
+  "nodes": [
+    {
+      "id": "Cascadia_Wildlands"
+    },
+    {
+      "id": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "id": "Columbia_Riverkeeper"
+    },
+    {
+      "id": "Earth_Advantage"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "id": "New_Buildings_Institute"
+    },
+    {
+      "id": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "id": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Our_Children's_Trust"
+    },
+    {
+      "id": "Portland_Environmental_Services"
+    },
+    {
+      "id": "Trees_For_Life_Oregon"
+    },
+    {
+      "id": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "id": "Western_Environmental_Law_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Cascadia_Wildlands",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Department_of_Environmental_Quality"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Oregon_Department_of_Environmental_Quality",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Portland_Environmental_Services",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Portland_Environmental_Services",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Portland_Environmental_Services",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Trees_For_Life_Oregon",
+      "target": "Veterinary_Medical_Examining_Board"
+    },
+    {
+      "source": "Trees_For_Life_Oregon",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Veterinary_Medical_Examining_Board",
+      "target": "Western_Environmental_Law_Center"
+    }
+  ]
+}

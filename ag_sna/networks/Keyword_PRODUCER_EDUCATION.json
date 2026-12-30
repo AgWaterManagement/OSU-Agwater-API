@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "Friends_of_Family_Farmers"
+    },
+    {
+      "id": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "id": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "id": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "id": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "id": "Oregon_Pasture_Network_(OPN)"
+    }
+  ],
+  "links": [
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    }
+  ]
+}

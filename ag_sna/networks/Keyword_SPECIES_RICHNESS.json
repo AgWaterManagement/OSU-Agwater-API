@@ -1,0 +1,412 @@
+{
+  "nodes": [
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "id": "Friends_of_The_East_Fork_Lewis_River"
+    },
+    {
+      "id": "Friends_of_Vancouver_Lake"
+    },
+    {
+      "id": "Johnson_Creek_Watershed_Council"
+    },
+    {
+      "id": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "id": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "id": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "id": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "US_Geological_Survey"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Friends_of_The_East_Fork_Lewis_River"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Friends_of_Vancouver_Lake"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Johnson_Creek_Watershed_Council"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Friends_of_The_East_Fork_Lewis_River"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Friends_of_Vancouver_Lake"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Johnson_Creek_Watershed_Council"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Friends_of_The_East_Fork_Lewis_River",
+      "target": "Friends_of_Vancouver_Lake"
+    },
+    {
+      "source": "Friends_of_The_East_Fork_Lewis_River",
+      "target": "Johnson_Creek_Watershed_Council"
+    },
+    {
+      "source": "Friends_of_The_East_Fork_Lewis_River",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Friends_of_The_East_Fork_Lewis_River",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Friends_of_The_East_Fork_Lewis_River",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Friends_of_The_East_Fork_Lewis_River",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Friends_of_The_East_Fork_Lewis_River",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Friends_of_The_East_Fork_Lewis_River",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Friends_of_The_East_Fork_Lewis_River",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Friends_of_The_East_Fork_Lewis_River",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Friends_of_The_East_Fork_Lewis_River",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Friends_of_Vancouver_Lake",
+      "target": "Johnson_Creek_Watershed_Council"
+    },
+    {
+      "source": "Friends_of_Vancouver_Lake",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Friends_of_Vancouver_Lake",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Friends_of_Vancouver_Lake",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Friends_of_Vancouver_Lake",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Friends_of_Vancouver_Lake",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Friends_of_Vancouver_Lake",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Friends_of_Vancouver_Lake",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Friends_of_Vancouver_Lake",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Friends_of_Vancouver_Lake",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "Xerces_Society"
+    }
+  ]
+}

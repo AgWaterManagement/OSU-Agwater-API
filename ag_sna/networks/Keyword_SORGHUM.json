@@ -1,0 +1,3409 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "Agricultural_Research_Foundation"
+    },
+    {
+      "id": "Benton_County_Farm_Bureau"
+    },
+    {
+      "id": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "id": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "id": "Community_Garden_Club_of_Camas_Washougal_Washington"
+    },
+    {
+      "id": "Family_Farm_Alliance"
+    },
+    {
+      "id": "Forage_Information_System"
+    },
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "Gem_State_Seed"
+    },
+    {
+      "id": "Grange_Co-op"
+    },
+    {
+      "id": "Institute_for_Applied_Ecology"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Northwest_Agricultural_Services"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Seed_Association"
+    },
+    {
+      "id": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "id": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "id": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "id": "River_Refuge_Seed_Company"
+    },
+    {
+      "id": "River_Refuge_Seed_llc"
+    },
+    {
+      "id": "SCBGP"
+    },
+    {
+      "id": "The_Oregon_Seed_Association"
+    },
+    {
+      "id": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Agricultural_Research_Foundation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Community_Garden_Club_of_Camas_Washougal_Washington"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Gem_State_Seed"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Institute_for_Applied_Ecology"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Community_Garden_Club_of_Camas_Washougal_Washington"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Gem_State_Seed"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Institute_for_Applied_Ecology"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Community_Garden_Club_of_Camas_Washougal_Washington"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Gem_State_Seed"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Institute_for_Applied_Ecology"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Community_Garden_Club_of_Camas_Washougal_Washington"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Gem_State_Seed"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Institute_for_Applied_Ecology"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Community_Garden_Club_of_Camas_Washougal_Washington"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Gem_State_Seed"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Institute_for_Applied_Ecology"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Gem_State_Seed"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Institute_for_Applied_Ecology"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Gem_State_Seed"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Institute_for_Applied_Ecology"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Gem_State_Seed"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Institute_for_Applied_Ecology"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Gem_State_Seed"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Institute_for_Applied_Ecology"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Institute_for_Applied_Ecology"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Gem_State_Seed",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Institute_for_Applied_Ecology"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Institute_for_Applied_Ecology",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Northwest_Agricultural_Services"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Northwest_Agricultural_Services",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Seed_Certification_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Seed_Certification_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pacific_Northwest_Invasive_Plant_Council"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pacific_Northwest_Invasive_Plant_Council",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Pacific_Northwest_Invasive_Plant_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Pacific_Northwest_Invasive_Plant_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Pacific_Northwest_Invasive_Plant_Council",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Pacific_Northwest_Invasive_Plant_Council",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Pacific_Northwest_Invasive_Plant_Council",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Pacific_Northwest_Invasive_Plant_Council",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Pacific_Northwest_Invasive_Plant_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Pacific_Northwest_Invasive_Plant_Council",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Pacific_Northwest_Invasive_Plant_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pacific_Northwest_Invasive_Plant_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Pacific_Northwest_Invasive_Plant_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Pacific_Northwest_Invasive_Plant_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Portland_Food_Forest_Initiative"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Portland_Food_Forest_Initiative",
+      "target": "River_Refuge_Seed_Company"
+    },
+    {
+      "source": "Portland_Food_Forest_Initiative",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "Portland_Food_Forest_Initiative",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Portland_Food_Forest_Initiative",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Portland_Food_Forest_Initiative",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Portland_Food_Forest_Initiative",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Portland_Food_Forest_Initiative",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Portland_Food_Forest_Initiative",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Portland_Food_Forest_Initiative",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "River_Refuge_Seed_Company",
+      "target": "River_Refuge_Seed_llc"
+    },
+    {
+      "source": "River_Refuge_Seed_Company",
+      "target": "SCBGP"
+    },
+    {
+      "source": "River_Refuge_Seed_Company",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "River_Refuge_Seed_Company",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "River_Refuge_Seed_Company",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "River_Refuge_Seed_Company",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "River_Refuge_Seed_Company",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "River_Refuge_Seed_Company",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "River_Refuge_Seed_llc",
+      "target": "SCBGP"
+    },
+    {
+      "source": "River_Refuge_Seed_llc",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "River_Refuge_Seed_llc",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "River_Refuge_Seed_llc",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "River_Refuge_Seed_llc",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "River_Refuge_Seed_llc",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "River_Refuge_Seed_llc",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Xerces_Society"
+    }
+  ]
+}

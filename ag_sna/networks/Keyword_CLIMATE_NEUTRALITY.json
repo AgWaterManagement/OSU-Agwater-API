@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "Bonneville_Environmental_Foundation"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Learning_Gardens_Laboratory"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    }
+  ]
+}

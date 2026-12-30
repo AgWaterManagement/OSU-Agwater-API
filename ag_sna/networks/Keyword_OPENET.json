@@ -1,0 +1,216 @@
+{
+  "nodes": [
+    {
+      "id": "Family_Farm_Alliance"
+    },
+    {
+      "id": "Harney_County_Water_Shed"
+    },
+    {
+      "id": "Klamath_County_Watermaster"
+    },
+    {
+      "id": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "id": "Oregon_Water_Resources_Department"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "The_Freshwater_Trust"
+    },
+    {
+      "id": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "id": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "id": "US_Geological_Survey"
+    }
+  ],
+  "links": [
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Klamath_County_Watermaster"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Klamath_County_Watermaster"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Resources_Department",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Water_Resources_Department",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Water_Resources_Department",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Water_Resources_Department",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Water_Resources_Department",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "US_Geological_Survey"
+    }
+  ]
+}

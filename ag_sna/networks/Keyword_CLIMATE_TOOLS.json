@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Institute_for_Applied_Ecology"
+    }
+  ],
+  "links": [
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Institute_for_Applied_Ecology"
+    }
+  ]
+}

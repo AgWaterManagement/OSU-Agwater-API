@@ -1,0 +1,1182 @@
+{
+  "nodes": [
+    {
+      "id": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "id": "Bend_Wastewater_Plant"
+    },
+    {
+      "id": "Bonneville_Environmental_Foundation"
+    },
+    {
+      "id": "CTUIR_Department_of_Natural_Resources"
+    },
+    {
+      "id": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility"
+    },
+    {
+      "id": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "id": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "id": "Columbia_Riverkeeper"
+    },
+    {
+      "id": "Cottage_Grove_Armory"
+    },
+    {
+      "id": "Energy_Trust_of_Oregon"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Friends_of_Family_Farmers"
+    },
+    {
+      "id": "Green_Empowerment"
+    },
+    {
+      "id": "Hydro_International"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "id": "New_Buildings_Institute"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Aglink"
+    },
+    {
+      "id": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "id": "Oregon_Department_of_Energy"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Oregon_Pasture_Network_(OPN)"
+    }
+  ],
+  "links": [
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Bonneville_Environmental_Foundation"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "CTUIR_Department_of_Natural_Resources"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Energy_Trust_of_Oregon"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Bonneville_Environmental_Foundation"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "CTUIR_Department_of_Natural_Resources"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Energy_Trust_of_Oregon"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "CTUIR_Department_of_Natural_Resources"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Energy_Trust_of_Oregon"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Energy_Trust_of_Oregon"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Energy_Trust_of_Oregon"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Clean_Water_Services_Durham_Wastewater_Treatment_Facility",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Energy_Trust_of_Oregon"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Energy_Trust_of_Oregon"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Energy_Trust_of_Oregon"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Energy_Trust_of_Oregon"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Energy_Trust_of_Oregon",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Green_Empowerment",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Green_Empowerment",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Green_Empowerment",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Green_Empowerment",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Green_Empowerment",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Green_Empowerment",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Green_Empowerment",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Green_Empowerment",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Green_Empowerment",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Green_Empowerment",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Green_Empowerment",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "nodes": [
+    {
+      "id": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "id": "Forage_Information_System"
+    },
+    {
+      "id": "Oregon_Lakes_Association"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "Oregon_Wood_Innovation_Center"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "id": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "id": "Wilbur_Ellis"
+    }
+  ],
+  "links": [
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Wood_Innovation_Center"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Wood_Innovation_Center"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Oregon_Wood_Innovation_Center"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Oregon_Wood_Innovation_Center"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Wood_Innovation_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Wood_Innovation_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Wood_Innovation_Center",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Wood_Innovation_Center",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Wood_Innovation_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Wilbur_Ellis"
+    }
+  ]
+}

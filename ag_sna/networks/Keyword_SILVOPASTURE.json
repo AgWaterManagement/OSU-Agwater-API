@@ -1,0 +1,1491 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "A_Greener_World"
+    },
+    {
+      "id": "Deschutes_Land_Trust"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "LocalHarvest"
+    },
+    {
+      "id": "National_Audubon_Society"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "id": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "id": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "id": "Oregon_Taste"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Rhythm_Seed_Farm"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "The_Wetlands_Conservancy"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "A_Greener_World"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Deschutes_Land_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Deschutes_Land_Trust"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "The_Wetlands_Conservancy"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Wetlands_Conservancy",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Wetlands_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Wetlands_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Wetlands_Conservancy",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Wetlands_Conservancy",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Willamette_Valley_Grazing_Cohort",
+      "target": "Xerces_Society"
+    }
+  ]
+}

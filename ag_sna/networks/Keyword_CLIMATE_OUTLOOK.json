@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {
+      "id": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    }
+  ],
+  "links": [
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    }
+  ]
+}

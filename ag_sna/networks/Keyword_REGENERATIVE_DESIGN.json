@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "New_Buildings_Institute"
+    },
+    {
+      "id": "Salmon_Safe"
+    }
+  ],
+  "links": [
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Salmon_Safe"
+    }
+  ]
+}

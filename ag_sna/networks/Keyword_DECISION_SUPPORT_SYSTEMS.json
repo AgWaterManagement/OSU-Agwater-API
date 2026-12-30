@@ -1,0 +1,471 @@
+{
+  "nodes": [
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Federal_Aviation_Administration"
+    },
+    {
+      "id": "Hoyt_Arboretum"
+    },
+    {
+      "id": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "id": "Resilient_Forestry,_LLC"
+    },
+    {
+      "id": "The_Freshwater_Trust"
+    },
+    {
+      "id": "US_Geological_Survey"
+    }
+  ],
+  "links": [
+    {
+      "source": "AgAID_Institute",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Federal_Aviation_Administration"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Federal_Aviation_Administration"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "US_Geological_Survey"
+    }
+  ]
+}

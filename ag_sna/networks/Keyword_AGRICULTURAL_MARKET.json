@@ -1,0 +1,5677 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "A_Greener_World"
+    },
+    {
+      "id": "Adelante_Mujeres"
+    },
+    {
+      "id": "Benton_County_Farm_Bureau"
+    },
+    {
+      "id": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Friends_of_Family_Farmers"
+    },
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "Gorge_Grown_Food_Network"
+    },
+    {
+      "id": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "id": "Hoyt_Arboretum"
+    },
+    {
+      "id": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "id": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "id": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "id": "National_Farm_to_School_Network"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "id": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "id": "OSU_Extension"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "id": "Oregon_Dairy_Council"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "id": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "id": "Oregon_Seed_Association"
+    },
+    {
+      "id": "Oregon_State_Grange"
+    },
+    {
+      "id": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "id": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "id": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "id": "Pear_Bureau_Northwest"
+    },
+    {
+      "id": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "id": "SCBGP"
+    },
+    {
+      "id": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "id": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "id": "Sustainable_Northwest"
+    },
+    {
+      "id": "Suterra_LLC"
+    },
+    {
+      "id": "The_Oregon_Seed_Association"
+    },
+    {
+      "id": "USA_Pears"
+    },
+    {
+      "id": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "A_Greener_World"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Adelante_Mujeres"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Adelante_Mujeres"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "SCBGP"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Midwater_Trawlers_Cooperative"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Midwater_Trawlers_Cooperative",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "SCBGP"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Northwest_Energy_Efficiency_Alliance"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Northwest_Energy_Efficiency_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "SCBGP"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_Grange"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_Grange",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pacific_Egg_and_Poultry_Association"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Pacific_Egg_and_Poultry_Association",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Pacific_Egg_and_Poultry_Association",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Pacific_Egg_and_Poultry_Association",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Pacific_Egg_and_Poultry_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Pacific_Egg_and_Poultry_Association",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Pacific_Egg_and_Poultry_Association",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Pacific_Egg_and_Poultry_Association",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Pacific_Egg_and_Poultry_Association",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Pacific_Egg_and_Poultry_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Pacific_Egg_and_Poultry_Association",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Pacific_Egg_and_Poultry_Association",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Pacific_Egg_and_Poultry_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Pacific_Egg_and_Poultry_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USA_Pears",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "USA_Pears",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "USA_Pears",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    }
+  ]
+}

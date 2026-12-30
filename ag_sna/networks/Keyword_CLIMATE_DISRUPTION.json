@@ -1,0 +1,306 @@
+{
+  "nodes": [
+    {
+      "id": "Earth_Advantage"
+    },
+    {
+      "id": "Enchanted_Rocks_Preserve"
+    },
+    {
+      "id": "Gorge_Grown_Food_Network"
+    },
+    {
+      "id": "Hydro_International"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Native_Fish_Society"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Oregon_Farmers_Markets_Association"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Our_Children's_Trust"
+    }
+  ],
+  "links": [
+    {
+      "source": "Earth_Advantage",
+      "target": "Enchanted_Rocks_Preserve"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Native_Fish_Society"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_Farmers_Markets_Association"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Native_Fish_Society"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Oregon_Farmers_Markets_Association"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Native_Fish_Society"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Farmers_Markets_Association"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Native_Fish_Society"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Farmers_Markets_Association"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Native_Fish_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Farmers_Markets_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Native_Fish_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Farmers_Markets_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Native_Fish_Society",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Native_Fish_Society",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Native_Fish_Society",
+      "target": "Oregon_Farmers_Markets_Association"
+    },
+    {
+      "source": "Native_Fish_Society",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Native_Fish_Society",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Farmers_Markets_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Farmers_Markets_Association"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_Farmers_Markets_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Farmers_Markets_Association",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Our_Children's_Trust"
+    }
+  ]
+}

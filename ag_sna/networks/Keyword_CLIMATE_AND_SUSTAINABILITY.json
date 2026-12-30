@@ -1,0 +1,306 @@
+{
+  "nodes": [
+    {
+      "id": "Defenders_of_Wildlife"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Forth_Mobility_Fund"
+    },
+    {
+      "id": "Green_Building_Initiative"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "Oregon_Department_of_Energy"
+    },
+    {
+      "id": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "id": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "id": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "id": "The_Environmental_Center"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    }
+  ]
+}

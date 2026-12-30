@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "Family_Farm_Alliance"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Wheat_Foundation"
+    },
+    {
+      "id": "Stevens_Water"
+    },
+    {
+      "id": "The_Freshwater_Trust"
+    },
+    {
+      "id": "US_Fish_and_Wildlife_Services"
+    }
+  ],
+  "links": [
+    {
+      "source": "AgAID_Institute",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Stevens_Water",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Stevens_Water",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "US_Fish_and_Wildlife_Services"
+    }
+  ]
+}

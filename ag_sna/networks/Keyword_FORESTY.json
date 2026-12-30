@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "Lower_Columbia_Estuary_Partnership"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_Wood_Innovation_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Lower_Columbia_Estuary_Partnership"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wood_Innovation_Center"
+    },
+    {
+      "source": "Lower_Columbia_Estuary_Partnership",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Lower_Columbia_Estuary_Partnership",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Lower_Columbia_Estuary_Partnership",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Lower_Columbia_Estuary_Partnership",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Lower_Columbia_Estuary_Partnership",
+      "target": "Oregon_Wood_Innovation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wood_Innovation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wood_Innovation_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wood_Innovation_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wood_Innovation_Center"
+    }
+  ]
+}

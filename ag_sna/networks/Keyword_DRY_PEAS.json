@@ -1,0 +1,216 @@
+{
+  "nodes": [
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "SCBGP"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "WaterWatch_of_Oregon"
+    },
+    {
+      "id": "Water_Watch_of_Oregon"
+    }
+  ],
+  "links": [
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "SCBGP",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "WaterWatch_of_Oregon",
+      "target": "Water_Watch_of_Oregon"
+    }
+  ]
+}

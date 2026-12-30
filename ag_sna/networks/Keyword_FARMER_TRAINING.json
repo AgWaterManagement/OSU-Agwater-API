@@ -1,0 +1,471 @@
+{
+  "nodes": [
+    {
+      "id": "Asian_Community_Farmers"
+    },
+    {
+      "id": "Blue_Raven_Farm"
+    },
+    {
+      "id": "ComeThruMarket"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "id": "Northwest_Berry_Foundation"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Rhythm_Seed_Farm"
+    },
+    {
+      "id": "Table_Rock_CSA"
+    },
+    {
+      "id": "Working_Theory_Farm"
+    },
+    {
+      "id": "Zenger_Farm"
+    }
+  ],
+  "links": [
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "Blue_Raven_Farm"
+    },
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "ComeThruMarket"
+    },
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "Working_Theory_Farm"
+    },
+    {
+      "source": "Asian_Community_Farmers",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "ComeThruMarket"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Working_Theory_Farm"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "ComeThruMarket",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "ComeThruMarket",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "ComeThruMarket",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "ComeThruMarket",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "ComeThruMarket",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "ComeThruMarket",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "ComeThruMarket",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "ComeThruMarket",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "ComeThruMarket",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "ComeThruMarket",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "ComeThruMarket",
+      "target": "Working_Theory_Farm"
+    },
+    {
+      "source": "ComeThruMarket",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Working_Theory_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Working_Theory_Farm"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Working_Theory_Farm"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Working_Theory_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Working_Theory_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Working_Theory_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Working_Theory_Farm"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Working_Theory_Farm"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Working_Theory_Farm"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "Working_Theory_Farm"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Working_Theory_Farm",
+      "target": "Zenger_Farm"
+    }
+  ]
+}

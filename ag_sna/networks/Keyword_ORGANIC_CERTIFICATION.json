@@ -1,0 +1,6334 @@
+{
+  "nodes": [
+    {
+      "id": "A_Greener_World"
+    },
+    {
+      "id": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "id": "Bee_Licious_Honey"
+    },
+    {
+      "id": "Bend_Farmers_Market"
+    },
+    {
+      "id": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "id": "Central_Oregon_Locavore"
+    },
+    {
+      "id": "Clackamas_River_Basin_Council"
+    },
+    {
+      "id": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "id": "Deck_Family_Farm"
+    },
+    {
+      "id": "Draper_Valley_Farms"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Grange_Co-op"
+    },
+    {
+      "id": "Hummingbird_Wholesale"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "Liberty_Grains"
+    },
+    {
+      "id": "LocalHarvest"
+    },
+    {
+      "id": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "id": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "id": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Oreganic_Beef"
+    },
+    {
+      "id": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "id": "Oregon_Cheese_Guild"
+    },
+    {
+      "id": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Organic_Coalition"
+    },
+    {
+      "id": "Oregon_Seed_Association"
+    },
+    {
+      "id": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Organic_Materials_Review_Institute"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Oshala_Farm"
+    },
+    {
+      "id": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "id": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "id": "Rhythm_Seed_Farm"
+    },
+    {
+      "id": "SCBGP"
+    },
+    {
+      "id": "Salmon_Safe"
+    },
+    {
+      "id": "Suterra_LLC"
+    },
+    {
+      "id": "The_Oregon_Seed_Association"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "id": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "Whole_Foods_Market"
+    },
+    {
+      "id": "Wilbur_Ellis"
+    },
+    {
+      "id": "Willamette_Valley_Outfitters"
+    },
+    {
+      "id": "Xerces_Society"
+    },
+    {
+      "id": "Zenger_Farm"
+    }
+  ],
+  "links": [
+    {
+      "source": "A_Greener_World",
+      "target": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Bee_Licious_Honey"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Bend_Farmers_Market"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Central_Oregon_Locavore"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Clackamas_River_Basin_Council"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Draper_Valley_Farms"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "SCBGP"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Bee_Licious_Honey"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Bend_Farmers_Market"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Central_Oregon_Locavore"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Clackamas_River_Basin_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Draper_Valley_Farms"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Bend_Farmers_Market"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Central_Oregon_Locavore"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Clackamas_River_Basin_Council"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Draper_Valley_Farms"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Bee_Licious_Honey",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Central_Oregon_Locavore"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Clackamas_River_Basin_Council"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Draper_Valley_Farms"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Central_Oregon_Locavore"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Clackamas_River_Basin_Council"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Draper_Valley_Farms"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Clackamas_River_Basin_Council"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Draper_Valley_Farms"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Draper_Valley_Farms"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Draper_Valley_Farms"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Draper_Valley_Farms"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "SCBGP"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Liberty_Grains"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "SCBGP"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Liberty_Grains",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "SCBGP"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Cheese_Guild"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Cheese_Guild",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Tri-County_Farms_Fresh_Produce",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Tri-County_Farms_Fresh_Produce",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Tri-County_Farms_Fresh_Produce",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Tri-County_Farms_Fresh_Produce",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "Tri-County_Farms_Fresh_Produce",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Tri-County_Farms_Fresh_Produce",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Tri-County_Farms_Fresh_Produce",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Tri-County_Farms_Fresh_Produce",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Whole_Foods_Market"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Whole_Foods_Market",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Whole_Foods_Market",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Whole_Foods_Market",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Whole_Foods_Market",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Wilbur_Ellis",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Wilbur_Ellis",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Wilbur_Ellis",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Willamette_Valley_Outfitters",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Willamette_Valley_Outfitters",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Xerces_Society",
+      "target": "Zenger_Farm"
+    }
+  ]
+}

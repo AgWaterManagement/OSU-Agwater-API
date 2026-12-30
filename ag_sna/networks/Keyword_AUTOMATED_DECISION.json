@@ -1,0 +1,534 @@
+{
+  "nodes": [
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "Beef_Northwest"
+    },
+    {
+      "id": "Beef_Northwest_Feeders"
+    },
+    {
+      "id": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "id": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "id": "Corvallis_Wastewater_Department"
+    },
+    {
+      "id": "Florence_Garden_Club"
+    },
+    {
+      "id": "Forth_Mobility_Fund"
+    },
+    {
+      "id": "Grants_Pass_Wastewater_Plant"
+    },
+    {
+      "id": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "id": "Learning_Gardens_Laboratory"
+    },
+    {
+      "id": "Lighthouse_Farm_Sanctuary"
+    },
+    {
+      "id": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "id": "Redmond_Wastewater_Division"
+    },
+    {
+      "id": "Roseburg_Forest_Products"
+    },
+    {
+      "id": "The_Honey_Bee_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "AgAID_Institute",
+      "target": "Beef_Northwest"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Beef_Northwest_Feeders"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Florence_Garden_Club"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Grants_Pass_Wastewater_Plant"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Lighthouse_Farm_Sanctuary"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Beef_Northwest_Feeders"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Florence_Garden_Club"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Grants_Pass_Wastewater_Plant"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Lighthouse_Farm_Sanctuary"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Florence_Garden_Club"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Grants_Pass_Wastewater_Plant"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Lighthouse_Farm_Sanctuary"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Florence_Garden_Club"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Grants_Pass_Wastewater_Plant"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Lighthouse_Farm_Sanctuary"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Florence_Garden_Club"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Grants_Pass_Wastewater_Plant"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Lighthouse_Farm_Sanctuary"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Clean_Water_Services_Rock_Creek_Wastewater_Treatment_Plant",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Florence_Garden_Club"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Grants_Pass_Wastewater_Plant"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Lighthouse_Farm_Sanctuary"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Grants_Pass_Wastewater_Plant"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Lighthouse_Farm_Sanctuary"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Grants_Pass_Wastewater_Plant"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Lighthouse_Farm_Sanctuary"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Grants_Pass_Wastewater_Plant",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Grants_Pass_Wastewater_Plant",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Grants_Pass_Wastewater_Plant",
+      "target": "Lighthouse_Farm_Sanctuary"
+    },
+    {
+      "source": "Grants_Pass_Wastewater_Plant",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Grants_Pass_Wastewater_Plant",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Grants_Pass_Wastewater_Plant",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Grants_Pass_Wastewater_Plant",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Lighthouse_Farm_Sanctuary"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Lighthouse_Farm_Sanctuary"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Lighthouse_Farm_Sanctuary",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Lighthouse_Farm_Sanctuary",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Lighthouse_Farm_Sanctuary",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Lighthouse_Farm_Sanctuary",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "Roseburg_Forest_Products"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "The_Honey_Bee_Society"
+    },
+    {
+      "source": "Roseburg_Forest_Products",
+      "target": "The_Honey_Bee_Society"
+    }
+  ]
+}

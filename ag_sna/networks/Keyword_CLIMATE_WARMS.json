@@ -1,0 +1,534 @@
+{
+  "nodes": [
+    {
+      "id": "Central_Oregon_Landwatch"
+    },
+    {
+      "id": "Columbia_Riverkeeper"
+    },
+    {
+      "id": "Deschutes_Land_Trust"
+    },
+    {
+      "id": "Deschutes_River_Conservancy"
+    },
+    {
+      "id": "Friends_of_Buford_Park_and_MT_Pisgah"
+    },
+    {
+      "id": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "id": "Malheur_National_Forest"
+    },
+    {
+      "id": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "id": "National_Audubon_Society"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "Oregon_Wild"
+    },
+    {
+      "id": "Our_Children's_Trust"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "West_Multnomah_SWCD"
+    }
+  ],
+  "links": [
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Deschutes_Land_Trust"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Friends_of_Buford_Park_and_MT_Pisgah"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Deschutes_Land_Trust"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Friends_of_Buford_Park_and_MT_Pisgah"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Friends_of_Buford_Park_and_MT_Pisgah"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Friends_of_Buford_Park_and_MT_Pisgah"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Friends_of_Buford_Park_and_MT_Pisgah",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Friends_of_Buford_Park_and_MT_Pisgah",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Friends_of_Buford_Park_and_MT_Pisgah",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Friends_of_Buford_Park_and_MT_Pisgah",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Friends_of_Buford_Park_and_MT_Pisgah",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Buford_Park_and_MT_Pisgah",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Friends_of_Buford_Park_and_MT_Pisgah",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Friends_of_Buford_Park_and_MT_Pisgah",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Friends_of_Buford_Park_and_MT_Pisgah",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Friends_of_Buford_Park_and_MT_Pisgah",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Buford_Park_and_MT_Pisgah",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "West_Multnomah_SWCD"
+    }
+  ]
+}

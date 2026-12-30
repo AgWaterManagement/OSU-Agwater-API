@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "Agricultural_Research_Foundation"
+    },
+    {
+      "id": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "id": "Suterra_LLC"
+    }
+  ],
+  "links": [
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Suterra_LLC"
+    }
+  ]
+}

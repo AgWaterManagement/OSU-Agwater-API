@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    }
+  ],
+  "links": [
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    }
+  ]
+}

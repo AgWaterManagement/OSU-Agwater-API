@@ -1,0 +1,412 @@
+{
+  "nodes": [
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Hydro_International"
+    },
+    {
+      "id": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "id": "Klamath_County_Watermaster"
+    },
+    {
+      "id": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "id": "National_Audubon_Society"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "id": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "id": "Oregon_Water_Resources_Department"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "Tillamook_Estuaries_Partnership"
+    }
+  ],
+  "links": [
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Klamath_County_Watermaster"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Klamath_County_Watermaster"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Klamath_County_Watermaster"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Klamath_County_Watermaster"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Klamath_County_Watermaster",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Water_Resources_Department"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Oregon_Water_Resources_Department",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Water_Resources_Department",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Water_Resources_Department",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Tillamook_Estuaries_Partnership"
+    }
+  ]
+}

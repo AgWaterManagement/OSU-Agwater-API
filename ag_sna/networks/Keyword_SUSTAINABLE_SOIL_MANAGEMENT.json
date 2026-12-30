@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    }
+  ],
+  "links": [
+    {
+      "source": "IFOAM_North_America",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    }
+  ]
+}

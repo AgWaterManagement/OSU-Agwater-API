@@ -1,0 +1,5466 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "Agricultural_Cooperative_Council_Of_Oregon"
+    },
+    {
+      "id": "All_American_Timber_Co"
+    },
+    {
+      "id": "Applegate_Partnership_&_Watershed_Council"
+    },
+    {
+      "id": "Applegate_Partnership_and_Watershed_Council"
+    },
+    {
+      "id": "Atterbury_Consultants_Inc"
+    },
+    {
+      "id": "Benton_SWCD"
+    },
+    {
+      "id": "Benton_Soil_And_Water_Conservation_District"
+    },
+    {
+      "id": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "id": "Lincoln_County_Soil_and_Water"
+    },
+    {
+      "id": "Luckiamute_Watershed_Council"
+    },
+    {
+      "id": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Midcoast_Watersheds_Council"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "OSU_Extension"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Agricultural_Trust"
+    },
+    {
+      "id": "Oregon_Board_of_Forestry"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Department_of_Forestry"
+    },
+    {
+      "id": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "id": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "id": "Oregon_Forests_Forever"
+    },
+    {
+      "id": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "id": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "id": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_Tree_Farm_System"
+    },
+    {
+      "id": "Oregon_Women_in_Timber"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "id": "Resilient_Forestry,_LLC"
+    },
+    {
+      "id": "Rose_City_Wood_Product"
+    },
+    {
+      "id": "Siuslaw_Watershed_Council"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "West_Multnomah_SWCD"
+    },
+    {
+      "id": "Western_Forestry_and_Conservation_Association"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Agricultural_Cooperative_Council_Of_Oregon"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "All_American_Timber_Co"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Applegate_Partnership_&_Watershed_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Applegate_Partnership_and_Watershed_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Atterbury_Consultants_Inc"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Benton_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Benton_Soil_And_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Lincoln_County_Soil_and_Water"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "All_American_Timber_Co"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Applegate_Partnership_&_Watershed_Council"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Applegate_Partnership_and_Watershed_Council"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Atterbury_Consultants_Inc"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Benton_SWCD"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Benton_Soil_And_Water_Conservation_District"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Lincoln_County_Soil_and_Water"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Applegate_Partnership_&_Watershed_Council"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Applegate_Partnership_and_Watershed_Council"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Atterbury_Consultants_Inc"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Benton_SWCD"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Benton_Soil_And_Water_Conservation_District"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Lincoln_County_Soil_and_Water"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "All_American_Timber_Co",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Applegate_Partnership_and_Watershed_Council"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Atterbury_Consultants_Inc"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Benton_SWCD"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Benton_Soil_And_Water_Conservation_District"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Lincoln_County_Soil_and_Water"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Atterbury_Consultants_Inc"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Benton_SWCD"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Benton_Soil_And_Water_Conservation_District"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Lincoln_County_Soil_and_Water"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Benton_SWCD"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Benton_Soil_And_Water_Conservation_District"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Lincoln_County_Soil_and_Water"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Atterbury_Consultants_Inc",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Benton_Soil_And_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Lincoln_County_Soil_and_Water"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Lincoln_County_Soil_and_Water"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Lincoln_County_Soil_and_Water"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Lincoln_County_Soil_and_Water",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Midcoast_Watersheds_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Midcoast_Watersheds_Council",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Board_of_Forestry"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Board_of_Forestry",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Department_of_Forestry_Astoria_District"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry_Astoria_District",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Oregon_Small_Woodlands_Association"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Small_Woodlands_Association",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Tree_Farm_System"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "Oregon_Women_in_Timber"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Tree_Farm_System",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Women_in_Timber",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Powder_Basin_Watershed_Council"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Powder_Basin_Watershed_Council",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Powder_Basin_Watershed_Council",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Powder_Basin_Watershed_Council",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Powder_Basin_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Powder_Basin_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Powder_Basin_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Powder_Basin_Watershed_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Powder_Basin_Watershed_Council",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Powder_Basin_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Powder_Basin_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Powder_Basin_Watershed_Council",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Powder_Basin_Watershed_Council",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Powder_Basin_Watershed_Council",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Rose_City_Wood_Product"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Rose_City_Wood_Product",
+      "target": "Siuslaw_Watershed_Council"
+    },
+    {
+      "source": "Rose_City_Wood_Product",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Rose_City_Wood_Product",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Rose_City_Wood_Product",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Rose_City_Wood_Product",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Rose_City_Wood_Product",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Rose_City_Wood_Product",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Rose_City_Wood_Product",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Rose_City_Wood_Product",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Rose_City_Wood_Product",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Rose_City_Wood_Product",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Siuslaw_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Siuslaw_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Siuslaw_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Siuslaw_Watershed_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Siuslaw_Watershed_Council",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Siuslaw_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Siuslaw_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Siuslaw_Watershed_Council",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Siuslaw_Watershed_Council",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Siuslaw_Watershed_Council",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Tualatin_River_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Tualatin_River_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Tualatin_River_Watershed_Council",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Tualatin_River_Watershed_Council",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Tualatin_River_Watershed_Council",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Union_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Union_Soil_and_Water_Conservation_District",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Union_Soil_and_Water_Conservation_District",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "West_Multnomah_SWCD",
+      "target": "Western_Forestry_and_Conservation_Association"
+    }
+  ]
+}

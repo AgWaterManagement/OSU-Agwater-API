@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    {
+      "id": "Casad_Family_Farms"
+    },
+    {
+      "id": "Oregon_Taste"
+    },
+    {
+      "id": "The_Conservation_Alliance"
+    }
+  ],
+  "links": [
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Conservation_Alliance"
+    }
+  ]
+}

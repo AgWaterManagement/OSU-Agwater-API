@@ -1,0 +1,177 @@
+{
+  "nodes": [
+    {
+      "id": "Ashland_Wastewater_Treatment"
+    },
+    {
+      "id": "Florence_Garden_Club"
+    },
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "id": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "id": "Oregon_Lakes_Association"
+    },
+    {
+      "id": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "id": "Oregon_Wild"
+    },
+    {
+      "id": "Willamette_Valley_Outfitters"
+    }
+  ],
+  "links": [
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Florence_Garden_Club"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Florence_Garden_Club",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Willamette_Valley_Outfitters"
+    }
+  ]
+}

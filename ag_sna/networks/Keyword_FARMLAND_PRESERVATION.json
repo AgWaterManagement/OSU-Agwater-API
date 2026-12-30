@@ -1,0 +1,909 @@
+{
+  "nodes": [
+    {
+      "id": "1000_Friends_of_Oregon"
+    },
+    {
+      "id": "Central_Oregon_Landwatch"
+    },
+    {
+      "id": "Coalition_of_Oregon_Land_Trusts"
+    },
+    {
+      "id": "Friends_of_Family_Farmers"
+    },
+    {
+      "id": "Gorge_Grown_Food_Network"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Agricultural_Trust"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Family_Farm_Association"
+    },
+    {
+      "id": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Rhythm_Seed_Farm"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "id": "The_Freshwater_Trust"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    }
+  ],
+  "links": [
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Central_Oregon_Landwatch"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Coalition_of_Oregon_Land_Trusts"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Coalition_of_Oregon_Land_Trusts"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    }
+  ]
+}

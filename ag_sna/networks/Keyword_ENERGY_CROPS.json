@@ -1,0 +1,216 @@
+{
+  "nodes": [
+    {
+      "id": "Hoyt_Arboretum"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "Linn_County_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Department_of_Energy"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "id": "US_Geological_Survey"
+    }
+  ],
+  "links": [
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "US_Geological_Survey"
+    }
+  ]
+}

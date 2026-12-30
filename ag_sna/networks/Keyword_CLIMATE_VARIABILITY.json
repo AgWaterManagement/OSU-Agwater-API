@@ -1,0 +1,747 @@
+{
+  "nodes": [
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Deschutes_River_Conservancy"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Family_Farm_Alliance"
+    },
+    {
+      "id": "Farmers_Conservation_Alliance"
+    },
+    {
+      "id": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "id": "LocalHarvest"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "North_Santiam_Watershed"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "Our_Children's_Trust"
+    },
+    {
+      "id": "River_Restoration_Northwest"
+    },
+    {
+      "id": "The_Freshwater_Trust"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "id": "US_Geological_Survey"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    }
+  ],
+  "links": [
+    {
+      "source": "AgAID_Institute",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Farmers_Conservation_Alliance"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Farmers_Conservation_Alliance"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Farmers_Conservation_Alliance"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Farmers_Conservation_Alliance"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Farmers_Conservation_Alliance"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Farmers_Conservation_Alliance",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Farmers_Conservation_Alliance",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Farmers_Conservation_Alliance",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Farmers_Conservation_Alliance",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Farmers_Conservation_Alliance",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Farmers_Conservation_Alliance",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Farmers_Conservation_Alliance",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Farmers_Conservation_Alliance",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Farmers_Conservation_Alliance",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Farmers_Conservation_Alliance",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Farmers_Conservation_Alliance",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Farmers_Conservation_Alliance",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Farmers_Conservation_Alliance",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Tillamook_Estuaries_Partnership",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Tillamook_Estuaries_Partnership",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    }
+  ]
+}

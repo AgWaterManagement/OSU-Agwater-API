@@ -1,0 +1,909 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "Defenders_of_Wildlife"
+    },
+    {
+      "id": "Family_Farm_Alliance"
+    },
+    {
+      "id": "Hydro_International"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Oregon_Conservation_Partnership"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "id": "Owyhee_Irrigation_District"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "id": "Sustainable_Northwest"
+    },
+    {
+      "id": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "id": "Western_Environmental_Law_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Conservation_Partnership"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Conservation_Partnership"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Conservation_Partnership"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Conservation_Partnership"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Conservation_Partnership"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Conservation_Partnership"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Conservation_Partnership"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Conservation_Partnership"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Conservation_Partnership",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Conservation_Partnership",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Conservation_Partnership",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Conservation_Partnership",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Oregon_Conservation_Partnership",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Conservation_Partnership",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Conservation_Partnership",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Conservation_Partnership",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Conservation_Partnership",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Conservation_Partnership",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Conservation_Partnership",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Conservation_Partnership",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Owyhee_Irrigation_District"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Owyhee_Irrigation_District",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Owyhee_Irrigation_District",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Owyhee_Irrigation_District",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Owyhee_Irrigation_District",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Owyhee_Irrigation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Owyhee_Irrigation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Owyhee_Irrigation_District",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Owyhee_Irrigation_District",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "Western_Environmental_Law_Center"
+    }
+  ]
+}

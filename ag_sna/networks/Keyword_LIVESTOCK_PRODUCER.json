@@ -1,0 +1,5892 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "A_Greener_World"
+    },
+    {
+      "id": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "id": "Agricultural_Cooperative_Council_Of_Oregon"
+    },
+    {
+      "id": "Agricultural_Research_Foundation"
+    },
+    {
+      "id": "Benton_County_Farm_Bureau"
+    },
+    {
+      "id": "Defenders_of_Wildlife"
+    },
+    {
+      "id": "Douglas_County_Livestock_Association"
+    },
+    {
+      "id": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Forage_Information_System"
+    },
+    {
+      "id": "Friends_of_Family_Farmers"
+    },
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "High_Desert_Partnership"
+    },
+    {
+      "id": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "id": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "id": "Linn_County_Farm_Bureau"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Meat_Collective_Alliance"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Aglink"
+    },
+    {
+      "id": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "id": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "id": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "id": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "id": "Oregon_Organic_Coalition"
+    },
+    {
+      "id": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "id": "Oregon_Seed_Association"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "id": "Oregon_Wheat"
+    },
+    {
+      "id": "Oregon_Wheat_Commission"
+    },
+    {
+      "id": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "id": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "id": "Organic_Materials_Review_Institute"
+    },
+    {
+      "id": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "id": "SCBGP"
+    },
+    {
+      "id": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "id": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "id": "The_Oregon_Seed_Association"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "id": "Wilbur_Ellis"
+    },
+    {
+      "id": "Willamette_Valley_Grazing_Cohort"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "A_Greener_World"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Agricultural_Cooperative_Council_Of_Oregon"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Agricultural_Research_Foundation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Douglas_County_Livestock_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Agricultural_Cooperative_Council_Of_Oregon"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Agricultural_Research_Foundation"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Douglas_County_Livestock_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "SCBGP"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Agricultural_Cooperative_Council_Of_Oregon"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Agricultural_Research_Foundation"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Douglas_County_Livestock_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Agricultural_Research_Foundation"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Douglas_County_Livestock_Association"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Agricultural_Cooperative_Council_Of_Oregon",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Douglas_County_Livestock_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Douglas_County_Livestock_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Douglas_County_Livestock_Association"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Douglas_County_Livestock_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Jackson_County_Stockmen's_Association"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "SCBGP"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Jackson_County_Stockmen's_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Veterinary_Medical_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Veterinary_Medical_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Oregon_Wild_Sheep_Foundation"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Wild_Sheep_Foundation",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Wild_Sheep_Foundation",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Wild_Sheep_Foundation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Wild_Sheep_Foundation",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Wild_Sheep_Foundation",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Wild_Sheep_Foundation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wild_Sheep_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wild_Sheep_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Wild_Sheep_Foundation",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Wild_Sheep_Foundation",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Wild_Sheep_Foundation",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "SCBGP",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Station",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Station",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Wilbur_Ellis",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    }
+  ]
+}

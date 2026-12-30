@@ -1,0 +1,2781 @@
+{
+  "nodes": [
+    {
+      "id": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "id": "Friends_of_Family_Farmers"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "Lincoln_County_Small_Farmers_Association"
+    },
+    {
+      "id": "LocalHarvest"
+    },
+    {
+      "id": "National_Farm_to_School_Network"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Oregon_Aglink"
+    },
+    {
+      "id": "Oregon_Agricultural_Trust"
+    },
+    {
+      "id": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "id": "Oregon_Dairy_Farmers_Association"
+    },
+    {
+      "id": "Oregon_Dairy_Women"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Family_Farm_Association"
+    },
+    {
+      "id": "Oregon_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "id": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "id": "Oregon_Organic_Coalition"
+    },
+    {
+      "id": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "id": "Oregon_Seed_Association"
+    },
+    {
+      "id": "Oregon_Taste"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "id": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "id": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "id": "Organic_Materials_Review_Institute"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "id": "The_Oregon_Seed_Association"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Water_Watch_of_Oregon"
+    },
+    {
+      "id": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Lincoln_County_Small_Farmers_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Dairy_Farmers_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Dairy_Women"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Lincoln_County_Small_Farmers_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Dairy_Farmers_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Dairy_Women"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Lincoln_County_Small_Farmers_Association"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Dairy_Farmers_Association"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Dairy_Women"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Dairy_Farmers_Association"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Dairy_Women"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Lincoln_County_Small_Farmers_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Dairy_Farmers_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Dairy_Women"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Dairy_Farmers_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Dairy_Women"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Dairy_Farmers_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Dairy_Women"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Dairy_Farmers_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Dairy_Women"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Dairy_Farmers_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Dairy_Women"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Dairy_Farmers_Association"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Dairy_Women"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Dairy_Farmers_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Dairy_Women"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregon_Dairy_Women"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Dairy_Farmers_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Dairy_Women",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Family_Farm_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Forage_and_Grassland_Council"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Oregon_Forage_and_Grasslands_Council"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Forage_and_Grassland_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Forage_and_Grasslands_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Water_Watch_of_Oregon",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Water_Watch_of_Oregon",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Xast_Sqit_Good_Rain_Farm",
+      "target": "Xerces_Society"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "id": "Oregon_Lakes_Association"
+    },
+    {
+      "id": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    }
+  ],
+  "links": [
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Tualatin_River_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Tualatin_River_Watershed_Council",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    }
+  ]
+}

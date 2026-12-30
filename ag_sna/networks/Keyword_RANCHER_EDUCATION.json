@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Rhythm_Seed_Farm"
+    }
+  ],
+  "links": [
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Rhythm_Seed_Farm"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Cottage_Grove_Armory"
+    },
+    {
+      "id": "Forage_Information_System"
+    },
+    {
+      "id": "Northwest_Berry_Foundation"
+    },
+    {
+      "id": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    }
+  ],
+  "links": [
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Tillamook_Estuaries_Partnership"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Tillamook_Estuaries_Partnership",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    }
+  ]
+}

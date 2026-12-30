@@ -1,0 +1,471 @@
+{
+  "nodes": [
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Family_Farm_Alliance"
+    },
+    {
+      "id": "Forests_Forever"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "id": "National_Audubon_Society"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "New_Buildings_Institute"
+    },
+    {
+      "id": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "id": "Our_Children's_Trust"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "Western_Environmental_Law_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Western_Environmental_Law_Center"
+    }
+  ]
+}

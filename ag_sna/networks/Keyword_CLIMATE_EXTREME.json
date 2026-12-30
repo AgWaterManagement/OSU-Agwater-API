@@ -1,0 +1,601 @@
+{
+  "nodes": [
+    {
+      "id": "Blue_Raven_Farm"
+    },
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Forests_Forever"
+    },
+    {
+      "id": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "id": "Malheur_National_Forest"
+    },
+    {
+      "id": "Oregon_Department_of_Forestry"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "id": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "id": "Oregon_Organic_Coalition"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Sustainable_Northwest"
+    },
+    {
+      "id": "The_Environmental_Center"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "Water_Watch_of_Oregon"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Klamath-Siskiyou_Wildlands_Center"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Klamath-Siskiyou_Wildlands_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Oregon_Department_of_Forestry"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Department_of_Forestry",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Forest_Resources_Institute"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Forest_Resources_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Natural_Resources_Council_Fund_Oregon_Wild",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Water_Watch_of_Oregon"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Water_Watch_of_Oregon",
+      "target": "Xerces_Society"
+    }
+  ]
+}

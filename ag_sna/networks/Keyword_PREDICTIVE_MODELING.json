@@ -1,0 +1,259 @@
+{
+  "nodes": [
+    {
+      "id": "Bird_Alliance_of_Oregon"
+    },
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Hoyt_Arboretum"
+    },
+    {
+      "id": "National_Berry_Crops_Initiative"
+    },
+    {
+      "id": "New_Buildings_Institute"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "id": "River_Restoration_Northwest"
+    },
+    {
+      "id": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "id": "US_Geological_Survey"
+    },
+    {
+      "id": "Western_Forestry_and_Conservation_Association"
+    }
+  ],
+  "links": [
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "National_Berry_Crops_Initiative"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "National_Berry_Crops_Initiative"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "National_Berry_Crops_Initiative"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Services",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Services",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "Western_Forestry_and_Conservation_Association"
+    }
+  ]
+}

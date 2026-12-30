@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "American_Red_Cross"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Hydro_International"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "Our_Children's_Trust"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "American_Red_Cross",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    }
+  ]
+}

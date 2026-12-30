@@ -1,0 +1,306 @@
+{
+  "nodes": [
+    {
+      "id": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "id": "Beef_Northwest"
+    },
+    {
+      "id": "Beef_Northwest_Feeders"
+    },
+    {
+      "id": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "id": "Oregon_Aglink"
+    },
+    {
+      "id": "Oregon_CattleWomen"
+    },
+    {
+      "id": "Oregon_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Seed_Council"
+    },
+    {
+      "id": "Oregon_Seed_Growers_League"
+    },
+    {
+      "id": "Oregon_Seed_League"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "The_Oregon_Seed_Council"
+    }
+  ],
+  "links": [
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Beef_Northwest"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Beef_Northwest_Feeders"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Seed_Growers_League"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Seed_League"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Beef_Northwest_Feeders"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_Seed_Growers_League"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_Seed_League"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Beef_Northwest",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_Seed_Growers_League"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_Seed_League"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Beef_Northwest_Feeders",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Seed_Growers_League"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Seed_League"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Seed_Growers_League"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Seed_League"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "Oregon_Seed_Growers_League"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "Oregon_Seed_League"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Seed_Growers_League"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Seed_League"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Oregon_Seed_Growers_League"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Oregon_Seed_League"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Seed_Growers_League",
+      "target": "Oregon_Seed_League"
+    },
+    {
+      "source": "Oregon_Seed_Growers_League",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Seed_Growers_League",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Seed_League",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Seed_League",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Oregon_Seed_Council"
+    }
+  ]
+}

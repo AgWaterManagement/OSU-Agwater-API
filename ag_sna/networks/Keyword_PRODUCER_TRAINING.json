@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "id": "National_Farm_to_School_Network"
+    },
+    {
+      "id": "OSU_Extension"
+    },
+    {
+      "id": "Oregon_Farm_to_School"
+    },
+    {
+      "id": "Oregon_Food_to_School"
+    }
+  ],
+  "links": [
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Food_to_School"
+    }
+  ]
+}

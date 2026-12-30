@@ -1,0 +1,357 @@
+{
+  "nodes": [
+    {
+      "id": "Abundance_Farming_Project"
+    },
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Hoyt_Arboretum"
+    },
+    {
+      "id": "Indigenize"
+    },
+    {
+      "id": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Pear_Bureau_Northwest"
+    },
+    {
+      "id": "USA_Pears"
+    },
+    {
+      "id": "US_Geological_Survey"
+    }
+  ],
+  "links": [
+    {
+      "source": "Abundance_Farming_Project",
+      "target": "AgAID_Institute"
+    },
+    {
+      "source": "Abundance_Farming_Project",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "Abundance_Farming_Project",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Abundance_Farming_Project",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Abundance_Farming_Project",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Abundance_Farming_Project",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Abundance_Farming_Project",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Abundance_Farming_Project",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Abundance_Farming_Project",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Abundance_Farming_Project",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Abundance_Farming_Project",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Abundance_Farming_Project",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Indigenize"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Indigenize",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Indigenize",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "USA_Pears",
+      "target": "US_Geological_Survey"
+    }
+  ]
+}

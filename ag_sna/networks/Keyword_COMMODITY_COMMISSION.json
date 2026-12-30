@@ -1,0 +1,1836 @@
+{
+  "nodes": [
+    {
+      "id": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "id": "Cattlemen's_Beef_Board"
+    },
+    {
+      "id": "Friends_of_Family_Farmers"
+    },
+    {
+      "id": "National_Berry_Crops_Initiative"
+    },
+    {
+      "id": "Northwest_Berry_Foundation"
+    },
+    {
+      "id": "Oregon_Aglink"
+    },
+    {
+      "id": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "id": "Oregon_Beef_Council"
+    },
+    {
+      "id": "Oregon_Blueberry_Commission"
+    },
+    {
+      "id": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "id": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "id": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "id": "Oregon_Dairy_Council"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Farm_to_School"
+    },
+    {
+      "id": "Oregon_Food_to_School"
+    },
+    {
+      "id": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "id": "Oregon_Forests_Forever"
+    },
+    {
+      "id": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "id": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "id": "Oregon_Seed_Association"
+    },
+    {
+      "id": "Oregon_Seed_Council"
+    },
+    {
+      "id": "Oregon_Wheat"
+    },
+    {
+      "id": "Oregon_Wheat_Commission"
+    },
+    {
+      "id": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "id": "The_Oregon_Seed_Association"
+    },
+    {
+      "id": "The_Oregon_Seed_Council"
+    }
+  ],
+  "links": [
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Cattlemen's_Beef_Board"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "National_Berry_Crops_Initiative"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "National_Berry_Crops_Initiative"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "National_Berry_Crops_Initiative"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "National_Berry_Crops_Initiative",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Dairy_Council"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Dairy_Council",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Processed_Vegetable_Commission"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Processed_Vegetable_Commission",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Processed_Vegetable_Commission",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Processed_Vegetable_Commission",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Processed_Vegetable_Commission",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Processed_Vegetable_Commission",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Processed_Vegetable_Commission",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Processed_Vegetable_Commission",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Processed_Vegetable_Commission",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Processed_Vegetable_Commission",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Council",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Oregon_Seed_Council"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Council"
+    }
+  ]
+}

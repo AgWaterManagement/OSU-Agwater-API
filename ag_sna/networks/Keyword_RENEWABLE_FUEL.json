@@ -1,0 +1,1281 @@
+{
+  "nodes": [
+    {
+      "id": "Bonneville_Environmental_Foundation"
+    },
+    {
+      "id": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "id": "Columbia_Riverkeeper"
+    },
+    {
+      "id": "Columbia_Willamette_Clean_Cities_Coalition"
+    },
+    {
+      "id": "Linn_County_Farm_Bureau"
+    },
+    {
+      "id": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "id": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "id": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "id": "Multnomah_County_Farm_Bureau"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Country_Fair"
+    },
+    {
+      "id": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Department_of_Energy"
+    },
+    {
+      "id": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "id": "Oregon_Seed_Association"
+    },
+    {
+      "id": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Portland_Environmental_Services"
+    },
+    {
+      "id": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "id": "Sustainable_Northwest"
+    },
+    {
+      "id": "The_Oregon_Seed_Association"
+    },
+    {
+      "id": "Willamette_Valley_Oilseed_Producers_Association"
+    }
+  ],
+  "links": [
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Columbia_Boulevard_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Columbia_Willamette_Clean_Cities_Coalition"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Multnomah_County_Farm_Bureau"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Bonneville_Environmental_Foundation",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Columbia_Willamette_Clean_Cities_Coalition"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Multnomah_County_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Columbia_Boulevard_Wastewater_Treatment_Plant",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Columbia_Willamette_Clean_Cities_Coalition"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Multnomah_County_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Multnomah_County_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "MWMC_Regional_Wastewater_Treatment_Plant"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Multnomah_County_Farm_Bureau"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Multnomah_County_Farm_Bureau"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "MWMC_Regional_Wastewater_Treatment_Plant",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Multnomah_County_Farm_Bureau"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Multnomah_County_Farm_Bureau"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Multnomah_County_Farm_Bureau",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Portland_Environmental_Services"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Portland_Environmental_Services",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Portland_Environmental_Services",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Portland_Environmental_Services",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Portland_Environmental_Services",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Portland_Environmental_Services",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Portland_Environmental_Services",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Sustainable_Northwest"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Sustainable_Northwest",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    }
+  ]
+}

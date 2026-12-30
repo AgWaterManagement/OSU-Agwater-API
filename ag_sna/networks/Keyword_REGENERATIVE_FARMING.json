@@ -1,0 +1,7027 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "7_Waters_Sovereign_Foods_LLC"
+    },
+    {
+      "id": "A_Greener_World"
+    },
+    {
+      "id": "Adelante_Mujeres"
+    },
+    {
+      "id": "Bend_Farmers_Market"
+    },
+    {
+      "id": "Blue_Raven_Farm"
+    },
+    {
+      "id": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "id": "Casad_Family_Farms"
+    },
+    {
+      "id": "Central_Oregon_Beekeeping_Association"
+    },
+    {
+      "id": "Deck_Family_Farm"
+    },
+    {
+      "id": "Diamond_Bar_Beef"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Gorge_Grown_Food_Network"
+    },
+    {
+      "id": "HerbNHood"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "Kindness_Farm"
+    },
+    {
+      "id": "LocalHarvest"
+    },
+    {
+      "id": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "id": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Meat_Collective_Alliance"
+    },
+    {
+      "id": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "id": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "North_44_Farm"
+    },
+    {
+      "id": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "One_Feather_Corporation"
+    },
+    {
+      "id": "Oregon_Farm_to_School"
+    },
+    {
+      "id": "Oregon_Food_to_School"
+    },
+    {
+      "id": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "id": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "id": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Oshala_Farm"
+    },
+    {
+      "id": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "id": "Our_Family_Farms"
+    },
+    {
+      "id": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "id": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "id": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "id": "Rhythm_Seed_Farm"
+    },
+    {
+      "id": "Shaniko_Wool_Company"
+    },
+    {
+      "id": "Table_Rock_CSA"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "id": "Wapato_Island_Farm"
+    },
+    {
+      "id": "West_Multnomah_SWCD"
+    },
+    {
+      "id": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "id": "Willamette_Valley_Outfitters"
+    },
+    {
+      "id": "Worthy_Garden_Club"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "7_Waters_Sovereign_Foods_LLC"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "A_Greener_World"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Adelante_Mujeres"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Bend_Farmers_Market"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Blue_Raven_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Casad_Family_Farms"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Central_Oregon_Beekeeping_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Diamond_Bar_Beef"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "A_Greener_World"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Adelante_Mujeres"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Bend_Farmers_Market"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Blue_Raven_Farm"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Casad_Family_Farms"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Central_Oregon_Beekeeping_Association"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Diamond_Bar_Beef"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Adelante_Mujeres"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Bend_Farmers_Market"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Blue_Raven_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Casad_Family_Farms"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Central_Oregon_Beekeeping_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Diamond_Bar_Beef"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Bend_Farmers_Market"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Blue_Raven_Farm"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Casad_Family_Farms"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Central_Oregon_Beekeeping_Association"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Diamond_Bar_Beef"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Blue_Raven_Farm"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Casad_Family_Farms"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Central_Oregon_Beekeeping_Association"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Diamond_Bar_Beef"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Bend_Farmers_Market",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Casad_Family_Farms"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Central_Oregon_Beekeeping_Association"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Diamond_Bar_Beef"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Blue_Raven_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Casad_Family_Farms"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Central_Oregon_Beekeeping_Association"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Diamond_Bar_Beef"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Central_Oregon_Beekeeping_Association"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Diamond_Bar_Beef"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Casad_Family_Farms",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Diamond_Bar_Beef"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Central_Oregon_Beekeeping_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Diamond_Bar_Beef"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Diamond_Bar_Beef",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Kindness_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Kindness_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Multnomah_County_Master_Gardener"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Multnomah_County_Master_Gardener",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "North_44_Farm"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "North_American_Truffle_Growers_Association"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "North_44_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "North_American_Truffle_Growers_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Organic_Hazelnut_Collective"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnut_Collective",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Oswego_Lake_Watershed_Council"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Oswego_Lake_Watershed_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Pollinator_Project_Rogue_Valley"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Pollinator_Project_Rogue_Valley",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "Wapato_Island_Farm"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Wapato_Island_Farm",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Wapato_Island_Farm",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Wapato_Island_Farm",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Wapato_Island_Farm",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Wapato_Island_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "West_Multnomah_SWCD",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "West_Multnomah_SWCD",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "West_Multnomah_SWCD",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "West_Multnomah_SWCD",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Willamette_Valley_Grazing_Cohort",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Willamette_Valley_Grazing_Cohort",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Willamette_Valley_Grazing_Cohort",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Willamette_Valley_Outfitters",
+      "target": "Worthy_Garden_Club"
+    },
+    {
+      "source": "Willamette_Valley_Outfitters",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Worthy_Garden_Club",
+      "target": "Xerces_Society"
+    }
+  ]
+}

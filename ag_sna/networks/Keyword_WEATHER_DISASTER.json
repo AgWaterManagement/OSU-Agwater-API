@@ -1,0 +1,177 @@
+{
+  "nodes": [
+    {
+      "id": "American_Red_Cross"
+    },
+    {
+      "id": "Friends_of_Family_Farmers"
+    },
+    {
+      "id": "Linn_County_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Community_Foundation"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "id": "The_Freshwater_Trust"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "id": "United_Way_of_the_Klamath_Basin"
+    }
+  ],
+  "links": [
+    {
+      "source": "American_Red_Cross",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "United_Way_of_the_Klamath_Basin"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "United_Way_of_the_Klamath_Basin"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "United_Way_of_the_Klamath_Basin"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "United_Way_of_the_Klamath_Basin"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "United_Way_of_the_Klamath_Basin"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "United_Way_of_the_Klamath_Basin"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "United_Way_of_the_Klamath_Basin"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "United_Way_of_the_Klamath_Basin"
+    }
+  ]
+}

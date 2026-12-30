@@ -1,0 +1,412 @@
+{
+  "nodes": [
+    {
+      "id": "Bird_Alliance_of_Oregon"
+    },
+    {
+      "id": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Friends_of_Trees"
+    },
+    {
+      "id": "Hoyt_Arboretum"
+    },
+    {
+      "id": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "id": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "Our_Children's_Trust"
+    },
+    {
+      "id": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "id": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "id": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "id": "US_Geological_Survey"
+    },
+    {
+      "id": "Western_Environmental_Law_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Friends_of_Trees"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Friends_of_Trees"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Friends_of_Trees"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Services",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Services",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Services",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Station",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Station",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "Western_Environmental_Law_Center"
+    }
+  ]
+}

@@ -1,0 +1,4857 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "id": "Central_Oregon_Landwatch"
+    },
+    {
+      "id": "Central_Oregon_Locavore"
+    },
+    {
+      "id": "Chickpea_Institute"
+    },
+    {
+      "id": "Douglas_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Grange_Co-op"
+    },
+    {
+      "id": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "id": "Hummingbird_Wholesale"
+    },
+    {
+      "id": "LocalHarvest"
+    },
+    {
+      "id": "Marion_County_Master_Gardeners_Association"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "National_Farm_to_School_Network"
+    },
+    {
+      "id": "Natural_Plant_Products"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Oreganic_Beef"
+    },
+    {
+      "id": "Oregon_Farm_to_School"
+    },
+    {
+      "id": "Oregon_Food_to_School"
+    },
+    {
+      "id": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "id": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "id": "Oregon_Potato_Co"
+    },
+    {
+      "id": "Oregon_Potato_Commission"
+    },
+    {
+      "id": "Oregon_Potato_Company"
+    },
+    {
+      "id": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "id": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "id": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_Taste"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "id": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "id": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "SCBGP"
+    },
+    {
+      "id": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "id": "The_Conservation_Alliance"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Bob's_Red_Mill_Natural_Foods_-_Headquarters"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Central_Oregon_Landwatch"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Central_Oregon_Locavore"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Chickpea_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Douglas_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Marion_County_Master_Gardeners_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Central_Oregon_Landwatch"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Central_Oregon_Locavore"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Chickpea_Institute"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Douglas_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Marion_County_Master_Gardeners_Association"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Bob's_Red_Mill_Natural_Foods_-_Headquarters",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Central_Oregon_Locavore"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Chickpea_Institute"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Douglas_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Marion_County_Master_Gardeners_Association"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Chickpea_Institute"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Douglas_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Marion_County_Master_Gardeners_Association"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Central_Oregon_Locavore",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Douglas_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Marion_County_Master_Gardeners_Association"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Chickpea_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Marion_County_Master_Gardeners_Association"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Marion_County_Master_Gardeners_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Marion_County_Master_Gardeners_Association"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Marion_County_Master_Gardeners_Association"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Marion_County_Master_Gardeners_Association"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Marion_County_Master_Gardeners_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "SCBGP"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Marion_County_Master_Gardeners_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Natural_Plant_Products"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "SCBGP"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Natural_Plant_Products",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oreganic_Beef"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oreganic_Beef",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Oregon_Raspberry_&_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Oregon_Raspberry_and_Blackberry_Commission"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Raspberry_&_Blackberry_Commission",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Raspberry_and_Blackberry_Commission",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pacific_Coast_Fruit_Company"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pacific_Coast_Fruit_Company",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Pacific_Coast_Fruit_Company",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Pacific_Coast_Fruit_Company",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Pacific_Coast_Fruit_Company",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Pacific_Coast_Fruit_Company",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Pacific_Coast_Fruit_Company",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Pacific_Coast_Fruit_Company",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Pacific_Coast_Fruit_Company",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pacific_Coast_Fruit_Company",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Pacific_Coast_Fruit_Company",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Pacific_Coast_Fruit_Company",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Pacific_Coast_Fruit_Company",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Pacific_Coast_Fruit_Company",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Conservation_Alliance",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Conservation_Alliance",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "The_Conservation_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Conservation_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Conservation_Alliance",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Conservation_Alliance",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Food_Distribution_on_Indian_Reservations"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "USDA_Food_Distribution_on_Indian_Reservations",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Willamette_Valley_Grazing_Cohort",
+      "target": "Xerces_Society"
+    }
+  ]
+}

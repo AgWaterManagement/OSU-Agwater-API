@@ -1,0 +1,534 @@
+{
+  "nodes": [
+    {
+      "id": "1000_Friends_of_Oregon"
+    },
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "Benton_County_Farm_Bureau"
+    },
+    {
+      "id": "Central_Oregon_Landwatch"
+    },
+    {
+      "id": "Deck_Family_Farm"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Family_Farm_Alliance"
+    },
+    {
+      "id": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "id": "Table_Rock_CSA"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    }
+  ],
+  "links": [
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "4-H_Deschutes_County"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Central_Oregon_Landwatch"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Central_Oregon_Landwatch"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Central_Oregon_Landwatch"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    }
+  ]
+}

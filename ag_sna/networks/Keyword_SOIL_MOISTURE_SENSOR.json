@@ -1,0 +1,601 @@
+{
+  "nodes": [
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "City_of_Corvallis_Wastewater_Reclamation_Plant"
+    },
+    {
+      "id": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "id": "Corvallis_Wastewater_Department"
+    },
+    {
+      "id": "Luckiamute_Watershed_Council"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Redmond_Wastewater_Division"
+    },
+    {
+      "id": "Resilient_Forestry,_LLC"
+    },
+    {
+      "id": "Stevens_Water"
+    },
+    {
+      "id": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "id": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Xast_Sqit_Good_Rain_Farm"
+    }
+  ],
+  "links": [
+    {
+      "source": "AgAID_Institute",
+      "target": "City_of_Corvallis_Wastewater_Reclamation_Plant"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Redmond_Wastewater_Division"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Redmond_Wastewater_Division",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Stevens_Water"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Stevens_Water",
+      "target": "Umpqua_Basin_Water_Association_Inc"
+    },
+    {
+      "source": "Stevens_Water",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Stevens_Water",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Umpqua_Basin_Water_Association_Inc",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Umpqua_Basin_Water_Association_Inc",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Upper_Willamette_Soil_and_Water_Conservation_District",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "nodes": [
+    {
+      "id": "Confederated_Tribes_of_Grand_Ronde"
+    },
+    {
+      "id": "Cottage_Grove_Armory"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "Oregon_Forests_Forever"
+    },
+    {
+      "id": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "id": "The_Conservation_Alliance"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "Western_Rivers_Conservancy"
+    }
+  ],
+  "links": [
+    {
+      "source": "Confederated_Tribes_of_Grand_Ronde",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Confederated_Tribes_of_Grand_Ronde",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Confederated_Tribes_of_Grand_Ronde",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Confederated_Tribes_of_Grand_Ronde",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Confederated_Tribes_of_Grand_Ronde",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Confederated_Tribes_of_Grand_Ronde",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Confederated_Tribes_of_Grand_Ronde",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Confederated_Tribes_of_Grand_Ronde",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Confederated_Tribes_of_Grand_Ronde",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Confederated_Tribes_of_Grand_Ronde",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Forests_Forever"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Forests_Forever",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "The_Conservation_Alliance",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "The_Conservation_Alliance",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Conservation_Alliance",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Western_Rivers_Conservancy"
+    }
+  ]
+}

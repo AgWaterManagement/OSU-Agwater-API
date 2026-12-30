@@ -1,0 +1,2932 @@
+{
+  "nodes": [
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "Agricultural_Research_Foundation"
+    },
+    {
+      "id": "Bird_Alliance_of_Oregon"
+    },
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Earth_Advantage"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Friends_of_Trees"
+    },
+    {
+      "id": "Green_Building_Initiative"
+    },
+    {
+      "id": "Hoyt_Arboretum"
+    },
+    {
+      "id": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "id": "Hydro_International"
+    },
+    {
+      "id": "Indigenize"
+    },
+    {
+      "id": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "National_Audubon_Society"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "New_Buildings_Institute"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "id": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "id": "Our_Children's_Trust"
+    },
+    {
+      "id": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "id": "Resilient_Forestry,_LLC"
+    },
+    {
+      "id": "Shaw_Industries"
+    },
+    {
+      "id": "The_Freshwater_Trust"
+    },
+    {
+      "id": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "US_Geological_Survey"
+    },
+    {
+      "id": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "id": "Wilbur_Ellis"
+    }
+  ],
+  "links": [
+    {
+      "source": "AgAID_Institute",
+      "target": "Agricultural_Research_Foundation"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Bird_Alliance_of_Oregon"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Friends_of_Trees"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Indigenize"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Bird_Alliance_of_Oregon"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Friends_of_Trees"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Friends_of_Trees"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Bird_Alliance_of_Oregon",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Friends_of_Trees"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Friends_of_Trees"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Friends_of_Trees"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Friends_of_Trees"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Hydro_International"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Indigenize"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Hydro_International",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Klamath_Basin_Rangeland_Trust"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Indigenize",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Indigenize",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Indigenize",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Indigenize",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Indigenize",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Indigenize",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Indigenize",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Indigenize",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Indigenize",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Indigenize",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Klamath_Basin_Rangeland_Trust",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Agricultural_Chemicals_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "Oregon_Friends_of_Shelter_Animals"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Agricultural_Chemicals_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Friends_of_Shelter_Animals",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Oregonians_for_Food_and_Shelter"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Oregonians_for_Food_and_Shelter",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Shaw_Industries",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Shaw_Industries",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "Shaw_Industries",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Shaw_Industries",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Shaw_Industries",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Shaw_Industries",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Shaw_Industries",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "Shaw_Industries",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Japanese_Garden_Foundation_of_Oregon"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Japanese_Garden_Foundation_of_Oregon",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "The_Japanese_Garden_Foundation_of_Oregon",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Japanese_Garden_Foundation_of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Japanese_Garden_Foundation_of_Oregon",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Japanese_Garden_Foundation_of_Oregon",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "The_Japanese_Garden_Foundation_of_Oregon",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "Western_Forestry_and_Conservation_Association"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Western_Forestry_and_Conservation_Association",
+      "target": "Wilbur_Ellis"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "Avion_Water"
+    },
+    {
+      "id": "Deschutes_River_Anglers"
+    },
+    {
+      "id": "Forests_Forever"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "id": "New_Buildings_Institute"
+    },
+    {
+      "id": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    }
+  ],
+  "links": [
+    {
+      "source": "Avion_Water",
+      "target": "Deschutes_River_Anglers"
+    },
+    {
+      "source": "Avion_Water",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Avion_Water",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Avion_Water",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Avion_Water",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Avion_Water",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Avion_Water",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    }
+  ]
+}

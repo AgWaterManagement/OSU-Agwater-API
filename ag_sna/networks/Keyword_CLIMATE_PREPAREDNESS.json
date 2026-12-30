@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    {
+      "id": "Friends_of_Trees"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Trees_For_Life_Oregon"
+    }
+  ],
+  "links": [
+    {
+      "source": "Friends_of_Trees",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Trees_For_Life_Oregon"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Trees_For_Life_Oregon"
+    }
+  ]
+}

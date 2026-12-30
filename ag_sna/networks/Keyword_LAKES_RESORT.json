@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {
+      "id": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "id": "Oregon_Department_of_Fish_and_Wildlife"
+    }
+  ],
+  "links": [
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    }
+  ]
+}

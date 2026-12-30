@@ -1,0 +1,6561 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "Deck_Family_Farm"
+    },
+    {
+      "id": "Douglas_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Forage_Information_System"
+    },
+    {
+      "id": "Friends_of_Family_Farmers"
+    },
+    {
+      "id": "Home_Orchard_Education_Center"
+    },
+    {
+      "id": "Hummingbird_Wholesale"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "Klamath_Water_Users_Association"
+    },
+    {
+      "id": "Learning_Gardens_Laboratory"
+    },
+    {
+      "id": "LocalHarvest"
+    },
+    {
+      "id": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "id": "Marion_Ag"
+    },
+    {
+      "id": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "id": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Organic_Coalition"
+    },
+    {
+      "id": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "id": "Oregon_Seed_Association"
+    },
+    {
+      "id": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Oregon_Wild"
+    },
+    {
+      "id": "Organic_Materials_Review_Institute"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Oshala_Farm"
+    },
+    {
+      "id": "Our_Family_Farms"
+    },
+    {
+      "id": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "id": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Rhythm_Seed_Farm"
+    },
+    {
+      "id": "SCBGP"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "id": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "id": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "id": "Suterra_LLC"
+    },
+    {
+      "id": "The_Oregon_Seed_Association"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "Western_Environmental_Law_Center"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Douglas_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Home_Orchard_Education_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Douglas_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Home_Orchard_Education_Center"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Home_Orchard_Education_Center"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Douglas_Soil_and_Water_Conservation_District",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Home_Orchard_Education_Center"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Home_Orchard_Education_Center"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Home_Orchard_Education_Center"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Home_Orchard_Education_Center"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Home_Orchard_Education_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "SCBGP"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Klamath_Water_Users_Association"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "SCBGP"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Learning_Gardens_Laboratory"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Klamath_Water_Users_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Learning_Gardens_Laboratory",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "SCBGP"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Soil_and_Water_Conservation_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Soil_and_Water_Conservation_Commission"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Soil_and_Water_Conservation_Districts"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Commission",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Soil_and_Water_Conservation_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Districts",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Society",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Society",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Society",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Society",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Society",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Society",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Western_Environmental_Law_Center",
+      "target": "Xerces_Society"
+    }
+  ]
+}

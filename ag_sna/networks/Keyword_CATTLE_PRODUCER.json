@@ -1,0 +1,1182 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "A_Greener_World"
+    },
+    {
+      "id": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Family_Farm_Alliance"
+    },
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "Linn_County_Farm_Bureau"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Oregon_CattleWomen"
+    },
+    {
+      "id": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "id": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "id": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "id": "Oregon_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "SCBGP"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Willamette_Valley_Grazing_Cohort"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "A_Greener_World"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "SCBGP"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_CattleWomen"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_CattleWomen",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    }
+  ]
+}

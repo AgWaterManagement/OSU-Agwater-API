@@ -1,0 +1,2491 @@
+{
+  "nodes": [
+    {
+      "id": "American_Red_Cross"
+    },
+    {
+      "id": "Bend_Wastewater_Plant"
+    },
+    {
+      "id": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "id": "Brigham_Fish_Market"
+    },
+    {
+      "id": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "id": "Deschutes_Land_Trust"
+    },
+    {
+      "id": "Deschutes_River_Conservancy"
+    },
+    {
+      "id": "Dot_Ranch"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Federal_Aviation_Administration"
+    },
+    {
+      "id": "Friends_of_Cascade_Siskiyou_National_Monument"
+    },
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "High_Desert_Partnership"
+    },
+    {
+      "id": "Hood_River_Alliance_Church"
+    },
+    {
+      "id": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "id": "Mayfield_Dairy"
+    },
+    {
+      "id": "National_Audubon_Society"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "id": "OSU_Extension"
+    },
+    {
+      "id": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "id": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "id": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "id": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "id": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "id": "Pack_Llama_Trail_Association"
+    },
+    {
+      "id": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "id": "Salmon_King_Fisheries"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "id": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "id": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "id": "Wildwood_Recreation_Site"
+    }
+  ],
+  "links": [
+    {
+      "source": "American_Red_Cross",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Brigham_Fish_Market"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Deschutes_Land_Trust"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Dot_Ranch"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Federal_Aviation_Administration"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Friends_of_Cascade_Siskiyou_National_Monument"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Hood_River_Alliance_Church"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Brigham_Fish_Market"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Deschutes_Land_Trust"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Dot_Ranch"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Federal_Aviation_Administration"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Friends_of_Cascade_Siskiyou_National_Monument"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Hood_River_Alliance_Church"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Brigham_Fish_Market"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Deschutes_Land_Trust"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Dot_Ranch"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Federal_Aviation_Administration"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Friends_of_Cascade_Siskiyou_National_Monument"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Hood_River_Alliance_Church"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Deschutes_Land_Trust"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Dot_Ranch"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Federal_Aviation_Administration"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Friends_of_Cascade_Siskiyou_National_Monument"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Hood_River_Alliance_Church"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Brigham_Fish_Market",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Deschutes_Land_Trust"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Dot_Ranch"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Federal_Aviation_Administration"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Friends_of_Cascade_Siskiyou_National_Monument"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Hood_River_Alliance_Church"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Dot_Ranch"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Federal_Aviation_Administration"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Friends_of_Cascade_Siskiyou_National_Monument"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Hood_River_Alliance_Church"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Deschutes_Land_Trust",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Dot_Ranch"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Federal_Aviation_Administration"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Friends_of_Cascade_Siskiyou_National_Monument"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Hood_River_Alliance_Church"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Federal_Aviation_Administration"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Friends_of_Cascade_Siskiyou_National_Monument"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Hood_River_Alliance_Church"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Dot_Ranch",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Federal_Aviation_Administration"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Friends_of_Cascade_Siskiyou_National_Monument"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Hood_River_Alliance_Church"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Friends_of_Cascade_Siskiyou_National_Monument"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Hood_River_Alliance_Church"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Federal_Aviation_Administration",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Hood_River_Alliance_Church"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Friends_of_Cascade_Siskiyou_National_Monument",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "High_Desert_Partnership"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Hood_River_Alliance_Church"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Hood_River_Alliance_Church"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "High_Desert_Partnership",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Lan_Su_Chinese_Garden"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Hood_River_Alliance_Church",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "Mayfield_Dairy"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Lan_Su_Chinese_Garden",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Mayfield_Dairy",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Nestucca_Bay_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "OSU_Extension"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Nestucca_Bay_National_Wildlife_Refuge",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "OSU_Extension",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Humane_Society_Portland_Campus"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Oregon_Humane_Society_Portland_Campus",
+      "target": "Oregon_Humane_Society_Salem_Campus"
+    },
+    {
+      "source": "Oregon_Humane_Society_Portland_Campus",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Oregon_Humane_Society_Portland_Campus",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Humane_Society_Portland_Campus",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Oregon_Humane_Society_Portland_Campus",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Humane_Society_Portland_Campus",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Humane_Society_Portland_Campus",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Oregon_Humane_Society_Portland_Campus",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Humane_Society_Portland_Campus",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Humane_Society_Portland_Campus",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Humane_Society_Portland_Campus",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Oregon_Humane_Society_Salem_Campus",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Oregon_Humane_Society_Salem_Campus",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Oregon_Humane_Society_Salem_Campus",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Oregon_Humane_Society_Salem_Campus",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Humane_Society_Salem_Campus",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Humane_Society_Salem_Campus",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Oregon_Humane_Society_Salem_Campus",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Humane_Society_Salem_Campus",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Humane_Society_Salem_Campus",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Humane_Society_Salem_Campus",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "Ridgefield_National_Wildlife_Refuge_Administrative_Office"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "Salmon_King_Fisheries"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Ridgefield_National_Wildlife_Refuge_Administrative_Office",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Salmon_King_Fisheries",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Salmon_King_Fisheries",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Salmon_King_Fisheries",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Salmon_King_Fisheries",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Salmon_King_Fisheries",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Salmon_King_Fisheries",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Salmon_King_Fisheries",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "Tree_Ripe_Fruit_Co",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Tree_Ripe_Fruit_Co",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Tree_Ripe_Fruit_Co",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Tree_Ripe_Fruit_Co",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Services",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Services",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Services",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Station",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Station",
+      "target": "Wildwood_Recreation_Site"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "Wildwood_Recreation_Site"
+    }
+  ]
+}

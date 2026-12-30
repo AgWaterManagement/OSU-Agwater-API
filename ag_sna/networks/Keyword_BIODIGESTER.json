@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "CTUIR_Department_of_Natural_Resources"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Green_Empowerment"
+    },
+    {
+      "id": "Oregon_Tilth"
+    }
+  ],
+  "links": [
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "CTUIR_Department_of_Natural_Resources",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Green_Empowerment"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Green_Empowerment",
+      "target": "Oregon_Tilth"
+    }
+  ]
+}

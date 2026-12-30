@@ -1,0 +1,2491 @@
+{
+  "nodes": [
+    {
+      "id": "American_Red_Cross"
+    },
+    {
+      "id": "Ashland_Wastewater_Treatment"
+    },
+    {
+      "id": "Bend_Wastewater_Plant"
+    },
+    {
+      "id": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "id": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "id": "Cascade_Mycological_Society"
+    },
+    {
+      "id": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "id": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "id": "Defenders_of_Wildlife"
+    },
+    {
+      "id": "Deschutes_River_Conservancy"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Family_Farm_Alliance"
+    },
+    {
+      "id": "Forests_Forever"
+    },
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "id": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "id": "National_Audubon_Society"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "id": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "id": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "id": "Oregon_Sugar_Artists"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Our_Streets"
+    },
+    {
+      "id": "Returning_Veterans_Project"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "US_Geological_Survey"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "id": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "id": "Xast_Sqit_Good_Rain_Farm"
+    }
+  ],
+  "links": [
+    {
+      "source": "American_Red_Cross",
+      "target": "Ashland_Wastewater_Treatment"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Cascade_Mycological_Society"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "American_Red_Cross",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Cascade_Mycological_Society"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Ashland_Wastewater_Treatment",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Cascade_Mycological_Society"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Brookings-Harbor_Garden_Club"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Cascade_Mycological_Society"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Cascade_Mycological_Society"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Brookings-Harbor_Garden_Club",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Cascade_Mycological_Society",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Columbia_River_Inter_Tribal_Fish_Commission"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Columbia_River_Inter_Tribal_Fish_Commission",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Sugar_Artists"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Sugar_Artists",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Sugar_Artists",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Sugar_Artists",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Sugar_Artists",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Sugar_Artists",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Sugar_Artists",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Oregon_Sugar_Artists",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Sugar_Artists",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Sugar_Artists",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Sugar_Artists",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Sugar_Artists",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Oregon_Sugar_Artists",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "Returning_Veterans_Project"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Returning_Veterans_Project",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Returning_Veterans_Project",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Returning_Veterans_Project",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Returning_Veterans_Project",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Returning_Veterans_Project",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "Returning_Veterans_Project",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "Wildwood_Farm_Sanctuary_and_Preserve"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Wildwood_Farm_Sanctuary_and_Preserve",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    }
+  ]
+}

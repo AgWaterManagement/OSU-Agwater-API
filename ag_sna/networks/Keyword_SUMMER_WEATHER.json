@@ -1,0 +1,996 @@
+{
+  "nodes": [
+    {
+      "id": "Clackamas_River_Basin_Council"
+    },
+    {
+      "id": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "id": "Confederated_Tribes_of_Warm_Springs"
+    },
+    {
+      "id": "Earth_Advantage"
+    },
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "Johnson_Creek_Watershed_Council"
+    },
+    {
+      "id": "Malheur_National_Forest"
+    },
+    {
+      "id": "Master_Gardener_Association___Washington_County"
+    },
+    {
+      "id": "Mckenzie_Watershed_Alliance"
+    },
+    {
+      "id": "Mount_Pisgah_Arboretum"
+    },
+    {
+      "id": "National_Audubon_Society"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Oregon_Hop_Growers'_Association"
+    },
+    {
+      "id": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "id": "Pack_Llama_Trail_Association"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Simnasho_Longhouse"
+    },
+    {
+      "id": "Suterra_LLC"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "id": "West_Multnomah_SWCD"
+    },
+    {
+      "id": "Willamette_Valley_Outfitters"
+    }
+  ],
+  "links": [
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Columbia_Gorge_Fruit_Growers"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Confederated_Tribes_of_Warm_Springs"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Johnson_Creek_Watershed_Council"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Master_Gardener_Association___Washington_County"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Mckenzie_Watershed_Alliance"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Mount_Pisgah_Arboretum"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Oregon_Hop_Growers'_Association"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Clackamas_River_Basin_Council",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Confederated_Tribes_of_Warm_Springs"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Johnson_Creek_Watershed_Council"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Master_Gardener_Association___Washington_County"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Mckenzie_Watershed_Alliance"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Mount_Pisgah_Arboretum"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Hop_Growers'_Association"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Columbia_Gorge_Fruit_Growers",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Johnson_Creek_Watershed_Council"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Master_Gardener_Association___Washington_County"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Mckenzie_Watershed_Alliance"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Mount_Pisgah_Arboretum"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Oregon_Hop_Growers'_Association"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Johnson_Creek_Watershed_Council"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Master_Gardener_Association___Washington_County"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Mckenzie_Watershed_Alliance"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Mount_Pisgah_Arboretum"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_Hop_Growers'_Association"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Johnson_Creek_Watershed_Council"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Washington_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Mckenzie_Watershed_Alliance"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Mount_Pisgah_Arboretum"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Hop_Growers'_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Malheur_National_Forest"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Master_Gardener_Association___Washington_County"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Mckenzie_Watershed_Alliance"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Mount_Pisgah_Arboretum"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Oregon_Hop_Growers'_Association"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Johnson_Creek_Watershed_Council",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Master_Gardener_Association___Washington_County"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Mckenzie_Watershed_Alliance"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Mount_Pisgah_Arboretum"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Oregon_Hop_Growers'_Association"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Malheur_National_Forest",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "Mckenzie_Watershed_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "Mount_Pisgah_Arboretum"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "Oregon_Hop_Growers'_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Washington_County",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Mckenzie_Watershed_Alliance",
+      "target": "Mount_Pisgah_Arboretum"
+    },
+    {
+      "source": "Mckenzie_Watershed_Alliance",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Mckenzie_Watershed_Alliance",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Mckenzie_Watershed_Alliance",
+      "target": "Oregon_Hop_Growers'_Association"
+    },
+    {
+      "source": "Mckenzie_Watershed_Alliance",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Mckenzie_Watershed_Alliance",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Mckenzie_Watershed_Alliance",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Mckenzie_Watershed_Alliance",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Mckenzie_Watershed_Alliance",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Mckenzie_Watershed_Alliance",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Mckenzie_Watershed_Alliance",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Mckenzie_Watershed_Alliance",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Mckenzie_Watershed_Alliance",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Mount_Pisgah_Arboretum",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Mount_Pisgah_Arboretum",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Mount_Pisgah_Arboretum",
+      "target": "Oregon_Hop_Growers'_Association"
+    },
+    {
+      "source": "Mount_Pisgah_Arboretum",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Mount_Pisgah_Arboretum",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Mount_Pisgah_Arboretum",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Mount_Pisgah_Arboretum",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Mount_Pisgah_Arboretum",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Mount_Pisgah_Arboretum",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Mount_Pisgah_Arboretum",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Mount_Pisgah_Arboretum",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Mount_Pisgah_Arboretum",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Hop_Growers'_Association"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Hop_Growers'_Association"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Hop_Growers'_Association",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Hop_Growers'_Association",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Oregon_Hop_Growers'_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Hop_Growers'_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Hop_Growers'_Association",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Oregon_Hop_Growers'_Association",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Hop_Growers'_Association",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Hop_Growers'_Association",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Hop_Growers'_Association",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Pack_Llama_Trail_Association"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Pack_Llama_Trail_Association",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Simnasho_Longhouse",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Simnasho_Longhouse",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Simnasho_Longhouse",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Simnasho_Longhouse",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "Willamette_Valley_Outfitters"
+    },
+    {
+      "source": "West_Multnomah_SWCD",
+      "target": "Willamette_Valley_Outfitters"
+    }
+  ]
+}

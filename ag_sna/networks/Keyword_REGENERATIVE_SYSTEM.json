@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "Benton_SWCD"
+    },
+    {
+      "id": "Benton_Soil_And_Water_Conservation_District"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "Meat_Collective_Alliance"
+    },
+    {
+      "id": "Shaniko_Wool_Company"
+    }
+  ],
+  "links": [
+    {
+      "source": "Benton_SWCD",
+      "target": "Benton_Soil_And_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Shaniko_Wool_Company"
+    }
+  ]
+}

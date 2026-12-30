@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "National_Audubon_Society"
+    },
+    {
+      "id": "Polk_County_Livestock_Association"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "National_Farm_to_School_Network"
+    }
+  ],
+  "links": [
+    {
+      "source": "Farm_Forward",
+      "target": "National_Farm_to_School_Network"
+    }
+  ]
+}

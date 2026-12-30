@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {
+      "id": "Salmon_Safe"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    }
+  ],
+  "links": [
+    {
+      "source": "Salmon_Safe",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    }
+  ]
+}

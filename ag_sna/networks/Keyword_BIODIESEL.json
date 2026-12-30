@@ -1,0 +1,1281 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "Agricultural_Research_Foundation"
+    },
+    {
+      "id": "Bend_Wastewater_Plant"
+    },
+    {
+      "id": "Columbia_Riverkeeper"
+    },
+    {
+      "id": "Columbia_Willamette_Clean_Cities_Coalition"
+    },
+    {
+      "id": "Cottage_Grove_Armory"
+    },
+    {
+      "id": "Forage_Information_System"
+    },
+    {
+      "id": "Forests_Forever"
+    },
+    {
+      "id": "Forth_Mobility_Fund"
+    },
+    {
+      "id": "Green_Building_Initiative"
+    },
+    {
+      "id": "Linn_County_Farm_Bureau"
+    },
+    {
+      "id": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "id": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Country_Fair"
+    },
+    {
+      "id": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Department_of_Energy"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "id": "Oregon_Seed_Association"
+    },
+    {
+      "id": "Oregon_Taste"
+    },
+    {
+      "id": "Rhythm_Seed_Farm"
+    },
+    {
+      "id": "The_Oregon_Seed_Association"
+    },
+    {
+      "id": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "id": "Zenger_Farm"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Agricultural_Research_Foundation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Columbia_Willamette_Clean_Cities_Coalition"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Columbia_Willamette_Clean_Cities_Coalition"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Columbia_Riverkeeper"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Columbia_Willamette_Clean_Cities_Coalition"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Columbia_Willamette_Clean_Cities_Coalition"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Columbia_Willamette_Clean_Cities_Coalition",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Low_Input_Viticulture_and_Enology"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Ogle_County_Farm_Bureau"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Low_Input_Viticulture_and_Enology",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Country_Fair"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Ogle_County_Farm_Bureau",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_Country_Fair_Administration"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Country_Fair_Administration",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Department_of_Energy"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Energy",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Heritage_Tree_Committee",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Heritage_Tree_Committee",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Heritage_Tree_Committee",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Heritage_Tree_Committee",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Heritage_Tree_Committee",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Heritage_Tree_Committee",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Willamette_Valley_Oilseed_Producers_Association"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Willamette_Valley_Oilseed_Producers_Association",
+      "target": "Zenger_Farm"
+    }
+  ]
+}

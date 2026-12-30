@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {
+      "id": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "id": "North_American_Truffle_Growers_Association"
+    }
+  ],
+  "links": [
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "North_American_Truffle_Growers_Association"
+    }
+  ]
+}

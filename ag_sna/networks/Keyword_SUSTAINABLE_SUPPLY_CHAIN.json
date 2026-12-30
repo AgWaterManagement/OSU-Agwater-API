@@ -1,0 +1,306 @@
+{
+  "nodes": [
+    {
+      "id": "A_Greener_World"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Forth_Mobility_Fund"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "Ocean_Outcomes"
+    },
+    {
+      "id": "Oregon_Mass_Timber_Coalition"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Shaniko_Wool_Company"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    }
+  ],
+  "links": [
+    {
+      "source": "A_Greener_World",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Mass_Timber_Coalition"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Mass_Timber_Coalition"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Mass_Timber_Coalition"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Mass_Timber_Coalition"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Mass_Timber_Coalition"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Mass_Timber_Coalition"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Mass_Timber_Coalition",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Mass_Timber_Coalition",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oregon_Mass_Timber_Coalition",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Mass_Timber_Coalition",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Mass_Timber_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    }
+  ]
+}

@@ -1,0 +1,826 @@
+{
+  "nodes": [
+    {
+      "id": "Benton_SWCD"
+    },
+    {
+      "id": "Benton_Soil_And_Water_Conservation_District"
+    },
+    {
+      "id": "Defenders_of_Wildlife"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Linn_County_Farm_Bureau"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "id": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "id": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "id": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Shaniko_Wool_Company"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "Western_Rivers_Conservancy"
+    },
+    {
+      "id": "Willamette_Valley_Grazing_Cohort"
+    }
+  ],
+  "links": [
+    {
+      "source": "Benton_SWCD",
+      "target": "Benton_Soil_And_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Benton_SWCD",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Defenders_of_Wildlife"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Benton_Soil_And_Water_Conservation_District",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Defenders_of_Wildlife",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Shaniko_Wool_Company",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Western_Rivers_Conservancy"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Western_Rivers_Conservancy",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    }
+  ]
+}

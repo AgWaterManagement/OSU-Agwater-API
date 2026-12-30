@@ -1,0 +1,259 @@
+{
+  "nodes": [
+    {
+      "id": "Bend_Wastewater_Plant"
+    },
+    {
+      "id": "City_of_Corvallis_Wastewater_Reclamation_Plant"
+    },
+    {
+      "id": "Corvallis_Wastewater_Department"
+    },
+    {
+      "id": "Deschutes_River_Conservancy"
+    },
+    {
+      "id": "Earth_Advantage"
+    },
+    {
+      "id": "Green_Building_Initiative"
+    },
+    {
+      "id": "Horizon_Distributors"
+    },
+    {
+      "id": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "Thompson_Pump_and_Irrigation,_Inc"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "City_of_Corvallis_Wastewater_Reclamation_Plant"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Thompson_Pump_and_Irrigation,_Inc"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Thompson_Pump_and_Irrigation,_Inc"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Deschutes_River_Conservancy"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Thompson_Pump_and_Irrigation,_Inc"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Earth_Advantage"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Thompson_Pump_and_Irrigation,_Inc"
+    },
+    {
+      "source": "Deschutes_River_Conservancy",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Thompson_Pump_and_Irrigation,_Inc"
+    },
+    {
+      "source": "Earth_Advantage",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Thompson_Pump_and_Irrigation,_Inc"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Klamath_Falls_Wastewater_Plant"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Thompson_Pump_and_Irrigation,_Inc"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Thompson_Pump_and_Irrigation,_Inc"
+    },
+    {
+      "source": "Klamath_Falls_Wastewater_Plant",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Thompson_Pump_and_Irrigation,_Inc"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Thompson_Pump_and_Irrigation,_Inc",
+      "target": "Xerces_Society"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import os
 import smtplib
 import json
+import numpy as np
 from email.message import EmailMessage
 from flask import current_app
 from utils.helpers import calculate_saturation_vapor_pressure

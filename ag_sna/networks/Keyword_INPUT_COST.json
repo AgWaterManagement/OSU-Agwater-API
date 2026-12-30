@@ -1,0 +1,4284 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "id": "Benton_County_Farm_Bureau"
+    },
+    {
+      "id": "Cascade_Canine_Rescue_East_and_West"
+    },
+    {
+      "id": "Deck_Family_Farm"
+    },
+    {
+      "id": "Family_Farm_Alliance"
+    },
+    {
+      "id": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "Linn_County_Farm_Bureau"
+    },
+    {
+      "id": "Malheur_Watershed_Council"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "id": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "id": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Aglink"
+    },
+    {
+      "id": "Oregon_Blueberry_Commission"
+    },
+    {
+      "id": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "id": "Oregon_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "id": "Oregon_Organic_Coalition"
+    },
+    {
+      "id": "Oregon_Seed_Association"
+    },
+    {
+      "id": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Oregon_Wheat"
+    },
+    {
+      "id": "Oregon_Wheat_Commission"
+    },
+    {
+      "id": "Oregon_Wheat_Foundation"
+    },
+    {
+      "id": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "id": "Our_Family_Farms"
+    },
+    {
+      "id": "Polk_County_Livestock_Association"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Suterra_LLC"
+    },
+    {
+      "id": "The_Freshwater_Trust"
+    },
+    {
+      "id": "The_Oregon_Seed_Association"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Cascade_Canine_Rescue_East_and_West"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Cascade_Canine_Rescue_East_and_West"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Cascade_Canine_Rescue_East_and_West"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Cascade_Canine_Rescue_East_and_West",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Holt_Ag_Solutions_-_Prineville"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Holt_Ag_Solutions_-_Prineville",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Morrow_County_Grain_Growers_Inc"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Morrow_County_Grain_Growers_Inc",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Blueberry_Commission"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Blueberry_Commission",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Climate_and_Agriculture_Network",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Oregon_Wheat_Foundation"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Wheat_Foundation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Our_Family_Farms"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Our_Family_Farms",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Snake_River_Sugarbeet_Growers_Association"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Snake_River_Sugarbeet_Growers_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Xerces_Society"
+    }
+  ]
+}

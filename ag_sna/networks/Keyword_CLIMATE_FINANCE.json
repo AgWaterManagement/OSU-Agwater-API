@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Forests_Forever"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    }
+  ]
+}

@@ -1,0 +1,3087 @@
+{
+  "nodes": [
+    {
+      "id": "Applegate_Partnership_&_Watershed_Council"
+    },
+    {
+      "id": "Applegate_Partnership_and_Watershed_Council"
+    },
+    {
+      "id": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "id": "Columbia_Slough_Watershed_Council"
+    },
+    {
+      "id": "Community_Garden_Club_of_Camas_Washougal_Washington"
+    },
+    {
+      "id": "Cottage_Grove_Armory"
+    },
+    {
+      "id": "Deschutes_River_Anglers"
+    },
+    {
+      "id": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "id": "Enchanted_Rocks_Preserve"
+    },
+    {
+      "id": "Forage_Information_System"
+    },
+    {
+      "id": "Forest_Park_Conservancy"
+    },
+    {
+      "id": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "id": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "id": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "id": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "id": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "id": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "id": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "id": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "id": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "id": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "id": "Pear_Bureau_Northwest"
+    },
+    {
+      "id": "Portland_Cider_Company"
+    },
+    {
+      "id": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "id": "USA_Pears"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Applegate_Partnership_and_Watershed_Council"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Columbia_Slough_Watershed_Council"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Community_Garden_Club_of_Camas_Washougal_Washington"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Deschutes_River_Anglers"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Enchanted_Rocks_Preserve"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Forest_Park_Conservancy"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Applegate_Partnership_&_Watershed_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Columbia_Slough_Watershed_Council"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Community_Garden_Club_of_Camas_Washougal_Washington"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Deschutes_River_Anglers"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Enchanted_Rocks_Preserve"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Forest_Park_Conservancy"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Applegate_Partnership_and_Watershed_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Columbia_Slough_Watershed_Council"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Community_Garden_Club_of_Camas_Washougal_Washington"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Deschutes_River_Anglers"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Enchanted_Rocks_Preserve"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Forest_Park_Conservancy"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Community_Garden_Club_of_Camas_Washougal_Washington"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Deschutes_River_Anglers"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Enchanted_Rocks_Preserve"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Forest_Park_Conservancy"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Columbia_Slough_Watershed_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Deschutes_River_Anglers"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Enchanted_Rocks_Preserve"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Forest_Park_Conservancy"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Community_Garden_Club_of_Camas_Washougal_Washington",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Deschutes_River_Anglers"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Enchanted_Rocks_Preserve"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Forest_Park_Conservancy"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Enchanted_Rocks_Preserve"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Forest_Park_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Deschutes_River_Anglers",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Enchanted_Rocks_Preserve"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Forest_Park_Conservancy"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Forest_Park_Conservancy"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Enchanted_Rocks_Preserve",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Forest_Park_Conservancy"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Forest_Park_Conservancy",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Friends_of_the_Columbia_Gorge"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Friends_of_the_Columbia_Gorge_Land_Trust"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Friends_of_the_Columbia_Gorge_Land_Trust",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_CattleWomen,_Inc"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen's_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_CattleWomen,_Inc",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Cattlemen\u2019s_Association"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Cattlemen's_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Cattlemen\u2019s_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Pear_Bureau_Northwest"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "Portland_Cider_Company"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Pear_Bureau_Northwest",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Portland_Cider_Company",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Portland_Cider_Company",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Portland_Cider_Company",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Portland_Cider_Company",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Portland_Cider_Company",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Portland_Cider_Company",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Portland_Cider_Company",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Portland_Cider_Company",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Tri-County_Farms_Fresh_Produce"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Tri-County_Farms_Fresh_Produce",
+      "target": "USA_Pears"
+    },
+    {
+      "source": "Tri-County_Farms_Fresh_Produce",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Tri-County_Farms_Fresh_Produce",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "Tri-County_Farms_Fresh_Produce",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Tri-County_Farms_Fresh_Produce",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USA_Pears",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "USA_Pears",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "USA_Pears",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "USA_Pears",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "US_Fish_and_Wildlife_Station"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Station",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Station",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "Xerces_Society"
+    }
+  ]
+}

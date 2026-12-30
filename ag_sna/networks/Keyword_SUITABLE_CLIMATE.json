@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Forage_Information_System"
+    },
+    {
+      "id": "Forests_Forever"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Truffle_Festival"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    }
+  ]
+}

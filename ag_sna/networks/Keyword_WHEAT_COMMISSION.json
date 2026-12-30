@@ -1,0 +1,471 @@
+{
+  "nodes": [
+    {
+      "id": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "id": "Agricultural_Research_Foundation"
+    },
+    {
+      "id": "Cattlemen's_Beef_Board"
+    },
+    {
+      "id": "Malheur_Watershed_Council"
+    },
+    {
+      "id": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "id": "Oregon_Aglink"
+    },
+    {
+      "id": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "id": "Oregon_Beef_Council"
+    },
+    {
+      "id": "Oregon_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Wheat"
+    },
+    {
+      "id": "Oregon_Wheat_Commission"
+    },
+    {
+      "id": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "id": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "id": "Pacific_Northwest_Grain_and_Feed_Association"
+    }
+  ],
+  "links": [
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Agricultural_Research_Foundation"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Cattlemen's_Beef_Board"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Cattlemen's_Beef_Board"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "source": "Cattlemen's_Beef_Board",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Agriculture_in_the_Classroom"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Beef_Council"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "source": "Oregon_Agriculture_in_the_Classroom",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Farm_Bureau"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "source": "Oregon_Beef_Council",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "source": "Oregon_Farm_Bureau",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Wheat"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Oregon_Wheat_Commission"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "source": "Oregon_Wheat",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Oregon_Wheat_Growers_League"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Commission",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Pacific_Northwest_Grain_Feed_Association"
+    },
+    {
+      "source": "Oregon_Wheat_Growers_League",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    },
+    {
+      "source": "Pacific_Northwest_Grain_Feed_Association",
+      "target": "Pacific_Northwest_Grain_and_Feed_Association"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:awdb="http://www.wcc.nrcs.usda.gov/ns/awdbWebService">
+  <soapenv:Header/>
+  <soapenv:Body>
+    <awdb:getData>
+      <stationTriplets>304:OR:SNTL</stationTriplets>
+      <elementCd>WTEQ</elementCd>
+      <ordinal>1</ordinal>
+      <duration>DAILY</duration>
+      <getFlags>false</getFlags>
+      <beginDate>2026-04-10</beginDate>
+      <endDate>2026-04-17</endDate>
+    </awdb:getData>
+  </soapenv:Body>
+</soapenv:Envelope>

@@ -1,0 +1,177 @@
+{
+  "nodes": [
+    {
+      "id": "Columbia_Riverkeeper"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "New_Buildings_Institute"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "id": "Our_Children's_Trust"
+    },
+    {
+      "id": "Our_Streets"
+    },
+    {
+      "id": "The_Environmental_Center"
+    },
+    {
+      "id": "Western_Environmental_Law_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Columbia_Riverkeeper",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "The_Environmental_Center"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "The_Environmental_Center",
+      "target": "Western_Environmental_Law_Center"
+    }
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "nodes": [
+    {
+      "id": "American_Rose_Society___Rogue_Valley_Rose_Society"
+    },
+    {
+      "id": "Bend_Wastewater_Plant"
+    },
+    {
+      "id": "Confederated_Tribes_of_Warm_Springs"
+    },
+    {
+      "id": "Forage_Information_System"
+    },
+    {
+      "id": "Grange_Co-op"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Oregon_Hydrologic_Designs_LLC"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "id": "Simnasho_Longhouse"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "US_Geological_Survey"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Confederated_Tribes_of_Warm_Springs"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Oregon_Hydrologic_Designs_LLC"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Confederated_Tribes_of_Warm_Springs"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Hydrologic_Designs_LLC"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Oregon_Hydrologic_Designs_LLC"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Confederated_Tribes_of_Warm_Springs",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Hydrologic_Designs_LLC"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Hydrologic_Designs_LLC"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Hydrologic_Designs_LLC"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Hydrologic_Designs_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Hydrologic_Designs_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Hydrologic_Designs_LLC"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Hydrologic_Designs_LLC",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Hydrologic_Designs_LLC",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Hydrologic_Designs_LLC",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Hydrologic_Designs_LLC",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Hydrologic_Designs_LLC",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Oregon_Hydrologic_Designs_LLC",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Hydrologic_Designs_LLC",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Hydrologic_Designs_LLC",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Pest_&_Pollinator_LLC"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Simnasho_Longhouse"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Pest_&_Pollinator_LLC",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Simnasho_Longhouse",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Simnasho_Longhouse",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Simnasho_Longhouse",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "Xerces_Society"
+    }
+  ]
+}

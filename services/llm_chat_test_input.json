@@ -1,0 +1,9 @@
+{
+  "query": "Suggestions for mitigating of drought when growing corn in Eastern Oregon",
+  "test_query": "What is the capital of Germany?",
+  "model": "gemma3",
+  "stream": true,
+  "chat_history": [],
+  "num_chunks": 10,
+  "use_RAG": true
+}

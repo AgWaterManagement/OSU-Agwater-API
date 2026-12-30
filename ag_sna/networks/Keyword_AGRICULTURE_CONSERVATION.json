@@ -1,0 +1,826 @@
+{
+  "nodes": [
+    {
+      "id": "Coalition_of_Oregon_Land_Trusts"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Family_Farm_Alliance"
+    },
+    {
+      "id": "Greater_Oregon_City_Watershed_Council"
+    },
+    {
+      "id": "Luckiamute_Watershed_Council"
+    },
+    {
+      "id": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "North_Santiam_Watershed"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "The_Freshwater_Trust"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    }
+  ],
+  "links": [
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Greater_Oregon_City_Watershed_Council"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Family_Farm_Alliance"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Greater_Oregon_City_Watershed_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Greater_Oregon_City_Watershed_Council"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Family_Farm_Alliance",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "Luckiamute_Watershed_Council"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Greater_Oregon_City_Watershed_Council",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Luckiamute_Watershed_Council",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "North_Santiam_Watershed"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "North_Santiam_Watershed",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Upper_Willamette_Soil_and_Water_Conservation_District"
+    }
+  ]
+}

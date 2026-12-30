@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "Hoyt_Arboretum"
+    },
+    {
+      "id": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "id": "New_Buildings_Institute"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "id": "Shaw_Industries"
+    }
+  ],
+  "links": [
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Shaw_Industries"
+    },
+    {
+      "source": "Oregon_Department_of_Human_Services_Self_Sufficiency_Office",
+      "target": "Shaw_Industries"
+    }
+  ]
+}

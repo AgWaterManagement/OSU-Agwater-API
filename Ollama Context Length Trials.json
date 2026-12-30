@@ -1,0 +1,169 @@
+Ollama Context Length Trials
+
+
+Current Hypothesis: Current system instruction prompt + 10 chunks of context (each chunk being 500 words) is approximately 
+
+4k Context Length
+
+
+{
+  "query": "What irrigation systems are most commonly used in Eastern Oregon?",
+  "model": "llama3.2",
+  "stream": false,
+  "num_chunks": 10,
+  "chat_history": [],
+  "use_RAG": true
+}
+
+{
+  "content_type": "llm_response",
+  "llm_response": "In Eastern Oregon, the most common irrigation systems used are:\n\n1. Center Pivot Irrigation: This is a widely used system that uses a central pivot point to rotate a row of pipes, distributing water evenly across the field.\n2. Linear Laterals: These pipes are laid out in a linear fashion along the length of the field and are typically used for smaller fields or areas with complex terrain.\n3. Drip Irrigation: This system delivers water directly to the roots of plants through tiny tubes and emitters, reducing evaporation and runoff.\n\nIn Eastern Oregon, where the soil is often deep and sandy, center pivot irrigation is particularly well-suited for farming crops such as potatoes, wheat, and barley.\n\nIt's worth noting that Eastern Oregon farmers also employ other specialized irrigation systems, like:\n\n1. Floating Irrigation: Used for rice and other aquatic crops.\n2. Sprinkler Systems: Used for smaller fields or orchards.\n\nThe choice of irrigation system depends on factors like crop type, soil type, water availability, and the specific needs of each farm.",
+  "referenced_documents": [
+    "DRI-CropET-Oregon-Intro.pdf",
+    "Economic Importance of NUID Water and Agriculture_final.pdf",
+    "Cuenca_em8530.pdf",
+    "The development and current challenges of irrigated agriculture.pdf",
+    "drought-heat-final-report61623-edited-71123.pdf",
+    "2025 IWRS Draft 2_public comment.pdf",
+    "Drought Plan 2023_Final.pdf"
+  ],
+  "referenced_titles": [
+    "Crop Evapotranspiration, Consumptive Use, and Open Water Evaporation for Oregon - Introduction",
+    "Economic Importance of Water and Agriculture Associated with the North Unit Irrigation District",
+    "Oregon Crop Water Use and Irrigation Requirements",
+    "The development and current challenges of irrigated agriculture in the western U.S",
+    "Beating the Heat: A Statewide Assessment of Drought and Heat Mitigation Practices (and Needs) with Oregon Farmers and Ranchers",
+    "Oregon’s Integrated Water Resources Strategy 2025-2031, Draft 2",
+    "Drought Resiliency for Jefferson County, Oregon"
+  ]
+}
+
+{
+  "query": "How does that compare to the systems used in Western Oregon?",
+  "model": "llama3.2",
+  "stream": false,
+  "num_chunks": 10,
+  "chat_history": [
+    {
+      "question": "What irrigation systems are most commonly used in Eastern Oregon?",
+      "answer": "In Eastern Oregon, the most common irrigation systems used are:\n\n1. Center Pivot Irrigation: This is a widely used system that uses a central pivot point to rotate a row of pipes, distributing water evenly across the field.\n2. Linear Laterals: These pipes are laid out in a linear fashion along the length of the field and are typically used for smaller fields or areas with complex terrain.\n3. Drip Irrigation: This system delivers water directly to the roots of plants through tiny tubes and emitters, reducing evaporation and runoff.\n\nIn Eastern Oregon, where the soil is often deep and sandy, center pivot irrigation is particularly well-suited for farming crops such as potatoes, wheat, and barley.\n\nIt's worth noting that Eastern Oregon farmers also employ other specialized irrigation systems, like:\n\n1. Floating Irrigation: Used for rice and other aquatic crops.\n2. Sprinkler Systems: Used for smaller fields or orchards.\n\nThe choice of irrigation system depends on factors like crop type, soil type, water availability, and the specific needs of each farm."
+    }
+  ],
+  "use_RAG": true
+}
+
+
+{
+  "content_type": "llm_response",
+  "llm_response": "I don't have any information about specific systems used in Western Oregon. Could you provide more context or clarify which systems you are referring to? I'd be happy to try and help if I can!",
+  "referenced_documents": [
+    "Cuenca_em8530.pdf",
+    "Soil-Monitoring-and-Measurement.pdf",
+    "AgWQStrategy.pdf",
+    "2025 IWRS Draft 2_public comment.pdf",
+    "15YearRecordReport.pdf"
+  ],
+  "referenced_titles": [
+    "Oregon Crop Water Use and Irrigation Requirements",
+    "Soil Water Monitoring and Measurement",
+    "Agricultural Water Quality Management Program Monitoring Strategy December 2017",
+    "Oregon’s Integrated Water Resources Strategy 2025-2031, Draft 2",
+    "Oregon Department of Agriculture’s Landscape Monitoring Project: A Fifteen Year Record of Riparian Change"
+  ]
+}
+
+Result: The LLM system is able to reference the additional context when generating its answer, but it is unable to reference any of the previous conversation history,
+even when that information is provided alongside the query.
+
+
+8k Context Length
+
+
+{
+  "query": "What was the first question that I asked in our conversation?",
+  "model": "llama3.2",
+  "stream": false,
+  "num_chunks": 10,
+  "chat_history": [
+    {
+      "question": "What irrigation systems are most commonly used in Eastern Oregon?",
+      "answer": "The provided text does not explicitly mention the most common irrigation systems used in Eastern Oregon. However, it does provide information on the types of crops grown and the factors that influence crop selection, such as drought tolerance and heat resistance.\n\nIn general, farmers in Eastern Oregon have reported using a variety of irrigation systems, including:\n\n1. Drip irrigation: This type of irrigation delivers water directly to the roots of plants, reducing evaporation and runoff.\n2. Center pivot irrigation: This system uses a central axis to rotate a series of sprinklers, providing a wide coverage area with efficient watering.\n3. Laterals and lateraler-booms: These systems use pipes or tubes to distribute water to individual fields or sections, often in conjunction with center pivots.\n\nThe text also mentions the importance of diversified irrigation strategies, such as using different crops that require varying amounts of water throughout the growing season. This approach can help spread out the demand for water and reduce stress on the water supply.\n\nIt is worth noting that the specific irrigation systems used in Eastern Oregon may vary depending on factors such as soil type, crop selection, and local regulations."
+    },
+    {
+      "question": "How does that compare to the systems used in Western Oregon?",
+      "answer": "The text does not provide explicit information on the types of irrigation systems used in Western Oregon. However, it can be inferred based on general knowledge of agricultural practices in the region.\n\nWestern Oregon is known for its fertile soils and mild climate, making it suitable for a wide range of crops, including fruits, vegetables, and grains. The most common irrigation systems used in Western Oregon may include:\n\n1. Sprinkler irrigation: This type of irrigation uses sprinklers to distribute water to the entire field or section.\n2. Micro-sprinkler irrigation: Similar to center pivot irrigation, but with smaller sprinklers that provide more localized watering.\n\nThese systems are often used for crops such as berries, blueberries, and other fruits that require consistent moisture levels.\n\nIn contrast to Eastern Oregon's dry climate, Western Oregon's mild winters and cool summers may favor the use of more traditional irrigation methods. However, it is worth noting that modern technologies like drip irrigation and center pivot irrigation are also widely used in Western Oregon, particularly for larger-scale agricultural operations.\n\nIt's also possible that the specific irrigation systems used in Western Oregon may vary depending on factors such as soil type, crop selection, and local regulations, similar to Eastern Oregon."
+    },
+    {
+      "question": "What about the systems used in Washington, how do those compare?",
+      "answer": "The provided text does not specifically discuss irrigation systems used in Washington state. However, it mentions the Pacific Northwest Extension Publications, which provide information on agricultural practices in the region.\n\nIn general, Washington state is known for its diverse agricultural production, including fruits, vegetables, grains, and dairy products. The most common irrigation systems used in Washington state may include:\n\n1. Sprinkler irrigation: This type of irrigation is widely used in Washington state, particularly for crops such as apples, berries, and other fruits.\n2. Center pivot irrigation: This system is also commonly used in Washington state, especially for larger-scale agricultural operations.\n3. Drip irrigation: This type of irrigation is gaining popularity in Washington state, particularly for high-value crops like berries and stone fruits.\n\nThe text does mention the importance of evaluating the economics of alternative irrigation systems, including gated pipe, wheel-line, center pivot, and linear move systems. These systems were studied in a research project to estimate their capital investment, annual costs, irrigation water requirements, and labor associated with each system.\n\nIn general, the choice of irrigation system in Washington state will depend on factors such as soil type, crop selection, climate, and water availability. The text suggests that the selected system should be evaluated based on its economic feasibility and environmental impact."
+    },
+    {
+      "question": "Given the different regions previously discussed, where would be the best area to grow soybeans?",
+      "answer": "The text does not provide specific information on the suitability of each region for growing soybeans.\n\nHowever, it can be inferred that the Midwest (Nebraska, Kansas, and Texas) is a major producer of soybeans in the United States. This region has suitable climate and soil conditions for soybean production, with warm summers and adequate moisture levels.\n\nIn contrast, Eastern Oregon and Western Oregon have drier climates, which may make them less suitable for growing soybeans without supplemental irrigation. Washington state also has a dry climate, but it's not as severe as Eastern and Western Oregon.\n\nEastern Oregon is mentioned in the text as an area with significant expansion of irrigated soybean hectares between 1982 and 2022. This suggests that there may be opportunities for soybean production in this region, particularly with supplemental irrigation.\n\nWestern Oregon, on the other hand, has a more temperate climate, but it's still not considered ideal for soybean production due to its cool winters and wet summers.\n\nWashington state is also mentioned in the text as an area with significant expansion of irrigated acres under cover crops and conservation tillage. While soybeans can be grown in this region, they may require additional management practices to accommodate the cooler climate.\n\nBased on general knowledge, the Midwest (Nebraska, Kansas, and Texas) would likely be considered the best area for growing soybeans among the regions discussed, due to its suitable climate and soil conditions. However, Eastern Oregon may also offer opportunities for soybean production with supplemental irrigation."
+    }
+  ],
+  "use_RAG": true
+}
+
+"llm_response": "Your first question was \"What irrigation systems are most commonly used in Eastern Oregon?\"",
+
+Results: The LLM system is able to reference the additional context when generating its answer as well as the previous conversation history.
+Using this additional context and conversation history, the system is also able to provide a speculative answer to the user's query.
+Also, the system is able to clarify when the provided information is insufficient to answer the question, or if the RAG system doesn't have
+any directly relevant information to answer the question.
+
+Upon further testing, it appears that the Ollama system (or at least the Llama3.2 model used for testing) is only able to reference the three or four most recent
+conversation history items (questions and answers), and it is unable to reference any of the previous conversation history beyond that.
+
+
+16k Context Length
+
+{
+  "query": "What was the first question that I asked?",
+  "model": "llama3.2",
+  "stream": false,
+  "num_chunks": 10,
+  "chat_history": [
+    {
+      "question": "What crops are recommended for the region of Eastern Oregon?",
+      "answer": "The provided text does not specifically mention Eastern Oregon or provide a list of recommended crops for that region. However, I can suggest some general guidance on choosing crops for Eastern Oregon based on its climate and agricultural characteristics.\n\nEastern Oregon is known for its dry climate, with hot summers and cold winters. Crops that are well-suited to this region typically have adaptations such as deep roots, drought tolerance, or an ability to thrive in cooler temperatures.\n\nSome crops that might be suitable for Eastern Oregon include:\n\n* Hay crops like alfalfa, clover, or grasses\n* Legumes like lentils, chickpeas, or peas\n* Root vegetables like carrots, beets, and turnips\n* Brassicas like broccoli, cauliflower, and kale\n* Alliums like garlic and onions\n\nIt's worth noting that the specific recommendations for crops can vary depending on factors such as soil type, moisture levels, and local market demand. It's always best to consult with local agricultural experts or check with regional extension services for more detailed guidance on choosing crops for Eastern Oregon.\n\nIf you're looking for specific information on crops for Jefferson County, Oregon, where the text appears to be from, I would suggest checking with the Oregon State University Extension Service or the Jefferson County Agricultural Extension Office for more tailored advice."
+    },
+    {
+      "question": "What about for the region of Western Oregon?",
+      "answer": "Western Oregon has a generally milder climate compared to Eastern Oregon, with cooler winters and milder summers. Crops that thrive in this region tend to be those that are adapted to cooler temperatures and can tolerate some moisture.\n\nSome crops that might be suitable for Western Oregon include:\n\n* Fresh fruits like strawberries, blueberries, raspberries, and blackberries\n* Berries like cranberries, gooseberries, and currants\n* Vegetables like lettuce, spinach, broccoli, and cauliflower\n* Grains like wheat, barley, and oats\n* Hay crops like timothy grass or orchard grass\n\nWestern Oregon's Willamette Valley is particularly well-suited for crops that can take advantage of the region's rich soil and mild climate. Crops like hops, cherries, and apples are also well-established in this region.\n\nIt's worth noting that the specific recommendations for crops can vary depending on factors such as soil type, moisture levels, and local market demand. It's always best to consult with local agricultural experts or check with regional extension services for more detailed guidance on choosing crops for Western Oregon.\n\nThe text you provided doesn't specifically mention Western Oregon, but it does provide information on the economic importance of water and agriculture in the Deschutes Basin, which is located in Central Oregon."
+    },
+    {
+      "question": "Is there any major difference between the previously discussed regions and the state of Washington?",
+      "answer": "While the previously discussed regions (Eastern Oregon and Western Oregon) have similar climates, there are some significant differences that affect agricultural practices and crop selection.\n\nWashington state has a more complex climate than Eastern and Western Oregon, with a greater variety of microclimates due to its geography. The state's diverse climate can be broadly categorized into three main zones:\n\n1. Coastal regions: Mild winters and cool summers, with high rainfall.\n2. Inland regions (e.g., the Columbia Basin): Hotter summers and colder winters, with less rainfall than coastal areas.\n3. Mountainous regions (e.g., the Cascade Range): Cold temperatures year-round, with significant snowfall.\n\nThese climate zones result in distinct agricultural opportunities:\n\n* Coastal regions: Perfect for fruits like strawberries, blueberries, raspberries, blackberries, and apples.\n* Inland regions: Suitable for crops like wheat, barley, oats, potatoes, and hay.\n* Mountainous regions: Limited to hardy crops that can tolerate cold temperatures, such as root vegetables (e.g., carrots), Brassicas (e.g., broccoli), and some grains.\n\nCompared to Eastern Oregon, Washington's climate is generally more favorable for crops that require moderate temperatures and sufficient moisture. Western Oregon's Willamette Valley, in particular, is known for its rich soil and mild climate, making it an ideal region for a wide range of crops, including fruits, vegetables, and grains.\n\nWashington state also has access to the Columbia River, which provides water resources for irrigation and other agricultural uses.\n\nWhile there are some similarities between Washington's climate and Eastern Oregon's, there are significant differences that require tailored crop selection and management strategies.\n\nIf you're looking for specific guidance on crops for Washington state, I recommend consulting with local agricultural experts or checking with regional extension services."
+    },
+    {
+      "question": "What irrigation systems are recommended for these regions?",
+      "answer": "Based on the climate and soil conditions of Eastern Oregon and Western Oregon, as well as Washington state, here are some irrigation system recommendations:\n\n**Eastern Oregon**\n\n* Due to the dry climate and high evaporation rates, surface irrigation systems with level basins or borders can be effective.\n* Center pivots and linear move systems may not be suitable due to the hot summers and low water availability.\n* Microirrigation systems, such as drip irrigation, can be used in areas with good soil moisture conditions. However, they require more labor for installation and maintenance.\n\nRecommended systems:\n\n* Surface basins or borders\n* Level basin center pivots (with high uniformity) may not be ideal due to low water availability.\n* Linear move systems are less common in Eastern Oregon due to the hot summers.\n\n**Western Oregon**\n\n* The Willamette Valley's mild climate and rich soil make it suitable for a variety of irrigation systems, including surface, sprinkler, and microirrigation systems.\n* Center pivots and linear move systems can be effective in this region due to the cooler temperatures and higher water availability.\n* Drip irrigation systems are also well-suited for Western Oregon's climate.\n\nRecommended systems:\n\n* Surface basins or borders\n* Sprinkler side-dress (wheel) roll laterals with low pressure continuous/self-move center pivots are suitable for the region.\n* Microirrigation systems, such as drip irrigation, can be used in areas with good soil moisture conditions.\n\n**Washington state**\n\n* The state's diverse climate requires a mix of surface, sprinkler, and microirrigation systems to accommodate different regions.\n* Center pivots and linear move systems are suitable for inland regions with sufficient water availability.\n* Drip irrigation systems are well-suited for coastal regions with high rainfall and cool temperatures.\n\nRecommended systems:\n\n* Surface basins or borders\n* Sprinkler side-dress (wheel) roll laterals with low pressure continuous/self-move center pivots are suitable for inland regions.\n* Microirrigation systems, such as drip irrigation, can be used in areas with good soil moisture conditions.\n\nIt's essential to note that these recommendations are general and may vary depending on specific site conditions, soil type, crop selection, and local water availability. It's always best to consult with local agricultural experts or check with regional extension services for more tailored advice."
+    },
+    {
+      "question": "Which of the previously discussed regions are the best for growing soybeans?",
+      "answer": "Based on the climate and soil conditions of Eastern Oregon, Western Oregon, and Washington state, here's a brief assessment of each region's suitability for growing soybeans:\n\n**Eastern Oregon**\n\n* Soybeans can be grown in Eastern Oregon, but it may not be an ideal region due to:\n\t+ Hot summers, which can lead to heat stress and reduced yields.\n\t+ Low water availability, which can limit irrigation options.\n\t+ High evaporation rates, which can reduce water efficiency.\n\nRecommended for: Small-scale soybean production or specialty soybeans (e.g., organic or heirloom varieties).\n\n**Western Oregon**\n\n* Western Oregon's Willamette Valley is considered a suitable region for growing soybeans due to:\n\t+ Mild climate with moderate temperatures and adequate moisture.\n\t+ Well-drained soils, which are suitable for soybean growth.\n\nRecommended for: Commercial soybean production using standard crop management practices.\n\n**Washington state**\n\n* Washington state's climate can be challenging for soybeans, particularly in the inland regions, due to:\n\t+ Hot summers and low water availability.\n\t+ Cool winters, which may lead to delayed planting and reduced yields.\n\nHowever, some coastal regions of Washington state, such as Grays Harbor County, are considered suitable for growing soybeans due to:\n\n* Mild climate with moderate temperatures and adequate moisture.\n* Well-drained soils, which are suitable for soybean growth.\n\nRecommended for: Specialty or niche soybean production (e.g., organic or heirloom varieties).\n\nBased on these assessments, Western Oregon's Willamette Valley is likely the best region for growing soybeans among the previously discussed regions. The mild climate and well-drained soils make it an ideal location for commercial soybean production."
+    },
+    {
+      "question": "Of the discussed regions, which one is the best for growing barley?",
+      "answer": "Based on the climate and soil conditions of Eastern Oregon, Western Oregon, and Washington state, here's a brief assessment of each region's suitability for growing barley:\n\n**Eastern Oregon**\n\n* Barley can be grown in Eastern Oregon, but it may not be an ideal region due to:\n\t+ Hot summers, which can lead to heat stress and reduced yields.\n\t+ Low water availability, which can limit irrigation options.\n\nHowever, some areas of Eastern Oregon, such as the Snake River Valley, have more favorable conditions for barley production than others. Barley is often grown in these regions using dryland or conservation tillage practices.\n\nRecommended for: Dryland or conservation tillage barley production.\n\n**Western Oregon**\n\n* Western Oregon's Willamette Valley is not typically known for its barley production due to:\n\t+ Cool and wet summers, which can lead to reduced yields and poor grain quality.\n\t+ Soil moisture levels may be too high for optimal barley growth.\n\nHowever, some areas of Western Oregon, such as the Umpqua Valley, have more favorable conditions for barley production than others. Barley is often grown in these regions using irrigation or dryland practices.\n\nRecommended for: Irrigation-based barley production or specialty barley varieties that are adapted to the region's cooler temperatures.\n\n**Washington state**\n\n* Washington state's inland regions are generally less suitable for barley production due to:\n\t+ Hot and dry summers, which can lead to reduced yields and poor grain quality.\n\t+ Low water availability, which can limit irrigation options.\n\nHowever, some coastal regions of Washington state, such as the Olympic Peninsula, have more favorable conditions for barley production than others. Barley is often grown in these regions using dryland or conservation tillage practices.\n\nRecommended for: Dryland or conservation tillage barley production.\n\nBased on these assessments, Eastern Oregon's Snake River Valley and Western Oregon's Umpqua Valley are likely the best regions for growing barley among the previously discussed regions. Both regions have more favorable climate conditions for barley production than other areas in their respective states."
+    },
+    {
+      "question": "What type of irrigation system would work best for barley in the area of the Umpqua Valley?",
+      "answer": "Based on the characteristics of the Umpqua Valley in Western Oregon, a microirrigation system with center pivot or linear move components could be an effective choice for barley production. Here's why:\n\n* **Cool and wet summers**: Barley is sensitive to moisture stress, but it also requires adequate water supply to thrive. A microirrigation system can provide precise application rates and minimize evaporation loss.\n* **Well-drained soils**: The Umpqua Valley's soils are well-suited for barley production, with good drainage and aeration. Microirrigation systems that use drip or sprinkler emitters can distribute water evenly and reduce runoff.\n* **Low to moderate water availability**: Barley is a relatively drought-tolerant crop, but it still requires adequate water supply during critical growth stages. A microirrigation system with center pivot or linear move components can provide flexible irrigation scheduling and adjust application rates according to soil moisture levels.\n\nSome specific irrigation system options for barley in the Umpqua Valley include:\n\n* **Drip irrigation**: This is a popular choice for barley production, as it provides precise application rates, reduces evaporation loss, and minimizes soil compaction. Drip irrigation systems can be installed with center pivot or linear move components.\n* **Center pivot irrigation**: This system is well-suited for barley production in the Umpqua Valley due to its flexibility and ability to adjust application rates according to soil moisture levels.\n* **Linear move irrigation**: This system is similar to center pivot irrigation but has a longer lateral spacing. It can be effective for barley production, especially when combined with precision irrigation controls.\n\nTo optimize barley production with microirrigation in the Umpqua Valley, consider the following:\n\n* **Soil type and moisture level monitoring**: Regularly monitor soil moisture levels and adjust irrigation application rates accordingly.\n* **Irrigation scheduling**: Develop a precise irrigation schedule that takes into account weather forecasts, soil moisture levels, and crop growth stages.\n* **Water efficiency measures**: Implement water-saving strategies, such as drip irrigation, to minimize water waste and reduce environmental impact.\n\nKeep in mind that local conditions, climate, and soil types can influence the performance of these systems. It's essential to work with a qualified agronomist or irrigation specialist to determine the most suitable irrigation system for your specific barley production operation in the Umpqua Valley."
+    },
+    {
+      "question": "Similarly, what system would work best for barley in the area of the Snake River Valley?",
+      "answer": "Based on the characteristics of the Snake River Valley in Eastern Oregon, a surface irrigation system with level basins or borders could be an effective choice for barley production. Here's why:\n\n* **Hot and dry summers**: Barley is sensitive to heat stress, but it also requires adequate water supply to thrive. A surface irrigation system can provide a consistent water supply during the growing season.\n* **Good soil moisture levels**: The Snake River Valley's soils are well-suited for barley production, with good drainage and aeration. Surface irrigation systems that use level basins or borders can distribute water evenly and reduce runoff.\n* **Limited rainfall**: Barley is relatively drought-tolerant, but it still requires adequate water supply during critical growth stages. A surface irrigation system can provide flexibility in adjusting application rates according to soil moisture levels.\n\nSome specific irrigation system options for barley in the Snake River Valley include:\n\n* **Level basin irrigation**: This system uses a level basin or border to distribute water evenly and reduce runoff.\n* **Border irrigation**: This system uses a narrow, shallow channel along the edge of a field to deliver water directly to the crop roots.\n* **Conventional surface irrigation**: This system uses a conventional surface irrigation system with a canal, pipeline, or network of pipes to deliver water to the fields.\n\nTo optimize barley production with surface irrigation in the Snake River Valley, consider the following:\n\n* **Soil type and moisture level monitoring**: Regularly monitor soil moisture levels and adjust irrigation application rates accordingly.\n* **Irrigation scheduling**: Develop a precise irrigation schedule that takes into account weather forecasts, soil moisture levels, and crop growth stages.\n* **Water efficiency measures**: Implement water-saving strategies, such as precision irrigation controls or drip irrigation, to minimize water waste and reduce environmental impact.\n\nSome key considerations for surface irrigation in the Snake River Valley include:\n\n* **Canal and pipeline sizing**: Ensure that canals and pipelines are sized correctly to provide adequate water supply during peak demand periods.\n* **Basin or border construction**: Construct level basins or borders that are designed to distribute water evenly and reduce runoff.\n* **Irrigation scheduling software**: Use irrigation scheduling software to optimize application rates according to soil moisture levels and crop growth stages.\n\nKeep in mind that local conditions, climate, and soil types can influence the performance of these systems. It's essential to work with a qualified agronomist or irrigation specialist to determine the most suitable irrigation system for your specific barley production operation in the Snake River Valley."
+    }
+  ],
+  "use_RAG": true
+}
+
+Results: For each answer, the LLM was up front about any limitations in its knowledge or the information provided.
+However, it was still able to reference the additional context when generating its answer and could infer relevant
+information based on that additional information, as well as the previous conversation history.
+
+When checking the conversation history, the LLM was able to reference all of the previous questions and answers,
+even those that were not directly related to the current query. However, when directly asked about the first question in the conversation,
+the LLM would often include the instruction prompt as part of the answer and the added referenced context, which was not expected behavior.

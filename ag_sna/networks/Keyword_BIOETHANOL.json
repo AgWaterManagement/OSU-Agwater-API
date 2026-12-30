@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    {
+      "id": "Forage_Information_System"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Wild"
+    }
+  ],
+  "links": [
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Wild"
+    }
+  ]
+}

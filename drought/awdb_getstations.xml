@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:awdb="http://www.wcc.nrcs.usda.gov/ns/awdbWebService">
+  <soapenv:Header/>
+  <soapenv:Body>
+    <awdb:getStations>
+      <stateCds>OR</stateCds>
+      <networkCds>SNTL</networkCds>
+      <elementCds>WTEQ</elementCds>
+      <logicalAnd>true</logicalAnd>
+    </awdb:getStations>
+  </soapenv:Body>
+</soapenv:Envelope>

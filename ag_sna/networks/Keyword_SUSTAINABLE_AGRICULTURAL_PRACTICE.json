@@ -1,0 +1,3409 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "7_Waters_Sovereign_Foods_LLC"
+    },
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Gorge_Grown_Food_Network"
+    },
+    {
+      "id": "HerbNHood"
+    },
+    {
+      "id": "Hoyt_Arboretum"
+    },
+    {
+      "id": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "Linn_Soil_and_Water_Conservation"
+    },
+    {
+      "id": "LocalHarvest"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "id": "National_Farm_to_School_Network"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "One_Feather_Corporation"
+    },
+    {
+      "id": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "id": "Oregon_Potato_Co"
+    },
+    {
+      "id": "Oregon_Potato_Commission"
+    },
+    {
+      "id": "Oregon_Potato_Company"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "id": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "id": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "id": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "id": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "id": "River_Restoration_Northwest"
+    },
+    {
+      "id": "Salmon_Safe"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "id": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "id": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "id": "Xerces_Society"
+    },
+    {
+      "id": "Zenger_Farm"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "7_Waters_Sovereign_Foods_LLC"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "AgAID_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Linn_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "AgAID_Institute"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Linn_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Linn_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Linn_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Linn_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Hoyt_Arboretum"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Linn_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Hoyt_Arboretum_Friends_Foundation"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Linn_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Hoyt_Arboretum",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Linn_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Hoyt_Arboretum_Friends_Foundation",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Linn_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Linn_Soil_and_Water_Conservation",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Potato_Co"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Oregon_Potato_Commission"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Potato_Co",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Oregon_Potato_Company"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Potato_Commission",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Potato_Company",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Pacific_Northwest_Chapter-American_Bamboo_Society"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pacific_Northwest_Chapter-American_Bamboo_Society",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Portland_Audubon_Wildlife_Care_Center"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Portland_Audubon_Wildlife_Care_Center",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Walla_Walla_Basin_Watershed_Council"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Walla_Walla_Basin_Watershed_Council",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Walla_Walla_Basin_Watershed_Council",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Walla_Walla_Basin_Watershed_Council",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Xast_Sqit_Good_Rain_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Xast_Sqit_Good_Rain_Farm",
+      "target": "Zenger_Farm"
+    },
+    {
+      "source": "Xerces_Society",
+      "target": "Zenger_Farm"
+    }
+  ]
+}

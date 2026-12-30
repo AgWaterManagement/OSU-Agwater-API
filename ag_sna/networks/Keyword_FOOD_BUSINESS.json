@@ -1,0 +1,7266 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "7_Waters_Sovereign_Foods_LLC"
+    },
+    {
+      "id": "A_Greener_World"
+    },
+    {
+      "id": "Adelante_Mujeres"
+    },
+    {
+      "id": "Bend_Wastewater_Plant"
+    },
+    {
+      "id": "Benton_County_Farm_Bureau"
+    },
+    {
+      "id": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "id": "Cottage_Grove_Armory"
+    },
+    {
+      "id": "Deck_Family_Farm"
+    },
+    {
+      "id": "Depave"
+    },
+    {
+      "id": "Douglas_Timber_Operators"
+    },
+    {
+      "id": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Equitable_Giving_Circle"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Friends_of_Family_Farmers"
+    },
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "Gorge_Grown_Food_Network"
+    },
+    {
+      "id": "Growing_Gardens"
+    },
+    {
+      "id": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "id": "HerbNHood"
+    },
+    {
+      "id": "Hummingbird_Wholesale"
+    },
+    {
+      "id": "Klamath_Grown"
+    },
+    {
+      "id": "LocalHarvest"
+    },
+    {
+      "id": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Meat_Collective_Alliance"
+    },
+    {
+      "id": "National_Farm_to_School_Network"
+    },
+    {
+      "id": "Ocean_Outcomes"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Agricultural_Trust"
+    },
+    {
+      "id": "Oregon_Community_Foundation"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Oregon_Farm_to_School"
+    },
+    {
+      "id": "Oregon_Food_to_School"
+    },
+    {
+      "id": "Oregon_Organic_Coalition"
+    },
+    {
+      "id": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "id": "Oregon_Seed_Association"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Taste"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Oregon_Truffle_Festival"
+    },
+    {
+      "id": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Polk_County_Livestock_Association"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Rhythm_Seed_Farm"
+    },
+    {
+      "id": "SCBGP"
+    },
+    {
+      "id": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "id": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "id": "Table_Rock_CSA"
+    },
+    {
+      "id": "The_Oregon_Seed_Association"
+    },
+    {
+      "id": "Wilbur_Ellis"
+    },
+    {
+      "id": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "id": "Xast_Sqit_Good_Rain_Farm"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "7_Waters_Sovereign_Foods_LLC"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "A_Greener_World"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Adelante_Mujeres"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Depave"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Douglas_Timber_Operators"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Equitable_Giving_Circle"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "A_Greener_World"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Adelante_Mujeres"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Depave"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Douglas_Timber_Operators"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Equitable_Giving_Circle"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "SCBGP"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "7_Waters_Sovereign_Foods_LLC",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Adelante_Mujeres"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Depave"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Douglas_Timber_Operators"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Equitable_Giving_Circle"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "SCBGP"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "A_Greener_World",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Depave"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Douglas_Timber_Operators"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Equitable_Giving_Circle"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Adelante_Mujeres",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Benton_County_Farm_Bureau"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Depave"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Douglas_Timber_Operators"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Equitable_Giving_Circle"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Clackamas_County_Septic_and_Onsite_Wastewater_Program"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Depave"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Douglas_Timber_Operators"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Equitable_Giving_Circle"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Benton_County_Farm_Bureau",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Cottage_Grove_Armory"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Depave"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Douglas_Timber_Operators"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Equitable_Giving_Circle"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Clackamas_County_Septic_and_Onsite_Wastewater_Program",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Deck_Family_Farm"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Depave"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Douglas_Timber_Operators"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Equitable_Giving_Circle"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Cottage_Grove_Armory",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Depave"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Douglas_Timber_Operators"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Equitable_Giving_Circle"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Deck_Family_Farm",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Depave",
+      "target": "Douglas_Timber_Operators"
+    },
+    {
+      "source": "Depave",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Depave",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Depave",
+      "target": "Equitable_Giving_Circle"
+    },
+    {
+      "source": "Depave",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Depave",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Depave",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Depave",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Depave",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Depave",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Depave",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Depave",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Depave",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Depave",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Depave",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Depave",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Depave",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Depave",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Depave",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Depave",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Depave",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Depave",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Depave",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Depave",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Depave",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Depave",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Depave",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Depave",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Depave",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Depave",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Depave",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Depave",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Depave",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Depave",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Depave",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Equitable_Giving_Circle"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Douglas_Timber_Operators",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Equitable_Giving_Circle"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Equitable_Giving_Circle"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Equitable_Giving_Circle",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Friends_of_Family_Farmers"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Friends_of_Family_Farmers",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Gorge_Grown_Food_Network"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Growing_Gardens"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Gorge_Grown_Food_Network",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Hacienda_CDC_(Community_Development_Corporation)"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Growing_Gardens",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "HerbNHood"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Hacienda_CDC_(Community_Development_Corporation)",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Hummingbird_Wholesale"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "SCBGP"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "HerbNHood",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Klamath_Grown"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Hummingbird_Wholesale",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Klamath_Grown",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "SCBGP"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Meat_Collective_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "National_Farm_to_School_Network"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Meat_Collective_Alliance",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Ocean_Outcomes"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "SCBGP"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "National_Farm_to_School_Network",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Ocean_Outcomes",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Community_Foundation"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Community_Foundation",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Domestic_Well_Safety_Program"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Domestic_Well_Safety_Program",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Farm_to_School"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Food_to_School"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Farm_to_School",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Food_to_School",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Pasture_Network_(OPN)"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Pasture_Network_(OPN)",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Seed_Association",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Truffle_Festival"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "Oregon_Women_for_Agriculture"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Truffle_Festival",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Women_for_Agriculture",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Sustainable_Food_&_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Table_Rock_CSA"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Sustainable_Food_and_Agriculture_Perpetual_Purpose_Trust",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "The_Oregon_Seed_Association"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Table_Rock_CSA",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Oregon_Seed_Association",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Wilbur_Ellis",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Wilbur_Ellis",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Willamette_Valley_Grazing_Cohort",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    }
+  ]
+}

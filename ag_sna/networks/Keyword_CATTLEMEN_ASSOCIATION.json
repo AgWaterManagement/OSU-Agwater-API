@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    {
+      "id": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "id": "Oregon_Aglink"
+    },
+    {
+      "id": "Oregon_Family_Farm_Association"
+    }
+  ],
+  "links": [
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Family_Farm_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Family_Farm_Association"
+    }
+  ]
+}

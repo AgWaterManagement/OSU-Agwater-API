@@ -1,0 +1,357 @@
+{
+  "nodes": [
+    {
+      "id": "Bend_Wastewater_Plant"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Forth_Mobility_Fund"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "National_Audubon_Society"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "New_Buildings_Institute"
+    },
+    {
+      "id": "Oregon_Environmental_Council"
+    },
+    {
+      "id": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "Verde_PDX"
+    }
+  ],
+  "links": [
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Environmental_Council"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Oregon_League_of_Conservation_Voters"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Environmental_Council",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_League_of_Conservation_Voters",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Verde_PDX"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Verde_PDX"
+    }
+  ]
+}

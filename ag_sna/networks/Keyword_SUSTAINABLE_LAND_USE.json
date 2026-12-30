@@ -1,0 +1,1087 @@
+{
+  "nodes": [
+    {
+      "id": "1000_Friends_of_Oregon"
+    },
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "Central_Oregon_Landwatch"
+    },
+    {
+      "id": "Forth_Mobility_Fund"
+    },
+    {
+      "id": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "One_Feather_Corporation"
+    },
+    {
+      "id": "Oregon_Agricultural_Trust"
+    },
+    {
+      "id": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "id": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "id": "Our_Streets"
+    },
+    {
+      "id": "The_Conservation_Alliance"
+    },
+    {
+      "id": "Tualatin_Riverkeepers"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    }
+  ],
+  "links": [
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "4-H_Deschutes_County"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Central_Oregon_Landwatch"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "1000_Friends_of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Central_Oregon_Landwatch"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Forth_Mobility_Fund"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Central_Oregon_Landwatch",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Hillsboro_Farmers_Markets"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forth_Mobility_Fund",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Hillsboro_Farmers_Markets",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Marion_Soil_and_Water_Conservation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Soil_and_Water_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "One_Feather_Corporation"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_Agricultural_Trust"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "One_Feather_Corporation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Agricultural_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Shores_Conservation_Coalition"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Shores_Conservation_Coalition",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Shores_Conservation_Coalition",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_Shores_Conservation_Coalition",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Shores_Conservation_Coalition",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Shores_Conservation_Coalition",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Oregon_Shores_Conservation_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Shores_Conservation_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Water_Resources_Congress"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Water_Resources_Congress",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "The_Conservation_Alliance"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Conservation_Alliance",
+      "target": "Tualatin_Riverkeepers"
+    },
+    {
+      "source": "The_Conservation_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Conservation_Alliance",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Tualatin_Riverkeepers",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Tualatin_Riverkeepers",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    }
+  ]
+}

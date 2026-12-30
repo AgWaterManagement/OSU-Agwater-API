@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "Oregon_Lakes_Association"
+    }
+  ],
+  "links": [
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Lakes_Association"
+    }
+  ]
+}

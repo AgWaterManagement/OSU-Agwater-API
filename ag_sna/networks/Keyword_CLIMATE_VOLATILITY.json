@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "Oregon_Climate_and_Agriculture_Network"
+    }
+  ],
+  "links": [
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Climate_and_Agriculture_Network"
+    }
+  ]
+}

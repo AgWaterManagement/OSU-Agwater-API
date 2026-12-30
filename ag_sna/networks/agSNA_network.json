@@ -1,0 +1,6142 @@
+{
+  "nodes": [
+    {
+      "id": "1000 Friends of Oregon",
+      "link": "https://friends.org/affiliates"
+    },
+    {
+      "id": "29 Branded Beef",
+      "link": "https://29brandedbeef.com/"
+    },
+    {
+      "id": "3 BAR L Livestock",
+      "link": null
+    },
+    {
+      "id": "4-H Deschutes County",
+      "link": "https://extension.oregonstate.edu/4h/deschutes"
+    },
+    {
+      "id": "7 Waters Sovereign Foods LLC",
+      "link": "https://www.nativegrownandgathered.com/listing-7-waters-sovereign-foods-llc"
+    },
+    {
+      "id": "A Greener World",
+      "link": "https://agreenerworld.org/about/"
+    },
+    {
+      "id": "Abundance Farming Project",
+      "link": "https://www.abundancefarm.org/partners"
+    },
+    {
+      "id": "Adams Contracting LLC",
+      "link": "https://adamscontractingky.com/about-us/"
+    },
+    {
+      "id": "Adelante Mujeres",
+      "link": "https://www.adelantemujeres.org/volunteer"
+    },
+    {
+      "id": "Ady District Improvement",
+      "link": null
+    },
+    {
+      "id": "Aging Well",
+      "link": null
+    },
+    {
+      "id": "Agri Business Council Of Oregon",
+      "link": "https://aglink.org/our-work/partnerships/"
+    },
+    {
+      "id": "Agri Business Educational Corporation",
+      "link": null
+    },
+    {
+      "id": "Agricultural And Community Trust",
+      "link": null
+    },
+    {
+      "id": "Agricultural Cooperative Council Of Oregon",
+      "link": "http://www.nonprofitfacts.com/OR/Agricultural-Cooperative-Council-Of-Oregon.html"
+    },
+    {
+      "id": "Agricultural Research Foundation",
+      "link": "https://agresearchfoundation.oregonstate.edu/partners"
+    },
+    {
+      "id": "Agua Pura Para El Pueblo",
+      "link": "https://www.aguapuraparaelpueblo.org/partners"
+    },
+    {
+      "id": "All Natural Meats",
+      "link": "https://allnaturalmeats.ca/"
+    },
+    {
+      "id": "Aloha Community Farmers Market",
+      "link": "https://alohacommunityfarmersmarket.org/sponsor/"
+    },
+    {
+      "id": "Alpaca Association of Western Oregon",
+      "link": "https://alpacafarmsoregon.org/member-farms/"
+    },
+    {
+      "id": "American Begonia Society",
+      "link": "https://www.begonias.org/"
+    },
+    {
+      "id": "American Rhododendron Society / Eugene Chapter",
+      "link": "https://eugene-chapter-ars.org/"
+    },
+    {
+      "id": "American Rhododendron Society / Southwestern Oregon Chapter",
+      "link": null
+    },
+    {
+      "id": "American Rose Society / Fort Vancouver Rose Society",
+      "link": "https://fortvancouverrosesociety.org/"
+    },
+    {
+      "id": "American Rose Society / Rogue Valley Rose Society",
+      "link": "https://rose.org/join-renew/"
+    },
+    {
+      "id": "American Whitewater",
+      "link": "https://www.americanwhitewater.org/content/Wiki/aw:sponsorship?"
+    },
+    {
+      "id": "Ani-Care Animal Shelter",
+      "link": "https://ani-care.com/"
+    },
+    {
+      "id": "Animal Aid Inc",
+      "link": "https://www.animal-aid.com/index.html"
+    },
+    {
+      "id": "Apostolic Lighthouse of Baker City",
+      "link": "https://www.myapostoliclighthouse.com/"
+    },
+    {
+      "id": "Applegate Irrigation Corporation",
+      "link": "https://www.applegateirrigation.org/"
+    },
+    {
+      "id": "Applegate Partnership & Watershed Council",
+      "link": "https://www.applegatepartnership.org/our-partners"
+    },
+    {
+      "id": "Applegate Partnership and Watershed Council",
+      "link": "https://www.applegatepartnership.org/our-partners"
+    },
+    {
+      "id": "Around The Bend Farms",
+      "link": "https://www.aroundthebendfarms.org/community"
+    },
+    {
+      "id": "Ashland Wastewater Treatment",
+      "link": "https://ashlandoregon.gov/"
+    },
+    {
+      "id": "Asian Community Farmers",
+      "link": "https://www.asiancommunityfarmers.org/"
+    },
+    {
+      "id": "Association of Camps Farthest Out / California Mount Shasta",
+      "link": null
+    },
+    {
+      "id": "Audubon Society of Portland",
+      "link": null
+    },
+    {
+      "id": "Avion Water",
+      "link": "https://avionwater.com/"
+    },
+    {
+      "id": "Baker County Cowbelles",
+      "link": null
+    },
+    {
+      "id": "Beaver Drainage Improvement Company",
+      "link": "https://www.beaverdrainage.com/"
+    },
+    {
+      "id": "Beaverton Garden Club",
+      "link": "https://beavertongardenclub.org/"
+    },
+    {
+      "id": "Bee Licious Honey",
+      "link": "https://bee-licioushoney.com/"
+    },
+    {
+      "id": "Beecroft Health Ltd",
+      "link": null
+    },
+    {
+      "id": "Beef Northwest",
+      "link": "https://beefnw.com/"
+    },
+    {
+      "id": "Beef Northwest Feeders",
+      "link": "https://beefnw.com/"
+    },
+    {
+      "id": "Behavioral Health Resource Center",
+      "link": "https://mentallyshredded.org/clinicalpracticepartners"
+    },
+    {
+      "id": "Bellwether Wool Company",
+      "link": "https://bellwetherwool.com/"
+    },
+    {
+      "id": "Bend Farmers Market",
+      "link": "https://www.bendfarmersmarket.com/"
+    },
+    {
+      "id": "Bend Wastewater Plant",
+      "link": "https://www.bendoregon.gov/government/departments/water-services/wastewater"
+    },
+    {
+      "id": "Benton County Farm Bureau",
+      "link": "https://mofb.org/"
+    },
+    {
+      "id": "Benton Soil And Water Conservation District",
+      "link": "https://www.bentonswcd.org/"
+    },
+    {
+      "id": "Benton SWCD",
+      "link": "https://www.bentonswcd.org/partnerships"
+    },
+    {
+      "id": "Better Bean",
+      "link": "https://www.betterbeanco.com/"
+    },
+    {
+      "id": "Bill Case Farms",
+      "link": "https://billcasefarms.com/about"
+    },
+    {
+      "id": "Biomass One",
+      "link": "https://www.biomassone.com/"
+    },
+    {
+      "id": "Bird Alliance of Oregon",
+      "link": "https://birdallianceoregon.org/"
+    },
+    {
+      "id": "Black Food Sovereignty Coalition",
+      "link": "https://blackfoodnw.org/"
+    },
+    {
+      "id": "Black Oregon Land Trust",
+      "link": "https://www.blackoregonlandtrust.org/"
+    },
+    {
+      "id": "Blessed Bee",
+      "link": "https://theblessedbee.com/"
+    },
+    {
+      "id": "Blue Mountain Green Pea Variety Trails",
+      "link": null
+    },
+    {
+      "id": "Blue Mountain Horticultural Society",
+      "link": "https://www.bluemountains.org.au/index.shtml"
+    },
+    {
+      "id": "Blue Mountain Potato Growers Association",
+      "link": null
+    },
+    {
+      "id": "Blue Raven Farm",
+      "link": "https://www.blueravenfarm.org/"
+    },
+    {
+      "id": "Bob's Red Mill Natural Foods - Headquarters",
+      "link": "https://www.bobsredmill.com/"
+    },
+    {
+      "id": "Bonneville Environmental Foundation",
+      "link": "https://www.b-e-f.org/"
+    },
+    {
+      "id": "Bonsai Society of Portland Oregon",
+      "link": "https://www.portlandbonsai.org/"
+    },
+    {
+      "id": "Branch 9 Early Day Gas Engine Tract Or Association",
+      "link": null
+    },
+    {
+      "id": "Breitenbush Land Trust",
+      "link": null
+    },
+    {
+      "id": "Brigham Fish Market",
+      "link": "https://www.lewisandclark.travel/listing/brigham-fish-market/?gad_source=1&gad_campaignid=21607226571&gbraid=0AAAAApAkABc9209ZiS2urBdZWUBR9k59_&gclid=CjwKCAiAt8bIBhBpEiwAzH1w6eRSflk94fmmIn6jeMhfZ-bt08DPb5DKPfTjW3WQq_WlrJE9X3bpLBoCgJgQAvD_BwE"
+    },
+    {
+      "id": "BrightSide Animal Center",
+      "link": "https://brightsideanimals.org/"
+    },
+    {
+      "id": "Brookfield greenhouse",
+      "link": null
+    },
+    {
+      "id": "Brookings Wastewater Treatment",
+      "link": "https://www.brookings.or.us/"
+    },
+    {
+      "id": "Brookings-Harbor Garden Club",
+      "link": "https://northwesthort.org/"
+    },
+    {
+      "id": "Burns Paiute Tribe",
+      "link": "https://burnspaiute-nsn.gov/"
+    },
+    {
+      "id": "Calapooia Watershed Council",
+      "link": "https://www.calapooia.org/what-we-do/project-partners/"
+    },
+    {
+      "id": "Canby Garden Club",
+      "link": "https://canbygardenclub.com/"
+    },
+    {
+      "id": "CareOregon",
+      "link": "https://www.careoregon.org/home"
+    },
+    {
+      "id": "Casad Family Farms",
+      "link": "https://casadfamilyfarms.com/"
+    },
+    {
+      "id": "Cascade Canine Rescue East and West",
+      "link": "https://ccrewdog.org/"
+    },
+    {
+      "id": "Cascade Mycological Society",
+      "link": "https://cascademyco.org/"
+    },
+    {
+      "id": "Cascade Pacific RC and D Area",
+      "link": "https://cascadepacific.org/"
+    },
+    {
+      "id": "Cascade Pacific RC D Area",
+      "link": "https://cascadepacific.org/"
+    },
+    {
+      "id": "Cascade potatoes",
+      "link": null
+    },
+    {
+      "id": "Cascadia Mobility",
+      "link": "https://www.cascadiamobility.org/"
+    },
+    {
+      "id": "Cascadia Nutrition",
+      "link": null
+    },
+    {
+      "id": "Cascadia Wildlands",
+      "link": "https://cascwild.org/get-involved/business-partners/"
+    },
+    {
+      "id": "Cattlemen's Beef Board",
+      "link": "https://www.orbeef.org/about-us"
+    },
+    {
+      "id": "Cayuse Native Solutions",
+      "link": "https://www.cayusenativesolutions.com/"
+    },
+    {
+      "id": "CCA Oregon",
+      "link": "https://ccaoregon.org/statewide-sponsors/"
+    },
+    {
+      "id": "Cedar Mill Farmers Market",
+      "link": "https://www.cedarmillfarmersmarket.org/"
+    },
+    {
+      "id": "Central Oregon Beekeeping Association",
+      "link": "https://cobeekeeping.org/"
+    },
+    {
+      "id": "Central Oregon Forest Stewardship Foundation",
+      "link": "https://cofsf.org/about-us/cofsf-funders/"
+    },
+    {
+      "id": "Central Oregon Forklift and Equipment",
+      "link": "https://www.centraloregonforklift.com/"
+    },
+    {
+      "id": "Central Oregon Hay Growers Association",
+      "link": "https://centraloregonhaygrowers.org/other-oregon-counties"
+    },
+    {
+      "id": "Central Oregon Landwatch",
+      "link": "https://www.centraloregonlandwatch.org/business-partners"
+    },
+    {
+      "id": "Central Oregon Livestock Auction",
+      "link": "https://www.centraloregonlivestockauction.com/"
+    },
+    {
+      "id": "Central Oregon Locavore",
+      "link": "https://centraloregonlocavore.org/"
+    },
+    {
+      "id": "Central Oregon Ostrich",
+      "link": "https://centraloregonostrich.com/"
+    },
+    {
+      "id": "Central Oregon Veterans Ranch",
+      "link": "https://www.covranch.org/"
+    },
+    {
+      "id": "Central Oregon Weed Control LLC",
+      "link": null
+    },
+    {
+      "id": "Cerro Gordo Land Conservancy",
+      "link": "https://www.cglandconservancy.org/"
+    },
+    {
+      "id": "Cherry City Orchid Society",
+      "link": "https://www.cherrycityorchidsociety.org/"
+    },
+    {
+      "id": "Cherry Sprout Produce",
+      "link": null
+    },
+    {
+      "id": "Chickpea Institute",
+      "link": "https://www.chickpeainstitute.org/"
+    },
+    {
+      "id": "Cinder Butte Meat Co",
+      "link": "https://cinderbuttemeat.com/index.php/sponsorships-donations"
+    },
+    {
+      "id": "Circle C Improvement District",
+      "link": null
+    },
+    {
+      "id": "City of Corvallis Wastewater Reclamation Plant",
+      "link": "https://www.corvallisoregon.gov/publicworks/page/wastewater-treatment"
+    },
+    {
+      "id": "Clackamas County Farm Bureau",
+      "link": null
+    },
+    {
+      "id": "Clackamas County Septic and Onsite Wastewater Program",
+      "link": "https://www.clackamas.us/node/1616"
+    },
+    {
+      "id": "Clackamas River Basin Council",
+      "link": "https://clackamasriver.org/"
+    },
+    {
+      "id": "Clatsop Soil and Water Conservation District",
+      "link": null
+    },
+    {
+      "id": "Clean Rivers Cooperative",
+      "link": "https://cleanriverscooperative.com/"
+    },
+    {
+      "id": "Clean Water Institute",
+      "link": null
+    },
+    {
+      "id": "Clean Water Services Durham Wastewater Treatment Facility",
+      "link": "https://cleanwaterservices.org/our-water/treatment-process/durham/"
+    },
+    {
+      "id": "Clean Water Services Rock Creek Wastewater Treatment Plant",
+      "link": "https://cleanwaterservices.org/our-water/treatment-process/rock-creek/"
+    },
+    {
+      "id": "Clery Farm Foundation",
+      "link": "https://www.cleryfarm.org/"
+    },
+    {
+      "id": "Coalition of Oregon Land Trusts",
+      "link": "https://oregonlandtrusts.org/about-us/coalition-members/"
+    },
+    {
+      "id": "Coast Fork Willamette Watershed Council",
+      "link": "https://www.coastfork.org/"
+    },
+    {
+      "id": "Coastal Farm and Ranch",
+      "link": "https://www.coastalcountry.com/"
+    },
+    {
+      "id": "Cold spring Dairy",
+      "link": "https://www.coldspringfarmct.com/"
+    },
+    {
+      "id": "Columbia Alpaca Breeders Association",
+      "link": "http://www.columbiaalpacabreeders.org/"
+    },
+    {
+      "id": "Columbia Boulevard Wastewater Treatment Plant",
+      "link": "https://www.portland.gov/service-locations/columbia-boulevard-wastewater-treatment-plant"
+    },
+    {
+      "id": "Columbia Gorge Fruit Growers",
+      "link": "https://cgfg.org/"
+    },
+    {
+      "id": "Columbia Gorge Humane Society",
+      "link": "https://www.columbiagorgehs.org/"
+    },
+    {
+      "id": "Columbia River Inter Tribal Fish Commission",
+      "link": "https://critfc.org/"
+    },
+    {
+      "id": "Columbia Riverkeeper",
+      "link": "https://www.columbiariverkeeper.org/events/"
+    },
+    {
+      "id": "Columbia Slough Watershed Council",
+      "link": "https://www.columbiaslough.org/become-a-corporate-sponsor"
+    },
+    {
+      "id": "Columbia Willamette Chapter Enological Society of Pacific NW",
+      "link": "https://www.columbiawillamettewine.org/"
+    },
+    {
+      "id": "Columbia Willamette Clean Cities Coalition",
+      "link": "https://www.cwcleancities.org/membership"
+    },
+    {
+      "id": "ComeThruMarket",
+      "link": "https://www.comethrupdx.org/home"
+    },
+    {
+      "id": "Communitea Nonprofit",
+      "link": null
+    },
+    {
+      "id": "Community Garden Club of Camas Washougal Washington",
+      "link": "https://gardenclubofcamaswashougal.org/"
+    },
+    {
+      "id": "Confederated Tribes of Grand Ronde",
+      "link": "https://www.grandronde.org/"
+    },
+    {
+      "id": "Confederated Tribes of Siletz Indians Health Clinic's Garden Program",
+      "link": "https://ctsi.nsn.us/"
+    },
+    {
+      "id": "Confederated Tribes of Warm Springs",
+      "link": "https://warmsprings-nsn.gov/"
+    },
+    {
+      "id": "Connie Hansen Garden Conservancy",
+      "link": "https://www.conniehansengarden.com/"
+    },
+    {
+      "id": "Conservation Biology Institute",
+      "link": "https://consbio.org/partnerships-initiatives/"
+    },
+    {
+      "id": "Coos Forest Protective Association",
+      "link": "https://www.coosfpa.net/"
+    },
+    {
+      "id": "Coos Soil and Water Conservation District",
+      "link": "https://www.coosswcd.org/our-partners"
+    },
+    {
+      "id": "Coos Watershed Association",
+      "link": "https://cooswatershed.org/"
+    },
+    {
+      "id": "Coquille Valley Garden Clubs",
+      "link": "https://www.facebook.com/CoquilleValleyGardenClub/"
+    },
+    {
+      "id": "Coquille Watershed Association",
+      "link": "https://www.coquillewatershed.org/"
+    },
+    {
+      "id": "Corvallis Wastewater Department",
+      "link": "https://www.corvallisoregon.gov/"
+    },
+    {
+      "id": "Crook County Soil and Water Conservation District",
+      "link": "https://www.crookswcd.com/our-strength-is-in-partnerships"
+    },
+    {
+      "id": "Crook County Veteran Services",
+      "link": "https://co.crook.or.us/veterans-services"
+    },
+    {
+      "id": "Crooked River Bison Ranch",
+      "link": "http://www.crookedriverbison.com/"
+    },
+    {
+      "id": "Crooked River Ranch Water Company",
+      "link": "https://www.crrwater.org/"
+    },
+    {
+      "id": "Crooked River Watershed Council",
+      "link": "https://www.crwc.info/"
+    },
+    {
+      "id": "Crop Farmers Market",
+      "link": "https://www.cropfarmersmarket.org/featured-farms"
+    },
+    {
+      "id": "CTUIR Department of Natural Resources",
+      "link": "https://ctuir.org/departments/natural-resources/"
+    },
+    {
+      "id": "Curry County Junior Livestock Auction",
+      "link": "https://www.currycojrlivestocksale.com/home.html"
+    },
+    {
+      "id": "D & M Feeders",
+      "link": "https://dmfeeders.com/"
+    },
+    {
+      "id": "D.C. Livestock",
+      "link": null
+    },
+    {
+      "id": "Dalles Farmers Market",
+      "link": "https://www.thedallesfarmersmarket.com/our-valued-sponsors/"
+    },
+    {
+      "id": "DD Ranch",
+      "link": "https://doubledranch.com/"
+    },
+    {
+      "id": "Deck Family Farm",
+      "link": "https://www.deckfamilyfarm.com/"
+    },
+    {
+      "id": "Depave",
+      "link": "https://www.depave.org/volunteer/"
+    },
+    {
+      "id": "Deschutes County Farm Bureau",
+      "link": null
+    },
+    {
+      "id": "Deschutes Land Trust",
+      "link": "https://www.deschuteslandtrust.org/support/land-trust-supporters"
+    },
+    {
+      "id": "Deschutes River Alliance",
+      "link": "https://www.deschutesriveralliance.org/"
+    },
+    {
+      "id": "Deschutes River Conservancy",
+      "link": "https://www.deschutesriver.org/"
+    },
+    {
+      "id": "Diamond Bar Beef",
+      "link": "https://diamondbarbeef.com/"
+    },
+    {
+      "id": "Diamond Valley Alpacas",
+      "link": null
+    },
+    {
+      "id": "Dinsdale Farm and Equipment Co",
+      "link": "https://www.dinsdalefarm.com/"
+    },
+    {
+      "id": "Discover Your Forest",
+      "link": "https://discoveryourforest.org/about/our-partners/"
+    },
+    {
+      "id": "Dot Ranch",
+      "link": "https://dotranchchurros.com/"
+    },
+    {
+      "id": "Double D Ranch",
+      "link": "https://doubledranch.com/"
+    },
+    {
+      "id": "Douglas County Farm Bureau",
+      "link": "http://www.douglascfb.com/history.html"
+    },
+    {
+      "id": "Douglas County Livestock Association",
+      "link": "https://www.dclivestock.org/"
+    },
+    {
+      "id": "Douglas Forest Protective Association",
+      "link": "https://www.dfpa.net/"
+    },
+    {
+      "id": "Douglas Soil and Water Conservation District",
+      "link": "https://www.dswcd.org/partnerships"
+    },
+    {
+      "id": "Draper Valley Farms",
+      "link": "https://www.drapervalleyfarms.com/"
+    },
+    {
+      "id": "Duo Water Systems",
+      "link": "https://duowatersystems.com/"
+    },
+    {
+      "id": "E Jane Weber Arboretum",
+      "link": "https://www.ejaneweberarboretum.org/partners"
+    },
+    {
+      "id": "Earth Advantage",
+      "link": "https://www.earthadvantage.org/about-us/about-us.html"
+    },
+    {
+      "id": "East Multnomah Soil and water",
+      "link": "https://emswcd.org/"
+    },
+    {
+      "id": "East Multnomah SWCD",
+      "link": "https://emswcd.org/"
+    },
+    {
+      "id": "Eastern Lane Forest Protective Association",
+      "link": null
+    },
+    {
+      "id": "Eastern Oregon Agricultural Research Center",
+      "link": "https://agsci.oregonstate.edu/eoarc"
+    },
+    {
+      "id": "Eastern Oregon Livestock Shows",
+      "link": "https://www.easternoregonlivestockshow.com/sponsors.html"
+    },
+    {
+      "id": "Eastern Oregon Women for Agriculture",
+      "link": "https://www.easternoregonwomenforag.org/"
+    },
+    {
+      "id": "Ecotrust",
+      "link": "https://ecotrust.org/"
+    },
+    {
+      "id": "Edward Byrom Garden",
+      "link": null
+    },
+    {
+      "id": "Elderberry Wisdom Farm",
+      "link": "https://www.elderberrywisdom.org/"
+    },
+    {
+      "id": "Elk Rock Garden Foundation",
+      "link": "https://elkrockgarden.org/"
+    },
+    {
+      "id": "Enchanted Rocks Preserve",
+      "link": "https://wildlandsconservancy.org/preserves/enchantedrocks"
+    },
+    {
+      "id": "Energy Trust of Oregon",
+      "link": "https://www.energytrust.org/"
+    },
+    {
+      "id": "Environmental Law Alliance Worldwide",
+      "link": "https://elaw.org/"
+    },
+    {
+      "id": "Equine Outreach",
+      "link": "https://www.equineoutreach.org/"
+    },
+    {
+      "id": "Eric\u2019s farm and wildlife",
+      "link": null
+    },
+    {
+      "id": "Exotic Bird Rescue of Oregon",
+      "link": "https://www.ebroregon.org/"
+    },
+    {
+      "id": "Family Farm Alliance",
+      "link": "https://www.familyfarmalliance.org/"
+    },
+    {
+      "id": "Farm and Tonic",
+      "link": "https://farmandtonic.com/"
+    },
+    {
+      "id": "Farm Forward",
+      "link": "https://www.farmforward.com/"
+    },
+    {
+      "id": "Farm Schooled",
+      "link": null
+    },
+    {
+      "id": "Farmer Gene\u2019s Bees",
+      "link": "https://farmergenes.com/"
+    },
+    {
+      "id": "Farmers Conservation Alliance",
+      "link": "https://fcasolutions.org/"
+    },
+    {
+      "id": "Federal Aviation Administration",
+      "link": "https://www.faa.gov/"
+    },
+    {
+      "id": "Fish and Wildlife Services United",
+      "link": null
+    },
+    {
+      "id": "Fisher Ranch & Implement",
+      "link": null
+    },
+    {
+      "id": "Fishers Red Rock Meat Company",
+      "link": "https://fishersredrockmeat.com/#testimoniasl"
+    },
+    {
+      "id": "Florence Garden Club",
+      "link": "https://florencechamber.com/"
+    },
+    {
+      "id": "Fluid Logic LLC",
+      "link": "https://fluidlogic.com/"
+    },
+    {
+      "id": "Flying Bee Ranch",
+      "link": "https://flyingbeeranch.net/"
+    },
+    {
+      "id": "Food Preservers Association of Jackson County",
+      "link": null
+    },
+    {
+      "id": "Forage Information System",
+      "link": "https://forages.oregonstate.edu/"
+    },
+    {
+      "id": "Forest Bridges",
+      "link": "https://www.forestbridges.org/"
+    },
+    {
+      "id": "Forest Grove Foundation",
+      "link": "https://forestgrovefoundation.org/partnerships/"
+    },
+    {
+      "id": "Forest Grove/Cornelius Chamber of Commerce",
+      "link": "https://fgcchamber.org/sponsorship-levels/"
+    },
+    {
+      "id": "Forest Park Conservancy",
+      "link": "https://forestparkconservancy.org/conservancy/staff/"
+    },
+    {
+      "id": "Forests Forever",
+      "link": "https://www.forestsforever.org/"
+    },
+    {
+      "id": "Forever Wild Seafood",
+      "link": "https://foreverwildseafood.com/index.html"
+    },
+    {
+      "id": "Forrest Technical Coatings Co.",
+      "link": "https://forrestpaint.com/"
+    },
+    {
+      "id": "Forth Mobility Fund",
+      "link": "https://www.roadmapforth.org/2026/sponsors"
+    },
+    {
+      "id": "Fred Meyer",
+      "link": "https://www.fredmeyer.com/i/ways-to-shop/mobile-app?msockid=19d672442fbd69711dc164562e5368ef"
+    },
+    {
+      "id": "Free Geek",
+      "link": "https://www.freegeek.org/"
+    },
+    {
+      "id": "Friends of Benton Gardeners",
+      "link": "https://www.facebook.com/FriendsofBentonGardeners?locale=zh_CN"
+    },
+    {
+      "id": "Friends of Buford Park and MT Pisgah",
+      "link": "https://bufordpark.org/"
+    },
+    {
+      "id": "Friends of Family Farmers",
+      "link": "https://friendsoffamilyfarmers.org/"
+    },
+    {
+      "id": "Friends of Historic Forest Grove",
+      "link": "https://discoverforestgrove.org/"
+    },
+    {
+      "id": "Friends of International Rose Test Garden",
+      "link": "https://waparkrosefriends.org/our-partners"
+    },
+    {
+      "id": "Friends of Malheur National Wildlife Refuge",
+      "link": "https://malheurfriends.org/"
+    },
+    {
+      "id": "Friends of Pets of Klamath Basin",
+      "link": "https://klamathpets.com/"
+    },
+    {
+      "id": "Friends of Smith and Bybee Lakes",
+      "link": null
+    },
+    {
+      "id": "Friends of the Columbia Gorge",
+      "link": "https://gorgefriends.org/"
+    },
+    {
+      "id": "Friends of the Columbia Gorge Land Trust",
+      "link": "https://gorgefriends.org/"
+    },
+    {
+      "id": "Friends of The East Fork Lewis River",
+      "link": "https://eastforklewisriver.org/"
+    },
+    {
+      "id": "Friends of the Rogerson Clematis Collection",
+      "link": "https://www.rogersonclematiscollection.org/donate"
+    },
+    {
+      "id": "Friends of the White Salmon River",
+      "link": "https://friendsofthewhitesalmon.org/"
+    },
+    {
+      "id": "Friends of Trees",
+      "link": "https://friendsoftrees.org/"
+    },
+    {
+      "id": "Friends of Vancouver Lake",
+      "link": "https://vancouverlake.org/"
+    },
+    {
+      "id": "Friends of Yamhill County",
+      "link": "https://www.friendsofyamhillcounty.org/"
+    },
+    {
+      "id": "From the Field Farm",
+      "link": "https://fromthefieldfarm.com/"
+    },
+    {
+      "id": "FRUIT & Vegetable Programs",
+      "link": null
+    },
+    {
+      "id": "Fruit Growers Association of Southern Oregon",
+      "link": "https://truwe.sohs.org/files/fruitgrowersassn.html"
+    },
+    {
+      "id": "Gem State Seed",
+      "link": "https://www.gemstateseed.com/"
+    },
+    {
+      "id": "Genuine Wallowa County Provisions",
+      "link": "https://genuinewallowacounty.com/"
+    },
+    {
+      "id": "Geo-Logic Associates Inc",
+      "link": "https://geo-logic.com/community/"
+    },
+    {
+      "id": "Gleaners of Clackamas County, Inc",
+      "link": "https://www.gleanerscc.org/"
+    },
+    {
+      "id": "Global Electronics Council",
+      "link": "https://globalelectronicscouncil.org/zh/"
+    },
+    {
+      "id": "GloryBee",
+      "link": "https://www.glorybee.com/"
+    },
+    {
+      "id": "Good Ground Ag Services",
+      "link": "https://www.goodgroundag.com/"
+    },
+    {
+      "id": "Gordon Food Service Store",
+      "link": "https://www.gfsstore.com/en-us/"
+    },
+    {
+      "id": "Gorge Grown Food Network",
+      "link": "https://gorgegrown.com/"
+    },
+    {
+      "id": "Grande Ronde Model Watershed",
+      "link": "https://www.grmw.org/"
+    },
+    {
+      "id": "Grande Ronde Model Watershed Foundation",
+      "link": "https://www.grmw.org/"
+    },
+    {
+      "id": "Grange Co-op",
+      "link": "https://www.grangecoop.com/"
+    },
+    {
+      "id": "Grants Pass Wastewater Plant",
+      "link": "https://www.grantspassoregon.gov/357/Water-Treatment"
+    },
+    {
+      "id": "Gray Butte Grazing Association",
+      "link": null
+    },
+    {
+      "id": "Greater Oregon City Watershed Council",
+      "link": "https://www.gocwc.org/about-us/partners/"
+    },
+    {
+      "id": "Greater Portland Iris Society",
+      "link": "http://greaterportlandirissociety.org/"
+    },
+    {
+      "id": "Greater Yamhill Watershed Council",
+      "link": "https://gywc.org/"
+    },
+    {
+      "id": "Green Acres Farm Sanctuary",
+      "link": "https://greenacresfarmsanctuary.org/"
+    },
+    {
+      "id": "Green Building Initiative",
+      "link": "https://thegbi.org/"
+    },
+    {
+      "id": "Green Empowerment",
+      "link": "https://greenempowerment.org/"
+    },
+    {
+      "id": "Greenbelt Land Trust",
+      "link": "https://greenbeltlandtrust.org/"
+    },
+    {
+      "id": "Greenhouses for All",
+      "link": "https://www.greenhousecatalog.com/"
+    },
+    {
+      "id": "Gresham Farmer's Market Association",
+      "link": "https://www.greshamfarmersmarket.com/"
+    },
+    {
+      "id": "Gresham Japanese Garden",
+      "link": "https://www.greshamjapanesegarden.org/"
+    },
+    {
+      "id": "Grow Lincoln County",
+      "link": "https://growlincolncounty.org/about-us-1"
+    },
+    {
+      "id": "GROW Portland",
+      "link": "https://www.growportland.org/"
+    },
+    {
+      "id": "Growing Gardens",
+      "link": "https://www.growing-gardens.org/our-sponsors"
+    },
+    {
+      "id": "GSI Water Solutions Inc",
+      "link": "https://gsiwatersolutions.com/"
+    },
+    {
+      "id": "Habitat for Humanity West Tuality",
+      "link": "https://www.westtualityhabitat.org/sponsor"
+    },
+    {
+      "id": "Handde Pump and Electric",
+      "link": null
+    },
+    {
+      "id": "Hanna\u2019s Honey",
+      "link": "https://hannashoney.buzz/"
+    },
+    {
+      "id": "Hardy Plant Garden Club of Bend Oregon",
+      "link": "https://www.hardyplantsociety.org/"
+    },
+    {
+      "id": "Harney County Water Shed",
+      "link": "https://hcwatershedcouncil.com/"
+    },
+    {
+      "id": "Hawkins Sisters Ranch",
+      "link": "http://www.hawkinssistersranch.com/"
+    },
+    {
+      "id": "Hazelnut Growers of Oregon",
+      "link": "https://hazelnut.com/"
+    },
+    {
+      "id": "Hazelnut Industry Office",
+      "link": "https://oregonhazelnuts.org/"
+    },
+    {
+      "id": "Healing By Giving Back",
+      "link": null
+    },
+    {
+      "id": "Hecklinger\u2019s Greenhouse",
+      "link": "https://sites.google.com/view/hecklingersgreenhouse/home"
+    },
+    {
+      "id": "Helvetia Community Association",
+      "link": "https://www.helvetiacommunity.org/"
+    },
+    {
+      "id": "HerbNHood",
+      "link": "https://www.nativegrownandgathered.com/"
+    },
+    {
+      "id": "Heritage United Pentecostal Church",
+      "link": "https://heritagebend.com/"
+    },
+    {
+      "id": "High Desert Cattle Company",
+      "link": "https://highdesertcc.com/"
+    },
+    {
+      "id": "High Desert Partnership",
+      "link": "https://highdesertpartnership.org/"
+    },
+    {
+      "id": "High Desert Quarter Horses",
+      "link": "https://www.highdesertqh.com/"
+    },
+    {
+      "id": "High Desert Wool Growers",
+      "link": "https://www.highdesertwoolgrowers.com/member-products"
+    },
+    {
+      "id": "Hillsboro Farmers Markets",
+      "link": "https://hillsboromarkets.org/"
+    },
+    {
+      "id": "Hillsdale Farmers' Market",
+      "link": "https://www.hillsdalefarmersmarket.com/"
+    },
+    {
+      "id": "Historic Heater Farms",
+      "link": "https://www.historicheaterfarm.com/"
+    },
+    {
+      "id": "Hollyhock Acres LLC",
+      "link": "https://hollyhockacres.com/"
+    },
+    {
+      "id": "Holt Ag Solutions - Prineville",
+      "link": "https://www.holtags.com/"
+    },
+    {
+      "id": "Home Orchard Education Center",
+      "link": "https://www.homeorchardeducationcenter.org/"
+    },
+    {
+      "id": "Home Orchard Society",
+      "link": "https://www.homeorchardsociety.org/"
+    },
+    {
+      "id": "Hood River Alliance Church",
+      "link": "https://hralliance.org/"
+    },
+    {
+      "id": "Hood River Cherry Company",
+      "link": "https://www.hrcherrycompany.com/"
+    },
+    {
+      "id": "Hood River Fruit Loop",
+      "link": "https://www.hoodriverfruitloop.com/farmstands"
+    },
+    {
+      "id": "Hood River Soil & Water Conservation District",
+      "link": "https://hoodriverswcd.org/"
+    },
+    {
+      "id": "Hood River Soil and Water Conservation District",
+      "link": "https://hoodriverswcd.org/"
+    },
+    {
+      "id": "Hood River Watershed Group",
+      "link": "https://hoodriverwatershed.org/"
+    },
+    {
+      "id": "Hooligan Harvest Salmon",
+      "link": "https://www.hooliganharvest.com/"
+    },
+    {
+      "id": "Horizon Distributors",
+      "link": "https://www.horizononline.com/about/"
+    },
+    {
+      "id": "Hoyt Arboretum",
+      "link": "https://www.hoytarboretum.org/"
+    },
+    {
+      "id": "Hoyt Arboretum Friends Foundation",
+      "link": "https://www.hoytarboretum.org/support/arborist/"
+    },
+    {
+      "id": "Humane Society of Central Oregon",
+      "link": "https://www.hsco.org/"
+    },
+    {
+      "id": "Humane Society of the Ochocos",
+      "link": "https://www.thehso.org/donate/"
+    },
+    {
+      "id": "Hummingbird Wholesale",
+      "link": "https://hummingbirdwholesale.com/"
+    },
+    {
+      "id": "Hydro International",
+      "link": "https://www.hydro-int.com/en"
+    },
+    {
+      "id": "IFOAM North America",
+      "link": "https://www.ifoam.bio/about-us/our-network/become-affiliate"
+    },
+    {
+      "id": "Imperial Paint Co.",
+      "link": "https://imperialpaints.co.za/"
+    },
+    {
+      "id": "Indigenize",
+      "link": "https://www.woapefoundation.org/indigenize"
+    },
+    {
+      "id": "Institute for Applied Ecology",
+      "link": "https://appliedeco.org/"
+    },
+    {
+      "id": "International Living Future Institute",
+      "link": "https://living-future.org/supporters/"
+    },
+    {
+      "id": "Intertribal Timber Council",
+      "link": "https://www.itcnet.org/"
+    },
+    {
+      "id": "Ione Community Agri-Business Organization",
+      "link": null
+    },
+    {
+      "id": "Irey Ranch Cattle Company",
+      "link": null
+    },
+    {
+      "id": "Jackson Bottom Wetlands Preserve",
+      "link": "https://www.jacksonbottom.org/about-us/partners-sponsors/"
+    },
+    {
+      "id": "Jackson County Farm Bureau",
+      "link": "https://jacksoncountyfb.com/affiliate-companies"
+    },
+    {
+      "id": "Jackson County Stockmen's Association",
+      "link": "https://jcstockmens.com/"
+    },
+    {
+      "id": "Jackson SWCD",
+      "link": "https://www.jswcd.org/partnerships"
+    },
+    {
+      "id": "Jacobs Farms Hay Sales",
+      "link": "https://www.jacobs-hay.com/"
+    },
+    {
+      "id": "John Stroup's Livestock Equipment",
+      "link": null
+    },
+    {
+      "id": "Johnson Creek Watershed Council",
+      "link": "https://www.jcwc.org/home/about-us/staff/employment/"
+    },
+    {
+      "id": "Josephine County Farm Collective",
+      "link": "https://www.jcfarmcollective.org/"
+    },
+    {
+      "id": "Juniper Heights Improvement District No 1",
+      "link": null
+    },
+    {
+      "id": "K Bar Ranches",
+      "link": "https://kbarranches.com/"
+    },
+    {
+      "id": "K Bar SteakHouse",
+      "link": "https://sevenfeathers.com/dining/"
+    },
+    {
+      "id": "Keep Growing Dreams",
+      "link": "https://www.keepgrowingdreams.org/"
+    },
+    {
+      "id": "Keystone Natural Beef",
+      "link": "https://kauboiranch.com/"
+    },
+    {
+      "id": "Kindness Farm",
+      "link": "https://www.thekindnessfarm.org/"
+    },
+    {
+      "id": "Klamath - Lake County Farm Bureau",
+      "link": null
+    },
+    {
+      "id": "Klamath Basin Rangeland Trust",
+      "link": "https://www.kbrt.org/"
+    },
+    {
+      "id": "Klamath Cattlemans Association",
+      "link": null
+    },
+    {
+      "id": "Klamath County Cattlewomen",
+      "link": "https://www.klamathcountycw.org/"
+    },
+    {
+      "id": "Klamath County Watermaster",
+      "link": "https://www.oregon.gov/owrd/pages/index.aspx"
+    },
+    {
+      "id": "Klamath Falls Wastewater Plant",
+      "link": "https://www.klamathfalls.city/233/Wastewater"
+    },
+    {
+      "id": "Klamath Grown",
+      "link": "https://klamathgrown.org/"
+    },
+    {
+      "id": "Klamath Water Users Association",
+      "link": "https://www.kwua.org/partnerships-sponsors/"
+    },
+    {
+      "id": "Klamath Watershed Partnership",
+      "link": "https://www.klamathpartnership.org/"
+    },
+    {
+      "id": "Klamath-Siskiyou Wildlands Center",
+      "link": "https://www.kswild.org/partners-and-allies"
+    },
+    {
+      "id": "Knappa Water Association",
+      "link": "https://www.knappawater.org/"
+    },
+    {
+      "id": "Knitty Gritty Yarn Shop",
+      "link": "https://www.knittygrittyyarns.com/"
+    },
+    {
+      "id": "Kookoolan World Meadery",
+      "link": null
+    },
+    {
+      "id": "Lake County Cooperative Weed Management Area",
+      "link": null
+    },
+    {
+      "id": "Lake County Umbrella Watershed Council",
+      "link": "https://lakecountywsc.com/"
+    },
+    {
+      "id": "Lake Oswego Community Rowing",
+      "link": "https://lorowing.com/"
+    },
+    {
+      "id": "Lake Oswego Corporation",
+      "link": "https://lakecorp.com/"
+    },
+    {
+      "id": "Lan Su Chinese Garden",
+      "link": "https://www.lewisandclark.travel/listing/lan-su-chinese-garden/?gad_source=1&gad_campaignid=21607226571&gbraid=0AAAAApAkABeCnHoN9lG6l1uzMKR1bD3Fi&gclid=CjwKCAiAlMHIBhAcEiwAZhZBUrB5Yr8fBOahciVq5aSLpb6eGL4IY7tZRpPxPfUcgYLkWOkrryIEKxoCud8QAvD_BwE"
+    },
+    {
+      "id": "Lane County Farm Bureau",
+      "link": null
+    },
+    {
+      "id": "Larkin Valley Ranch",
+      "link": "https://www.larkinvalleyranch.com/"
+    },
+    {
+      "id": "Larkin Valley Ranch Beef and Lamb and The Ranch Market",
+      "link": "https://www.larkinvalleyranch.com/"
+    },
+    {
+      "id": "Leach Garden Friends",
+      "link": "https://www.leachgarden.org/support/partners-and-sponsors"
+    },
+    {
+      "id": "Leading Water Forward",
+      "link": "https://leadingwaterforward.org/"
+    },
+    {
+      "id": "Learning Gardens Laboratory",
+      "link": "https://www.pdx.edu/education/lgl"
+    },
+    {
+      "id": "Lee Williams House of Meats",
+      "link": "https://www.houseofmeats.com/"
+    },
+    {
+      "id": "Liberty Grains",
+      "link": "https://www.libertygrains.com/"
+    },
+    {
+      "id": "Lighthorse Cattle Company",
+      "link": null
+    },
+    {
+      "id": "Lighthouse Farm Sanctuary",
+      "link": "https://www.lighthousefarmsanctuary.org/"
+    },
+    {
+      "id": "Lincoln County Small Farmers Association",
+      "link": "https://www.newportfarmersmarket.org/"
+    },
+    {
+      "id": "Lincoln County Soil and Water",
+      "link": "https://www.lincolnswcd.org/"
+    },
+    {
+      "id": "Linn County Farm Bureau",
+      "link": "https://www.iowafarmbureau.com/about"
+    },
+    {
+      "id": "Linn County Lamb and Wool Fair Association",
+      "link": "https://www.lambfair.com/"
+    },
+    {
+      "id": "Linn Forest Protective Association",
+      "link": null
+    },
+    {
+      "id": "Linn Soil and Water Conservation",
+      "link": "https://www.linnswcd.org/"
+    },
+    {
+      "id": "Linn Soil and Water Conservation District",
+      "link": "https://lswc.specialdistrict.org/"
+    },
+    {
+      "id": "Living Soils",
+      "link": "https://livingsoilsfertiliser.com/"
+    },
+    {
+      "id": "LocalHarvest",
+      "link": "https://www.localharvest.org/csa/"
+    },
+    {
+      "id": "Lomakatsi Restoration Project",
+      "link": "https://lomakatsi.org/"
+    },
+    {
+      "id": "Lonely Lane Farms",
+      "link": "https://lonelylanefarms.com/"
+    },
+    {
+      "id": "Long Tom Watershed Council",
+      "link": "https://www.longtom.org/collaboration/"
+    },
+    {
+      "id": "Lord and Schryver Conservancy",
+      "link": "https://lordschryver.org/"
+    },
+    {
+      "id": "Low Input Viticulture and Enology",
+      "link": "https://livecertified.org/"
+    },
+    {
+      "id": "Lower Columbia Estuary Partnership",
+      "link": "https://www.estuarypartnership.org/"
+    },
+    {
+      "id": "Luckiamute Watershed Council",
+      "link": "https://www.luckiamute.org/our-partners.html"
+    },
+    {
+      "id": "Malheur County Onion Growers",
+      "link": null
+    },
+    {
+      "id": "Malheur National Forest",
+      "link": "https://www.nationalforests.org/corporate-partnerships"
+    },
+    {
+      "id": "Malheur Potato Bargaining Association",
+      "link": null
+    },
+    {
+      "id": "Malheur Watershed Council",
+      "link": "https://www.malheurwatershed.com/mission"
+    },
+    {
+      "id": "Marion Ag",
+      "link": "https://www.marionag.com/about-us/"
+    },
+    {
+      "id": "Marion County Farm Bureau",
+      "link": "https://www.marioncofarm.com/"
+    },
+    {
+      "id": "Marion County Master Gardeners Association",
+      "link": "https://indymcmga.org/"
+    },
+    {
+      "id": "Marion Soil and Water Conservation",
+      "link": "https://www.marionswcd.net/about/partners/"
+    },
+    {
+      "id": "Maritime Fire and Safety Association",
+      "link": "https://navitec.be/"
+    },
+    {
+      "id": "Martin Livestock",
+      "link": "https://www.martinlivestockauction.com/"
+    },
+    {
+      "id": "Master Gardener Association",
+      "link": "https://ahsgardening.org/"
+    },
+    {
+      "id": "Master Gardener Association / Columbia County",
+      "link": null
+    },
+    {
+      "id": "Master Gardener Association / Curry County",
+      "link": null
+    },
+    {
+      "id": "Master Gardener Association / Jackson County",
+      "link": "https://jacksoncountymga.org/"
+    },
+    {
+      "id": "Master Gardener Association / Josephine County",
+      "link": "https://extension.oregonstate.edu/mg/josephine"
+    },
+    {
+      "id": "Master Gardener Association / Klamath County",
+      "link": "https://extension.oregonstate.edu/mg/klamath"
+    },
+    {
+      "id": "Master Gardener Association / Lane County",
+      "link": null
+    },
+    {
+      "id": "Master Gardener Association / Lincoln County",
+      "link": "https://orcoastmga.org/about-us/"
+    },
+    {
+      "id": "Master Gardener Association / Linn County",
+      "link": "https://www.linnmastergardeners.com/"
+    },
+    {
+      "id": "Master Gardener Association / Polk County",
+      "link": "https://polkmga.org/"
+    },
+    {
+      "id": "Master Gardener Association / Tillamock County",
+      "link": "https://tillamookmastergardeners.com/"
+    },
+    {
+      "id": "Master Gardener Association / Tillamook County",
+      "link": "https://tillamookmastergardeners.com/"
+    },
+    {
+      "id": "Master Gardener Association / Washington County",
+      "link": "https://washingtoncountymastergardeners.org/"
+    },
+    {
+      "id": "Master Gardener Association / Yamhill County",
+      "link": "https://ycmga.org/"
+    },
+    {
+      "id": "Master Gardener Foundation of Clark County",
+      "link": "https://clark.mastergardenerfoundation.org/"
+    },
+    {
+      "id": "Mayfield Dairy",
+      "link": "https://www.mayfielddairy.com/"
+    },
+    {
+      "id": "McKenzie River Trust",
+      "link": "https://mckenzieriver.org/get-involved/business-supporters/"
+    },
+    {
+      "id": "Mckenzie Watershed Alliance",
+      "link": "https://www.mckenziewc.org/about/council-partners/"
+    },
+    {
+      "id": "Mcminnville Apostolic Church",
+      "link": "https://www.mcminnvilleapostolicchurch.org/"
+    },
+    {
+      "id": "Meals on Wheels People",
+      "link": "https://www.mowp.org/ways-to-give/sustainers-circle/"
+    },
+    {
+      "id": "Meat Collective Alliance",
+      "link": "https://goodmeatproject.org/"
+    },
+    {
+      "id": "Melibran Farms llc",
+      "link": "https://www.melibranfarms.com/"
+    },
+    {
+      "id": "Melrose Vineyards",
+      "link": "https://melrosevineyards.com/"
+    },
+    {
+      "id": "Midcoast Watersheds Council",
+      "link": "https://www.midcoastwatersheds.org/partners1"
+    },
+    {
+      "id": "Middle Fork Willamette Watershed Council",
+      "link": "https://www.middleforkwillamette.org/"
+    },
+    {
+      "id": "Midstate Power Products Kubota",
+      "link": "https://www.plattequipment.com/"
+    },
+    {
+      "id": "Midwater Trawlers Cooperative",
+      "link": "https://www.midwatertrawlers.org/"
+    },
+    {
+      "id": "Mike's Tree Farm and Nursery",
+      "link": "https://www.mikestreefarmandnursery.com/"
+    },
+    {
+      "id": "Miller Paint",
+      "link": "https://www.millerpaint.com/"
+    },
+    {
+      "id": "Mizu",
+      "link": null
+    },
+    {
+      "id": "Molalla River Watch",
+      "link": "https://molallariverwatch.org/"
+    },
+    {
+      "id": "Montessori in the Pines Downtown",
+      "link": "https://www.montessoriinthepines.com/"
+    },
+    {
+      "id": "Monument Soil & Water Conservation District SWCD",
+      "link": "https://www.swcs.org/get-involved/become-a-corporate-partner"
+    },
+    {
+      "id": "Moonshine Ditch Company",
+      "link": null
+    },
+    {
+      "id": "Morningside Farm Sanctuary",
+      "link": "https://morningsidefarmsanctuary.org/"
+    },
+    {
+      "id": "Morrow County Grain Growers Inc",
+      "link": "https://www.mcgg.net/"
+    },
+    {
+      "id": "Mount Hood Honey Company",
+      "link": "https://mthoodhoney.com/"
+    },
+    {
+      "id": "Mount Hood National Forest",
+      "link": "https://www.fs.usda.gov/r06/mthood/about-area"
+    },
+    {
+      "id": "Mount Pisgah Arboretum",
+      "link": "https://mountpisgaharboretum.org/join-support/business-partners/"
+    },
+    {
+      "id": "Multnomah County Farm Bureau",
+      "link": "https://www.multnomahcfb.org/"
+    },
+    {
+      "id": "Multnomah County Master Gardener",
+      "link": "https://www.multnomahmastergardeners.org/about/our-association"
+    },
+    {
+      "id": "Multnomah County Master Gardener Association",
+      "link": "https://www.multnomahmastergardeners.org/about/our-sponsors"
+    },
+    {
+      "id": "MWMC Regional Wastewater Treatment Plant",
+      "link": "https://mwmcpartners.org/"
+    },
+    {
+      "id": "Mycorrhizal Applications, Inc.",
+      "link": "https://mycorrhizae.com/"
+    },
+    {
+      "id": "National Berry Crops Initiative",
+      "link": "https://nationalberrycrops.org/supporting-organizations/"
+    },
+    {
+      "id": "National Farm to School Network",
+      "link": "https://www.farmtoschool.org/"
+    },
+    {
+      "id": "National Network of Abortion Funds",
+      "link": "https://abortionfunds.org/"
+    },
+    {
+      "id": "Native Candy",
+      "link": "https://nativecandies.com/"
+    },
+    {
+      "id": "Native Fish Society",
+      "link": "https://nativefishsociety.org/partnerships"
+    },
+    {
+      "id": "Native Fish Society Incorporated",
+      "link": "https://nativefishsociety.org/learn/about-us"
+    },
+    {
+      "id": "Native Woman Share",
+      "link": "https://www.nativewomanshare.com/partners"
+    },
+    {
+      "id": "Natural Resources Conservation",
+      "link": "https://www.nrcs.usda.gov/"
+    },
+    {
+      "id": "Natural Resources Conservation Service",
+      "link": "https://www.nrcs.usda.gov/"
+    },
+    {
+      "id": "Nature Conservancy",
+      "link": "https://www.nature.org/en-us/"
+    },
+    {
+      "id": "Nature\u2019s Kick Original Honeystix",
+      "link": "https://www.sweetbeehoneyco.com/"
+    },
+    {
+      "id": "Naturescaping of SW Washington",
+      "link": "https://naturescaping.org/"
+    },
+    {
+      "id": "Nehalem Watershed Council",
+      "link": "https://www.nehalemwatershed.org/"
+    },
+    {
+      "id": "Nestucca Bay National Wildlife Refuge",
+      "link": "https://www.fws.gov/refuge/nestucca-bay/visit-us"
+    },
+    {
+      "id": "Network of Oregon Watershed Councils",
+      "link": "https://www.oregonwatersheds.org/partners/"
+    },
+    {
+      "id": "New Buildings Institute",
+      "link": "https://newbuildings.org/"
+    },
+    {
+      "id": "Newberg Animal Shelter",
+      "link": "https://newberganimals.com/community-supporters/"
+    },
+    {
+      "id": "North 44 Farm",
+      "link": "https://north44farm.com/"
+    },
+    {
+      "id": "North American Raspberry and Blackberry Association",
+      "link": "https://www.raspberryblackberry.com/"
+    },
+    {
+      "id": "North American Truffle Growers Association",
+      "link": "https://trufflegrowers.com/"
+    },
+    {
+      "id": "North Clackamas Watersheds Council",
+      "link": "https://ncwatersheds.org/organization/partners/"
+    },
+    {
+      "id": "North Coast Land Conservanc",
+      "link": "https://nclctrust.org/about/our-story/partners/"
+    },
+    {
+      "id": "North Coffee Lake Wetlands Natural Area",
+      "link": "https://www.oregonmetro.gov/how-metro-works/contract-opportunities"
+    },
+    {
+      "id": "North Fork John Day Watershed Council",
+      "link": "https://www.nfjdwc.org/"
+    },
+    {
+      "id": "North Santiam Watershed",
+      "link": "https://northsantiam.org/partners/"
+    },
+    {
+      "id": "North Willamette Valley Horticulture Society",
+      "link": "https://philanthropia.io/nonprofits/931100610"
+    },
+    {
+      "id": "Northwest Agricultural Services",
+      "link": "https://shop.northwestag.com.au/pages/our-history"
+    },
+    {
+      "id": "Northwest Berry Foundation",
+      "link": "https://nwberryfoundation.org/contact-us/"
+    },
+    {
+      "id": "Northwest Energy Efficiency Alliance",
+      "link": "https://neea.org/"
+    },
+    {
+      "id": "Northwest Environmental Business Council",
+      "link": "https://www.nebc.org/chapters-committees-2/"
+    },
+    {
+      "id": "Northwest Farmers Union",
+      "link": null
+    },
+    {
+      "id": "Northwest Fcs - Pendleton",
+      "link": null
+    },
+    {
+      "id": "Northwest Fcs Insurance Agency",
+      "link": null
+    },
+    {
+      "id": "Northwest Fcs Insurance Agency-Pendleton",
+      "link": null
+    },
+    {
+      "id": "Northwest Irrigation Contractors, LLC",
+      "link": "https://www.nwicwork.com/"
+    },
+    {
+      "id": "Northwest Koi and Goldfish Club",
+      "link": "https://nwkg.org/"
+    },
+    {
+      "id": "Northwest Mothers Milk Bank",
+      "link": "https://www.donatemilk.org/partners"
+    },
+    {
+      "id": "Northwest Nutrition Services",
+      "link": "https://www.nwnutritionservice.com/"
+    },
+    {
+      "id": "Northwest Oregon Dairy Goat Association",
+      "link": "https://nwodga.org/2024-show-results"
+    },
+    {
+      "id": "Northwest Outward Bound School",
+      "link": "https://www.nwobs.org/"
+    },
+    {
+      "id": "Nutrition Education For Limited Resource Families - Food Distribution Center",
+      "link": null
+    },
+    {
+      "id": "Nyssa-Nampa Sugarbeet Growers Association",
+      "link": null
+    },
+    {
+      "id": "Ocean Outcomes",
+      "link": "https://www.oceanoutcomes.org/what-we-do/our-partners/"
+    },
+    {
+      "id": "Ogle County Farm Bureau",
+      "link": "https://www.oglefb.org/"
+    },
+    {
+      "id": "Ohio Farm Bureau",
+      "link": "https://ofbf.org/membership/group-membership/"
+    },
+    {
+      "id": "Old Owyhee Ditch Improvement District",
+      "link": null
+    },
+    {
+      "id": "On Golden Rescue",
+      "link": "https://ongoldenrescue.org/partners/"
+    },
+    {
+      "id": "One Feather Corporation",
+      "link": "https://onefeathercorp.org/who-we-are"
+    },
+    {
+      "id": "One Tree Planted",
+      "link": "https://onetreeplanted.org/"
+    },
+    {
+      "id": "Onsite Wastewater Management",
+      "link": null
+    },
+    {
+      "id": "OR Labor&Staffing LLC",
+      "link": "https://www.or-labor.com/"
+    },
+    {
+      "id": "Oreganic Beef",
+      "link": "https://oreganicbeef.com/"
+    },
+    {
+      "id": "Oregon Ag Fest",
+      "link": "https://www.oragfest.com/"
+    },
+    {
+      "id": "Oregon Aglink",
+      "link": "https://aglink.org/our-work/partnerships/"
+    },
+    {
+      "id": "Oregon Agricultural Chemicals and Fertilizers Association",
+      "link": "https://oacfa.com/#!/sponsors"
+    },
+    {
+      "id": "Oregon Agricultural Chemicals Association",
+      "link": "https://www.causeiq.com/organizations/oregon-agricultural-chemicals-association,931007918/"
+    },
+    {
+      "id": "Oregon Agricultural Trust",
+      "link": "https://www.oregonagtrust.org/"
+    },
+    {
+      "id": "Oregon Agriculture in the Classroom",
+      "link": "https://oregonaitc.org/about/donors/"
+    },
+    {
+      "id": "Oregon Agriculture Teachers Association",
+      "link": "https://ovata.org/index.php"
+    },
+    {
+      "id": "Oregon Agritourism Partnership",
+      "link": null
+    },
+    {
+      "id": "Oregon Aquaculture Association",
+      "link": null
+    },
+    {
+      "id": "Oregon Association of Clean Water Agencies",
+      "link": "https://oracwa.org/"
+    },
+    {
+      "id": "Oregon Association of Conservation Districts",
+      "link": "https://www.oacd.org/partners"
+    },
+    {
+      "id": "Oregon Association of Water Utilities",
+      "link": "https://oawu.net/"
+    },
+    {
+      "id": "Oregon Beef Company",
+      "link": "https://www.oregonbeefco.com/"
+    },
+    {
+      "id": "Oregon Beef Council",
+      "link": "https://www.orbeef.org/"
+    },
+    {
+      "id": "Oregon Berry Packing Co",
+      "link": "https://oregonberry.com/pages/about-us"
+    },
+    {
+      "id": "Oregon Blueberry Commission",
+      "link": "https://www.oregonblueberry.com/pages/about.html"
+    },
+    {
+      "id": "Oregon Board of Forestry",
+      "link": "https://www.oregon.gov/odf/board/Pages/aboutbof.aspx"
+    },
+    {
+      "id": "Oregon Business and Industry",
+      "link": "https://oregonbusinessindustry.com/member-profiles/"
+    },
+    {
+      "id": "Oregon Cattlemen\u2019s Association",
+      "link": "https://orcattle.com/resource/affiliated-industries/"
+    },
+    {
+      "id": "Oregon Cattlemen's Association",
+      "link": "https://orcattle.com/resource/affiliated-industries/"
+    },
+    {
+      "id": "Oregon Cattlemens Stewardship Fund",
+      "link": null
+    },
+    {
+      "id": "Oregon CattleWomen",
+      "link": "https://www.oregoncattlewomen.org/partners"
+    },
+    {
+      "id": "Oregon CattleWomen, Inc.",
+      "link": "https://orcattle.com/resource/affiliated-industries/"
+    },
+    {
+      "id": "Oregon Century Farm and Ranch Program",
+      "link": "https://www.oregonencyclopedia.org/oregon-century-farm-ranch-program/"
+    },
+    {
+      "id": "Oregon Chapter of the American Fisheries Society",
+      "link": "https://orafs.org/"
+    },
+    {
+      "id": "Oregon Cheese Guild",
+      "link": "https://oregoncheeseguild.org/"
+    },
+    {
+      "id": "Oregon Climate and Agriculture Network",
+      "link": "https://www.oregonclimateag.org/"
+    },
+    {
+      "id": "Oregon Climate and Agriculture Network",
+      "link": "https://www.oregonclimateag.org/"
+    },
+    {
+      "id": "Oregon Coast Community Action",
+      "link": "https://www.orcca.us/"
+    },
+    {
+      "id": "Oregon Community Foundation",
+      "link": "https://oregoncf.org/"
+    },
+    {
+      "id": "Oregon Community Trees",
+      "link": "https://www.oregoncommunitytrees.org/"
+    },
+    {
+      "id": "Oregon Conservation Education and Assistance Network",
+      "link": "https://oceanconnect.org/about/partnerships/"
+    },
+    {
+      "id": "Oregon Conservation Partnership",
+      "link": "https://www.conservationpartnership.org/about-us/"
+    },
+    {
+      "id": "Oregon Cooperative Fish and Wildlife Research Unit",
+      "link": null
+    },
+    {
+      "id": "Oregon Country Fair",
+      "link": "https://www.oregoncountryfair.org/"
+    },
+    {
+      "id": "Oregon Dairy Council",
+      "link": "https://ordairy.org/"
+    },
+    {
+      "id": "Oregon Dairy Farmers Association",
+      "link": "https://www.oregondairyfarmers.org/"
+    },
+    {
+      "id": "Oregon Dairy Industries",
+      "link": "https://www.oregondairyindustries.com/page-18223"
+    },
+    {
+      "id": "Oregon Dairy Women",
+      "link": "https://oregondairywomen.com/"
+    },
+    {
+      "id": "Oregon Department of Agriculture",
+      "link": "https://www.oregon.gov/oda/Pages/default.aspx"
+    },
+    {
+      "id": "Oregon Department of Energy",
+      "link": "https://www.oregon.gov/energy/About-Us/Pages/default.aspx"
+    },
+    {
+      "id": "Oregon Department of Environmental Quality",
+      "link": "https://www.oregon.gov/Pages/index.aspx"
+    },
+    {
+      "id": "Oregon Department of Fish & Wildlife Department",
+      "link": "https://myodfw.com/"
+    },
+    {
+      "id": "Oregon Department of Fish and Wildlife",
+      "link": "https://myodfw.com/fishing/licensing-info"
+    },
+    {
+      "id": "Oregon Department of Forestry",
+      "link": "https://oregonforests.org/"
+    },
+    {
+      "id": "Oregon Dept. of Fish & Wildlife Field Office",
+      "link": "https://odfw.huntfishoregon.com/login"
+    },
+    {
+      "id": "Oregon Desert Land Trust",
+      "link": "https://www.oregondesertlandtrust.org/donate/"
+    },
+    {
+      "id": "Oregon Domestic Well Safety Program",
+      "link": "https://www.oregon.gov/oha/ph/HealthyEnvironments/DrinkingWater/SourceWater/DomesticWellSafety/Pages/index.aspx"
+    },
+    {
+      "id": "Oregon Environmental Council",
+      "link": "https://oeconline.org/our-people/partners/"
+    },
+    {
+      "id": "Oregon Family Farm Association",
+      "link": "https://oregonfamilyfarm.com/news/"
+    },
+    {
+      "id": "Oregon Farm Bureau",
+      "link": "https://www.oregonfb.org/ofb"
+    },
+    {
+      "id": "Oregon Farm Sanctuary",
+      "link": "https://oregonfarmsanctuary.org/"
+    },
+    {
+      "id": "Oregon Farm to School",
+      "link": "https://oregonfarmtoschool.org/"
+    },
+    {
+      "id": "Oregon Farmers Markets Association",
+      "link": "https://www.oregonfarmersmarkets.org/"
+    },
+    {
+      "id": "Oregon Feed and Grain Association",
+      "link": "https://www.oregonfeedandgrain.com/ofga-officers--roster"
+    },
+    {
+      "id": "Oregon FFA",
+      "link": "https://oregonffa.com/sponsors/"
+    },
+    {
+      "id": "Oregon Food to School",
+      "link": "https://oregonfarmtoschool.org/"
+    },
+    {
+      "id": "Oregon Forage and Grassland Council",
+      "link": "https://www.oregonforage.org/resources/"
+    },
+    {
+      "id": "Oregon Forage and Grasslands Council",
+      "link": "https://www.oregonforage.org/"
+    },
+    {
+      "id": "Oregon Forest Resources Institute",
+      "link": "https://oregonforests.org/"
+    },
+    {
+      "id": "Oregon Forests Forever",
+      "link": "https://oregonforestsforever.com/join-us/"
+    },
+    {
+      "id": "Oregon Fushsia Society",
+      "link": "http://www.oregonfuchsiasociety.com/"
+    },
+    {
+      "id": "Oregon Garden Foundation",
+      "link": "https://oregongarden.org/"
+    },
+    {
+      "id": "Oregon Gleaning and Food Recovery Organizations",
+      "link": "https://nationalgleaningproject.org/"
+    },
+    {
+      "id": "Oregon Ground Water Association",
+      "link": "https://www.ogwa.org/"
+    },
+    {
+      "id": "Oregon Hay and Forage Association",
+      "link": "https://www.facebook.com/OregonHayandForageGrowers/"
+    },
+    {
+      "id": "Oregon Hazelnut Industry Office",
+      "link": "https://oregonhazelnuts.org/about/"
+    },
+    {
+      "id": "Oregon Hemp Association",
+      "link": null
+    },
+    {
+      "id": "Oregon Heritage Tree Committee",
+      "link": "https://oregontic.com/oregon-heritage-trees/"
+    },
+    {
+      "id": "Oregon Hop Growers' Association",
+      "link": "https://www.oregonhops.org/"
+    },
+    {
+      "id": "Oregon Humane Society Portland Campus",
+      "link": "https://www.oregonhumane.org/"
+    },
+    {
+      "id": "Oregon Humane Society Salem Campus",
+      "link": "https://www.oregonhumane.org/"
+    },
+    {
+      "id": "Oregon Hunters Association",
+      "link": "https://oregonhunters.org/sponsors/"
+    },
+    {
+      "id": "Oregon Hydrologic Designs LLC",
+      "link": "http://www.hydrologicdesigns.com/"
+    },
+    {
+      "id": "Oregon Lakes Association",
+      "link": "https://www.oregonlakes.org/"
+    },
+    {
+      "id": "Oregon League of Conservation Voters",
+      "link": "https://www.olcv.org/"
+    },
+    {
+      "id": "Oregon Livestock Council",
+      "link": "https://www.oregonlivestockcouncil.org/"
+    },
+    {
+      "id": "Oregon Maple Syrup Products Association",
+      "link": "https://www.oregonmspa.org/members"
+    },
+    {
+      "id": "Oregon Marine Reserves Partnership",
+      "link": "https://omrp.org/partners"
+    },
+    {
+      "id": "Oregon Master Gardener Association",
+      "link": "https://omga.org/"
+    },
+    {
+      "id": "Oregon Master Gardener\u2122 Association",
+      "link": "https://omga.org/chapters/"
+    },
+    {
+      "id": "Oregon Meat Co",
+      "link": "https://oregonmeat.com/"
+    },
+    {
+      "id": "Oregon milk",
+      "link": "http://oregonmilk.com/"
+    },
+    {
+      "id": "Oregon Mountain Wild Honey",
+      "link": null
+    },
+    {
+      "id": "Oregon Natural Desert Association",
+      "link": "https://onda.org/"
+    },
+    {
+      "id": "Oregon Natural Resources Council Fund Oregon Wild",
+      "link": "https://oregonforests.org/"
+    },
+    {
+      "id": "Oregon Orchid Society",
+      "link": "https://www.oregonorchidsociety.org/"
+    },
+    {
+      "id": "Oregon Organic Coalition",
+      "link": "https://oregonorganiccoalition.org/"
+    },
+    {
+      "id": "Oregon Organic Hazelnut Collective",
+      "link": "https://www.oregonorganichazelnuts.org/member"
+    },
+    {
+      "id": "Oregon Organic Hazelnuts",
+      "link": "https://organichazelnuts.org/"
+    },
+    {
+      "id": "Oregon Paint Horse Club",
+      "link": "https://oregonpainthorseclub.com/"
+    },
+    {
+      "id": "Oregon Pasture Network (OPN)",
+      "link": "https://friendsoffamilyfarmers.org/"
+    },
+    {
+      "id": "Oregon Pork Producers",
+      "link": "https://oregonporkproducers.com/producer-resources/membership/"
+    },
+    {
+      "id": "Oregon Potato Co",
+      "link": "https://oregonpotato.com/"
+    },
+    {
+      "id": "Oregon Potato Commission",
+      "link": "https://oregonpotato.com/companies/"
+    },
+    {
+      "id": "Oregon Potato Company",
+      "link": "https://oregonpotato.com/companies/"
+    },
+    {
+      "id": "Oregon Poultry Vet",
+      "link": "https://www.poultryvetllc.com/"
+    },
+    {
+      "id": "Oregon Prime Beef",
+      "link": "https://www.oregonprimebeef.com/"
+    },
+    {
+      "id": "Oregon Processed Vegetable Commission",
+      "link": "https://www.opvc.org/"
+    },
+    {
+      "id": "Oregon Raspberry & Blackberry Commission",
+      "link": "https://oregon-berries.com/the-orbc/"
+    },
+    {
+      "id": "Oregon Raspberry and Blackberry Commission",
+      "link": "https://oregon-berries.com/the-orbc/#:~:text=Established%20in%201981%2C%20the%20Oregon%20Raspberry%20%26%20Blackberry,represent%20the%20interests%20of%20300%20Oregon%20caneberry%20growers."
+    },
+    {
+      "id": "Oregon Rural Action",
+      "link": "https://www.oregonrural.org/"
+    },
+    {
+      "id": "Oregon Seed Association",
+      "link": "https://oregonseed.org/annual-sponsors/"
+    },
+    {
+      "id": "Oregon Seed Certification Service",
+      "link": "https://seedcert.oregonstate.edu/"
+    },
+    {
+      "id": "Oregon Seed Council",
+      "link": "https://oregonseedcouncil.org/resources/#industry-partners"
+    },
+    {
+      "id": "Oregon Seed Growers League",
+      "link": "https://www.seedleague.org/"
+    },
+    {
+      "id": "Oregon Seed League",
+      "link": "https://www.seedleague.org/exhibitor.html"
+    },
+    {
+      "id": "Oregon Sheep Commission",
+      "link": "https://oregonsheepcommission.com/"
+    },
+    {
+      "id": "Oregon Sheep Growers Associates",
+      "link": "https://sheeporegon.com/"
+    },
+    {
+      "id": "Oregon Sheep Growers Association",
+      "link": "https://sheeporegon.com/"
+    },
+    {
+      "id": "Oregon Shores Conservation Coalition",
+      "link": "https://oregonshores.org/who-we-work-with/"
+    },
+    {
+      "id": "Oregon Small Woodlands Association",
+      "link": "https://oswa.org/partnerships-1"
+    },
+    {
+      "id": "Oregon Small Woodlands Association / Josephine Chapter",
+      "link": "https://oswa.org/partnerships-1"
+    },
+    {
+      "id": "Oregon Society of Soil Scientists",
+      "link": "https://www.oregonsoils.org/"
+    },
+    {
+      "id": "Oregon Soil and Water Conservation Society",
+      "link": "https://oregonswcs.org/"
+    },
+    {
+      "id": "Oregon State Beekeepers Association",
+      "link": "https://orsba.org/"
+    },
+    {
+      "id": "Oregon State Federation of Garden Clubs",
+      "link": "https://oregongardenclubs.org/"
+    },
+    {
+      "id": "Oregon State Federation of Garden Clubs Inc",
+      "link": "https://oregongardenclubs.org/"
+    },
+    {
+      "id": "Oregon State Federation of Gardens Club",
+      "link": "https://oregongardenclubs.org/"
+    },
+    {
+      "id": "Oregon State Grange",
+      "link": "https://orgrange.org/discover-the-grange/what-is-the-grange/"
+    },
+    {
+      "id": "Oregon State Grange Patrons of Husbandry",
+      "link": "https://orgrange.org/"
+    },
+    {
+      "id": "Oregon State Grange Patrons of Husbandry - 117 Warner",
+      "link": "https://www.nationalgrange.org/"
+    },
+    {
+      "id": "Oregon State Grange Patrons of Husbandry - 27 Jackson Pomona",
+      "link": null
+    },
+    {
+      "id": "Oregon State Grange Patrons of Husbandry - 293 Macleay",
+      "link": null
+    },
+    {
+      "id": "Oregon State Grange Patrons of Husbandry - 773 Aloha Grange",
+      "link": null
+    },
+    {
+      "id": "Oregon State Grange Patrons of Husbandry - 785 Keizer",
+      "link": null
+    },
+    {
+      "id": "Oregon State Holstein Association",
+      "link": "https://oregonholsteins.com/"
+    },
+    {
+      "id": "Oregon State University",
+      "link": "https://oregonstate.edu/"
+    },
+    {
+      "id": "Oregon State University (OSU) Extension Service",
+      "link": "https://extension.oregonstate.edu/"
+    },
+    {
+      "id": "Oregon State University Crop and Soil Science Department",
+      "link": "https://cropandsoil.oregonstate.edu/"
+    },
+    {
+      "id": "Oregon Sugar Artists",
+      "link": "https://oregonsugarartists.com/"
+    },
+    {
+      "id": "Oregon Sustainable Agriculture Land Trust Downstream Effects",
+      "link": null
+    },
+    {
+      "id": "Oregon Sweet Cherry Commission",
+      "link": "https://www.osweetcherry.org/packers"
+    },
+    {
+      "id": "Oregon Taste",
+      "link": "https://oregontaste.com/partners"
+    },
+    {
+      "id": "Oregon Tilth",
+      "link": "https://tilth.org/"
+    },
+    {
+      "id": "Oregon Tree Farm System",
+      "link": "https://www.otfs.org/about-otfs"
+    },
+    {
+      "id": "Oregon Truffle Festival",
+      "link": "https://oregontrufflefestival.org/sponsors-partners/"
+    },
+    {
+      "id": "Oregon Turf and Tree Farms",
+      "link": "https://oregonturfandtree.com/"
+    },
+    {
+      "id": "Oregon Urban Wood Network",
+      "link": "https://urbanwoodnetwork.org/listing-categories/advocate/"
+    },
+    {
+      "id": "Oregon Veterinary Medical Association",
+      "link": "https://www.oregonvma.org/industry-partners"
+    },
+    {
+      "id": "Oregon Waste Water Services",
+      "link": null
+    },
+    {
+      "id": "Oregon Wastewater Services Inc",
+      "link": "https://www.allbiz.com/business/oregon-wastewater-services-inc-503-819-5822"
+    },
+    {
+      "id": "Oregon Water Education Foundation",
+      "link": "https://orwefwes.com/"
+    },
+    {
+      "id": "Oregon Water Justice Alliance",
+      "link": "https://orwja.org/"
+    },
+    {
+      "id": "Oregon Water Quality",
+      "link": "https://www.oregonwaterdata.org/"
+    },
+    {
+      "id": "Oregon Water Resources Congress",
+      "link": "https://www.owrc.org/"
+    },
+    {
+      "id": "Oregon Water Resources Department",
+      "link": "https://www.oregon.gov/owrd/Pages/index.aspx"
+    },
+    {
+      "id": "Oregon Water Science Center",
+      "link": "https://www.usgs.gov/centers/oregon-water-science-center"
+    },
+    {
+      "id": "Oregon Wheat",
+      "link": "https://www.owgl.org/"
+    },
+    {
+      "id": "Oregon Wheat Commission",
+      "link": "https://www.owgl.org/p/commission/commissioners"
+    },
+    {
+      "id": "Oregon Wheat Foundation",
+      "link": "https://oregonwheatfoundation.org/about/"
+    },
+    {
+      "id": "Oregon Wheat Growers League",
+      "link": "https://www.owgl.org/"
+    },
+    {
+      "id": "Oregon Wild",
+      "link": "https://oregonwild.org/about/"
+    },
+    {
+      "id": "Oregon Wild Rice",
+      "link": "https://www.oregonrice.com"
+    },
+    {
+      "id": "Oregon Wild Sheep Foundation",
+      "link": "https://www.wildsheepfoundation.org/Memberships/Chapters-Affiliates/oregon-wsf"
+    },
+    {
+      "id": "Oregon Wildlife Foundation",
+      "link": "https://myowf.org/businesspartners"
+    },
+    {
+      "id": "Oregon Wildlife Foundation Gift Shop",
+      "link": "https://myowf.org/membership"
+    },
+    {
+      "id": "Oregon Women for Agriculture",
+      "link": "https://www.owaonline.org/"
+    },
+    {
+      "id": "Oregon Wood Energy Cluster Pilot Project",
+      "link": null
+    },
+    {
+      "id": "Oregon Wool and Fiber Mill",
+      "link": "https://www.oregonwoolandfibermill.com/"
+    },
+    {
+      "id": "Oregonians for Floodplain Protection",
+      "link": "https://floodplainprotection.org/"
+    },
+    {
+      "id": "Oregonians for Food and Shelter",
+      "link": "https://www.ofsonline.org/"
+    },
+    {
+      "id": "Organic Materials Review Institute",
+      "link": "https://www.omri.org/"
+    },
+    {
+      "id": "Organic Valley CALF Building",
+      "link": "https://www.organicvalley.coop/"
+    },
+    {
+      "id": "Organic Valley Creamery",
+      "link": "https://www.organicvalley.coop/about-us/organic-food-co-op/"
+    },
+    {
+      "id": "Original Goat Yoga HQ Corporate Office",
+      "link": "https://headquarters.goatyoga.net/"
+    },
+    {
+      "id": "Oshala Farm",
+      "link": "https://oshalafarm.com/"
+    },
+    {
+      "id": "OSU Extension Service",
+      "link": "https://extension.oregonstate.edu/"
+    },
+    {
+      "id": "Oswego Garden Club",
+      "link": "https://oswegogardenclub.com/"
+    },
+    {
+      "id": "Oswego Lake Watershed Council",
+      "link": "https://www.oswegowatershed.org/"
+    },
+    {
+      "id": "Our Children's Trust",
+      "link": "https://www.ourchildrenstrust.org/"
+    },
+    {
+      "id": "OUR Community Forestry",
+      "link": "https://www.ourcommunityforestry.org/"
+    },
+    {
+      "id": "Our Family Farms",
+      "link": "https://www.ourfamilyfarms.org/"
+    },
+    {
+      "id": "Our Lady of Guadalupe Trappist Abbey",
+      "link": "https://trappistabbey.org/"
+    },
+    {
+      "id": "Our Streets",
+      "link": "https://www.ourstreetsmn.org/"
+    },
+    {
+      "id": "Outpost Agriculture",
+      "link": null
+    },
+    {
+      "id": "Owyhee Irrigation District",
+      "link": "https://www.oidnh.gov/about-us"
+    },
+    {
+      "id": "Owyhee Watershed Council",
+      "link": null
+    },
+    {
+      "id": "Pacific Coast Fruit Company",
+      "link": "https://www.pcfreshco.com/our-partners/"
+    },
+    {
+      "id": "Pacific Egg and Poultry Association",
+      "link": "http://www.pacificegg.org/index.html"
+    },
+    {
+      "id": "Pacific Northwest Chapter of the International Society of Arboriculture",
+      "link": "https://pnwisa.org/"
+    },
+    {
+      "id": "Pacific Northwest Chapter-American Bamboo Society",
+      "link": "https://www.bamboo.org/commercial-membership-in-the-abs/"
+    },
+    {
+      "id": "Pacific Northwest Fjord Promotional Group",
+      "link": "https://www.pnfpg.com/"
+    },
+    {
+      "id": "Pacific Northwest Grain and Feed Association",
+      "link": "https://www.pnwgfa.org/sponsor-today-"
+    },
+    {
+      "id": "Pacific Northwest Grain Feed Association",
+      "link": "https://pnwgfa.memberclicks.net/sponsor-today-"
+    },
+    {
+      "id": "Pacific NW Csa Coalition",
+      "link": "https://www.pnwcsa.org/"
+    },
+    {
+      "id": "Pacific Ocean Energy Trust",
+      "link": "https://pacificoceanenergy.org/"
+    },
+    {
+      "id": "Pacific Rivers Council",
+      "link": "https://www.pacificrivers.org/business-support.html"
+    },
+    {
+      "id": "Pacifica A Garden in the Siskiyous",
+      "link": "https://pacificagarden.org/"
+    },
+    {
+      "id": "Pack Llama Trail Association",
+      "link": "https://www.packllama.org/"
+    },
+    {
+      "id": "Painted Hills Natural Beef",
+      "link": "https://natural-beef.com/"
+    },
+    {
+      "id": "Palmer Healing Rose Test Garden and Museum",
+      "link": null
+    },
+    {
+      "id": "Partnership for the Umpqua Rivers",
+      "link": "https://www.umpquarivers.org/"
+    },
+    {
+      "id": "Peaceful Valley Farm and Garden Supply",
+      "link": "https://www.groworganic.com/"
+    },
+    {
+      "id": "Pear Bureau Northwest",
+      "link": "https://www.usapears.org/about/contact/"
+    },
+    {
+      "id": "Pendleton Farmers Market",
+      "link": "https://www.pendletonfarmersmarket.net/"
+    },
+    {
+      "id": "Pendleton Woolen Mills",
+      "link": "https://www.pendleton-usa.com"
+    },
+    {
+      "id": "PERFECT Balance USA",
+      "link": "https://www.perfectbalanceusa.org/"
+    },
+    {
+      "id": "Pine Forest Grange",
+      "link": "https://pineforestgrange.org/"
+    },
+    {
+      "id": "Pishon River Ministries",
+      "link": "https://pishonriverministries.weebly.com/"
+    },
+    {
+      "id": "Plate and Pitchfork Producer Fund",
+      "link": "https://www.plateandpitchfork.com/p/about/plate--pitchfork-producer-fund"
+    },
+    {
+      "id": "Polk County Farm Bureau",
+      "link": null
+    },
+    {
+      "id": "Polk County Livestock Association",
+      "link": "https://polk.ces.ncsu.edu/2021/11/polk-county-livestock-association-forms-in-2021/"
+    },
+    {
+      "id": "Polk Soil and Water Conservation District",
+      "link": "https://www.polkswcd.com/our-partners/"
+    },
+    {
+      "id": "Polk SWCD",
+      "link": "https://www.polkswcd.com/"
+    },
+    {
+      "id": "Portland Botanical Gardens",
+      "link": "https://portlandbg.org/"
+    },
+    {
+      "id": "Portland Cider Company",
+      "link": "https://www.portlandcider.com/"
+    },
+    {
+      "id": "Portland Environmental Services",
+      "link": "https://www.portland.gov/"
+    },
+    {
+      "id": "Portland Food Forest Initiative",
+      "link": "https://pdxfoodforest.org/"
+    },
+    {
+      "id": "Portland Fruit Tree Project",
+      "link": "https://www.portlandfruit.org/"
+    },
+    {
+      "id": "Portland Harbor Community Coalition",
+      "link": "https://www.phccoalition.org/who-we-are"
+    },
+    {
+      "id": "Portland Japanese Garden",
+      "link": "https://japanesegarden.org/cultural-partners/"
+    },
+    {
+      "id": "Portland Nursery",
+      "link": "https://www.portlandnursery.com/"
+    },
+    {
+      "id": "Portland Orchid Society",
+      "link": "https://www.portlandorchidsociety.org/"
+    },
+    {
+      "id": "Portland Rose Society",
+      "link": "https://www.portlandrosesociety.org/partners"
+    },
+    {
+      "id": "Portland Woolen Mills",
+      "link": "https://portlandwoolenmills.com/"
+    },
+    {
+      "id": "Powder Basin Watershed Council",
+      "link": "https://www.powderbasinwatershedcouncil.org/partner-with-us"
+    },
+    {
+      "id": "PowerUp Nutrition Albany Club Nutrici\u00f3n",
+      "link": null
+    },
+    {
+      "id": "Pratum Co-Op",
+      "link": "https://pratumcoop.com/"
+    },
+    {
+      "id": "Prescott Honey Farms",
+      "link": "https://www.prescotthoney.com/"
+    },
+    {
+      "id": "Process Restore",
+      "link": null
+    },
+    {
+      "id": "Quarry Ave. Hay and Feed",
+      "link": "https://www.quarryavehayandfeed.com/"
+    },
+    {
+      "id": "Queen Bee Honey Company",
+      "link": "https://queenbeehoneycompany.com/"
+    },
+    {
+      "id": "Rafter TM Hay Farm",
+      "link": "https://www.raftertm.com/"
+    },
+    {
+      "id": "Ramage Farms",
+      "link": "https://www.ramagefarms.net/"
+    },
+    {
+      "id": "Rancher Butcher Chef",
+      "link": "https://www.rbcbend.com/"
+    },
+    {
+      "id": "Recode",
+      "link": "https://recodenow.org/"
+    },
+    {
+      "id": "Redmond Garden Club",
+      "link": "https://www.redmondgardenclub.com/about.html"
+    },
+    {
+      "id": "Redmond Smokehouse",
+      "link": "https://www.redmondsmokehouse.com/"
+    },
+    {
+      "id": "Redmond Wastewater Division",
+      "link": "https://www.redmondoregon.gov/government/departments/public-works/wastewater-division"
+    },
+    {
+      "id": "Regional Food Business Centers Northwest and Rocky Mountain",
+      "link": "https://nwrockymountainregionalfoodbusiness.com/about/"
+    },
+    {
+      "id": "Rehabitat Local",
+      "link": "https://www.rehabitatlocal.org/"
+    },
+    {
+      "id": "Renewable Northwest",
+      "link": "https://renewablenw.org/"
+    },
+    {
+      "id": "Resource Innovation Institute",
+      "link": "https://resourceinnovation.org/members/"
+    },
+    {
+      "id": "Returning Veterans Project",
+      "link": "https://returningveterans.org/"
+    },
+    {
+      "id": "Rhythm Seed Farm",
+      "link": "https://www.roguefarmcorps.org/"
+    },
+    {
+      "id": "Ridgefield National Wildlife Refuge Administrative Office",
+      "link": "https://www.fws.gov/partner/search"
+    },
+    {
+      "id": "River Refuge Seed Company",
+      "link": "https://www.riverrefugeseed.com/"
+    },
+    {
+      "id": "River Refuge Seed llc",
+      "link": "https://www.riverrefugeseed.com/"
+    },
+    {
+      "id": "River Restoration Northwest",
+      "link": "https://www.rrnw.org/our-sponsors/"
+    },
+    {
+      "id": "Roaring River Water Collective",
+      "link": "https://www.roaringriverwater.com/about"
+    },
+    {
+      "id": "Rodda Paint",
+      "link": "https://www.roddapaint.com/"
+    },
+    {
+      "id": "Rod's Quality Meats",
+      "link": "https://www.rodsqualitymeats.com/"
+    },
+    {
+      "id": "Roger N Smith Associates",
+      "link": "https://www.rnsagroundwater.com/"
+    },
+    {
+      "id": "Rogue Farm Corps",
+      "link": null
+    },
+    {
+      "id": "Rogue River Watershed Council",
+      "link": "https://www.rogueriverwc.org/"
+    },
+    {
+      "id": "Rood Foods",
+      "link": "https://www.roodfood.com/"
+    },
+    {
+      "id": "Rossallini Farm",
+      "link": null
+    },
+    {
+      "id": "Rossallini Farm Oregon Meat Co",
+      "link": "https://oregonmeat.com/"
+    },
+    {
+      "id": "Rotary Club Of Forest Grove, Oregon",
+      "link": "http://www.fgrotary.org/about-our-club/"
+    },
+    {
+      "id": "Ruby Peak Sprinkler Association",
+      "link": null
+    },
+    {
+      "id": "Rural Community Solutions",
+      "link": "https://ruralcommunitysolutions.com/"
+    },
+    {
+      "id": "Rural Oregon Community Foundation",
+      "link": null
+    },
+    {
+      "id": "Rusted Gate Farm",
+      "link": "https://rustedgatefarm.org/"
+    },
+    {
+      "id": "S O Sale of Champions Hogs",
+      "link": null
+    },
+    {
+      "id": "Sakari Farms",
+      "link": "https://www.sakarifarms.com/"
+    },
+    {
+      "id": "Salem Hardy Plant Society",
+      "link": "https://salemhardyplantsociety.org/"
+    },
+    {
+      "id": "Salem Harvest",
+      "link": "https://www.salemharvest.org/CropDonors.php"
+    },
+    {
+      "id": "Salmon King Fisheries",
+      "link": "https://www.lewisandclark.travel/listing/salmon-king-fisheries/?gad_source=1&gad_campaignid=21607226571&gbraid=0AAAAApAkABftcii0vQU2EACMi3dsaemBB&gclid=CjwKCAiA_dDIBhB6EiwAvzc1cHTJQT4zjuE0m3vSj1g0UokIOMBqtC8bDPXxTooG27651cjbAnz22hoC3bQQAvD_BwE"
+    },
+    {
+      "id": "Salmon Safe",
+      "link": "https://salmonsafe.org/"
+    },
+    {
+      "id": "Sand Hollow Ag Supply",
+      "link": null
+    },
+    {
+      "id": "Sandy Area Buyers Pool",
+      "link": null
+    },
+    {
+      "id": "Saunders Sustainable Farm",
+      "link": "https://saundersfarm.wordpress.com/"
+    },
+    {
+      "id": "Save the Riders Dunes",
+      "link": "https://savetheridersdunes.com/donate/"
+    },
+    {
+      "id": "Scappoose Bay Watershed Council",
+      "link": "https://www.scappoosebay-wc.org/"
+    },
+    {
+      "id": "SCBGP",
+      "link": "https://www.ams.usda.gov/services/grants/scbgp"
+    },
+    {
+      "id": "School Garden Project of Lane County",
+      "link": "https://schoolgardenproject.org/what-you-can-do-right-now/#support"
+    },
+    {
+      "id": "Senior Dog Rescue of Oregon",
+      "link": "https://www.sdroregon.org/"
+    },
+    {
+      "id": "Senior Nutrition Sites",
+      "link": null
+    },
+    {
+      "id": "Shaniko Wool Company",
+      "link": "https://www.shanikowoolcompany.com/partners"
+    },
+    {
+      "id": "Sheridan Acres",
+      "link": "https://www.sheridanacres.com/"
+    },
+    {
+      "id": "Sherman County Farm Bureau",
+      "link": null
+    },
+    {
+      "id": "Sidney Irrigation Cooperative",
+      "link": null
+    },
+    {
+      "id": "Sinch Bale Feeders",
+      "link": "https://www.sinchbalefeeders.com/"
+    },
+    {
+      "id": "Siskiyou District Garden Clubs",
+      "link": "https://oregongardenclubs.org/district-map/siskiyou-district/"
+    },
+    {
+      "id": "Siskiyou Mountain Club",
+      "link": "https://siskiyoumountainclub.org/pages/sponsors"
+    },
+    {
+      "id": "Siskiyou Sustainable Cooperative",
+      "link": "https://siskiyoucoop.com/category/agriculture/"
+    },
+    {
+      "id": "Sisters Community Garden",
+      "link": "https://www.sisterscommunitygarden.org/"
+    },
+    {
+      "id": "Sitka Center for Art and Ecology",
+      "link": "https://sitkacenter.org/"
+    },
+    {
+      "id": "Siuslaw Watershed Council",
+      "link": "https://www.siuslaw.org/siuslaw-coho-partnership/"
+    },
+    {
+      "id": "Small Scale Farms",
+      "link": "https://www.smallscalefarms.org/"
+    },
+    {
+      "id": "Smith River Watershed Council",
+      "link": "https://www.smithriverwatershed.com/partners"
+    },
+    {
+      "id": "Snake River Sugarbeet Growers Association",
+      "link": "https://snakeriverbeet.com/"
+    },
+    {
+      "id": "Soil and Water Conservation Commission",
+      "link": "https://www.oregon.gov/oda/natural-resources/swcd/pages/swcc.aspx"
+    },
+    {
+      "id": "Soil and Water Conservation District",
+      "link": "https://bwsr.state.mn.us/regional-partnerships"
+    },
+    {
+      "id": "Soil and Water Conservation Districts",
+      "link": "https://www.oregon.gov/oda/natural-resources/swcd/pages/default.aspx"
+    },
+    {
+      "id": "Soil and Water Conservation Society",
+      "link": "https://oregonswcs.org/?page_id=7"
+    },
+    {
+      "id": "Solutions By Pearson",
+      "link": null
+    },
+    {
+      "id": "South Fork John Day Watershed Council",
+      "link": "https://www.southforkjohnday.com/"
+    },
+    {
+      "id": "South Santiam Watershed Council",
+      "link": "https://sswc.org/sswc-partners/"
+    },
+    {
+      "id": "South Willamette Solutions",
+      "link": "https://www.swfcollaborative.org/"
+    },
+    {
+      "id": "Southern Oregon Forest Restoration Collaborative",
+      "link": "https://sofrc.org/collaboration-coordination/community-partners/"
+    },
+    {
+      "id": "Southern Oregon Growers Association",
+      "link": "http://www.growersmarket.org/"
+    },
+    {
+      "id": "Southern Oregon Land Conservancy",
+      "link": "https://www.landconserve.org/our-supporters"
+    },
+    {
+      "id": "Southside Improvement Dist",
+      "link": null
+    },
+    {
+      "id": "SoyOry",
+      "link": "https://soyory.com/"
+    },
+    {
+      "id": "Sprouts Montessori of Bend",
+      "link": "https://www.sproutsmontessori.com/"
+    },
+    {
+      "id": "Stevens Water",
+      "link": "https://stevenswater.com/"
+    },
+    {
+      "id": "Stone Coat Countertops",
+      "link": "https://stonecoatcountertops.com/"
+    },
+    {
+      "id": "Sunshine Division",
+      "link": "https://sunshinedivision.org/"
+    },
+    {
+      "id": "Supporting Women in Agriculture",
+      "link": null
+    },
+    {
+      "id": "Sustainable Food & Agriculture Perpetual Purpose Trust",
+      "link": "https://sustainablefoodandagtrust.com/"
+    },
+    {
+      "id": "Sustainable Food and Agriculture Perpetual Purpose Trust",
+      "link": "https://sustainablefoodandagtrust.com/"
+    },
+    {
+      "id": "Sustainable Northwest",
+      "link": "https://www.sustainablenorthwest.org/sponsors"
+    },
+    {
+      "id": "Suterra LLC",
+      "link": "https://www.suterra.com/"
+    },
+    {
+      "id": "Sweet Bee Honey Company",
+      "link": "https://www.sweetbeehoneyco.com/"
+    },
+    {
+      "id": "Sweet Potato's Closet",
+      "link": "https://www.sweetpotatoscloset.org/team-1"
+    },
+    {
+      "id": "Symons Beef Company",
+      "link": "https://www.symonsbeefcompany.com/"
+    },
+    {
+      "id": "Table Rock CSA",
+      "link": "https://rvfoodsystem.org/"
+    },
+    {
+      "id": "Tanglewood Apiary",
+      "link": "https://tanglewood.life/"
+    },
+    {
+      "id": "Ten Rivers Food Web",
+      "link": "https://www.tenriversfoodweb.org/"
+    },
+    {
+      "id": "Terra Farma",
+      "link": "https://terrafarma.net/"
+    },
+    {
+      "id": "Terrebonne Domestic Water District",
+      "link": "https://tdwd.org/"
+    },
+    {
+      "id": "The Bean Foundation Inc",
+      "link": "https://www.thebeanfoundation.com/partners"
+    },
+    {
+      "id": "The Climate Trust",
+      "link": "https://climatetrust.org/"
+    },
+    {
+      "id": "The Conservation Alliance",
+      "link": "https://adventuretravelconservationfund.org/atcf-members"
+    },
+    {
+      "id": "The Deepwood Gardeners",
+      "link": "https://sites.google.com/view/deepwoodgardeners/home"
+    },
+    {
+      "id": "The Environmental Center",
+      "link": "https://envirocenter.org/about-us/"
+    },
+    {
+      "id": "The Freshwater Trust",
+      "link": "https://thefreshwatertrust.org/"
+    },
+    {
+      "id": "The Herbelin Family Farm",
+      "link": "https://www.theherbelinfamilyfarm.com/"
+    },
+    {
+      "id": "The Honey Bee Society",
+      "link": "https://www.thehoneybeesociety.org/"
+    },
+    {
+      "id": "The Institute for Water and Watersheds",
+      "link": "https://inr.oregonstate.edu/institute-water-watersheds"
+    },
+    {
+      "id": "The Japanese Garden Foundation of Oregon",
+      "link": "https://www.causeiq.com/organizations/japanese-garden-foundation-of-oregon,931315647/"
+    },
+    {
+      "id": "The Klamath Bull and Heifer Sale",
+      "link": "https://www.klamathbullsale.com/sponsors"
+    },
+    {
+      "id": "The Klamath Tribes",
+      "link": "https://klamathtribes.org/"
+    },
+    {
+      "id": "The Nature Conservancy",
+      "link": "https://www.nature.org/en-us/"
+    },
+    {
+      "id": "The Nature Conservancy - Oregon Conservation Center",
+      "link": "https://www.nature.org/en-us/membership-and-giving/donate-to-our-mission/"
+    },
+    {
+      "id": "The Network of Oregon Watershed Councils",
+      "link": "https://www.oregonwatersheds.org/partners/"
+    },
+    {
+      "id": "The Nutrition Council of Oregon",
+      "link": null
+    },
+    {
+      "id": "The Oregon Association of Conservation Districts",
+      "link": "https://www.oacd.org/partners"
+    },
+    {
+      "id": "The Oregon Seed Association",
+      "link": "https://oregonseed.org/annual-sponsors/"
+    },
+    {
+      "id": "The Oregon Seed Council",
+      "link": "https://oregonseedcouncil.org/resources/#industry-partners"
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Ashland Garden Club",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Cedar Mill Garden Club",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Central Point Garden Club",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Columbian Garden Club",
+      "link": "https://www.corbettoregon.com/columbian-garden-club/"
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Coos Bay Garden Club",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Corvallis Evening Garden Club",
+      "link": "https://corvalliseveninggardenclub.org/about/"
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Eugene Garden Club",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Illinois Valley Garden Club",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Jacksonville Garden Club",
+      "link": "https://www.gardenclubjax.org/sponsor/"
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Metropolitan",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Parkdale Garden Club",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Pioneer District",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Salem Area Garden Club",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Sandy Garden Club",
+      "link": "https://oregongardenclubs.org/category/clackamas-district/sandy-garden-club/"
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Scappoose Garden Club",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Sou-Wester Garden Club",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Sunset Garden Club",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Tualatin Valley Garden Club",
+      "link": null
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / West Linn Garden Club",
+      "link": "https://westlinngardenclub.org/"
+    },
+    {
+      "id": "The Oregon State Federation of Garden Clubs / Wilsonville Garden Club",
+      "link": null
+    },
+    {
+      "id": "The Portland Garden Club",
+      "link": "https://www.theportlandgardenclub.org/"
+    },
+    {
+      "id": "The Portland Garden Club Foundation",
+      "link": "https://www.theportlandgardenclub.org/"
+    },
+    {
+      "id": "The Wetlands Conservancy",
+      "link": "https://www.wetlandsconservancy.org/twc-partners"
+    },
+    {
+      "id": "Thompson Pump and Irrigation, Inc",
+      "link": "https://www.thompsonpumpandirrigation.com/"
+    },
+    {
+      "id": "Three Arch Rocks National Wildlife Refuge",
+      "link": null
+    },
+    {
+      "id": "Tillamook Beekeepers Association Honey House",
+      "link": "https://tillamookbeekeepers.org/"
+    },
+    {
+      "id": "Tillamook County Farm Bureau",
+      "link": "https://tillamookcountyfarmbureau.com/"
+    },
+    {
+      "id": "Tillamook Dairy Herd Improvement Association",
+      "link": null
+    },
+    {
+      "id": "Tillamook Estuaries Partnership",
+      "link": "https://www.tbnep.org/about-us/"
+    },
+    {
+      "id": "Trailkeepers of Oregon",
+      "link": "https://trailkeepersoforegon.org/sponsors/"
+    },
+    {
+      "id": "Trash for Peace",
+      "link": "https://www.trashforpeace.org/"
+    },
+    {
+      "id": "Treasure Valley Childrens Relief Nursery",
+      "link": "https://www.tvcrn.org/"
+    },
+    {
+      "id": "Tree Ripe Fruit Co",
+      "link": "https://tree-ripe.com/"
+    },
+    {
+      "id": "Trees For Life Oregon",
+      "link": "https://www.treesforlifeoregon.org/"
+    },
+    {
+      "id": "Tri-County Farms Fresh Produce",
+      "link": "https://www.tricountyfarm.org/"
+    },
+    {
+      "id": "Tryon Creek Watershed Council",
+      "link": "https://www.tryoncreek.org/about/partners/"
+    },
+    {
+      "id": "Tualatin River Watershed Council",
+      "link": "https://trwc.org/about-us/our-partners"
+    },
+    {
+      "id": "Tualatin Riverkeepers",
+      "link": "https://tualatinriverkeepers.org/get-involved"
+    },
+    {
+      "id": "Tualatin Soil and Water Conservaion Disrict",
+      "link": "https://tualatinswcd.org/get-involved/"
+    },
+    {
+      "id": "Tualatin Valley Water District",
+      "link": "https://www.tvwd.org/district/page/builders-developers"
+    },
+    {
+      "id": "Two Rivers Farm",
+      "link": "https://tworiversfarm.org/"
+    },
+    {
+      "id": "Umatilla-Morrow County Farm Bureau",
+      "link": null
+    },
+    {
+      "id": "Umpqua Basin Water Association Inc",
+      "link": "https://ubwa.org/"
+    },
+    {
+      "id": "Union Soil and Water Conservation District",
+      "link": "https://www.unionswcd.org/partners"
+    },
+    {
+      "id": "United Paws Tillamook",
+      "link": "https://unitedpaws.org/"
+    },
+    {
+      "id": "Upper Clackamas Whitewater Festival",
+      "link": "https://clackfest.com/"
+    },
+    {
+      "id": "Upper Deschutes Watershed Council",
+      "link": "https://www.upperdeschuteswatershedcouncil.org/business-supporter-program/"
+    },
+    {
+      "id": "Upper Willamette Soil and Water Conservation District",
+      "link": "https://uwswcd.org/partners/"
+    },
+    {
+      "id": "Upper Willamette SWCD",
+      "link": "https://uwswcd.org/partners/"
+    },
+    {
+      "id": "US Consolidated Farm Services Agency",
+      "link": null
+    },
+    {
+      "id": "US Fish and Wildlife Services",
+      "link": "https://www.fws.gov/apps/about/programs"
+    },
+    {
+      "id": "US Fish and Wildlife Station",
+      "link": "https://www.fws.gov/"
+    },
+    {
+      "id": "US Forest Service",
+      "link": "https://www.fs.usda.gov/"
+    },
+    {
+      "id": "US Geological Survey",
+      "link": "https://www.usgs.gov/"
+    },
+    {
+      "id": "US Geological Water Resources",
+      "link": "https://www.usgs.gov/mission-areas/water-resources/partners"
+    },
+    {
+      "id": "USA Pears",
+      "link": "https://www.usapears.org/fun-facts-faqs/"
+    },
+    {
+      "id": "USDA Food Distribution on Indian Reservations",
+      "link": "https://www.fns.usda.gov/fdpir/food-distribution-program-indian-reservations"
+    },
+    {
+      "id": "USDA Natural Resources Conservation Service",
+      "link": "https://www.nrcs.usda.gov/"
+    },
+    {
+      "id": "USDA Natural Resources Conservation Service Oregon State Office",
+      "link": "https://www.nrcs.usda.gov/state-offices/oregon#assistance"
+    },
+    {
+      "id": "USDA-ARS Western Wheat Quality Laboratory",
+      "link": "https://www.oregondairyfarmers.org/memberships/memberships"
+    },
+    {
+      "id": "Utokia Herb Co",
+      "link": "https://www.utokia.com/"
+    },
+    {
+      "id": "Van Brimmer Ditch Company",
+      "link": null
+    },
+    {
+      "id": "Van Veen Heritage Garden",
+      "link": "https://vanveennursery.com/"
+    },
+    {
+      "id": "Verde",
+      "link": null
+    },
+    {
+      "id": "Verde PDX",
+      "link": "https://www.verdenw.org/en/partner-with-us"
+    },
+    {
+      "id": "Veterinary Medical Examining Board",
+      "link": "https://www.oregon.gov/ovmeb/pages/default.aspx"
+    },
+    {
+      "id": "View the Future",
+      "link": "https://www.viewthefuture.org/"
+    },
+    {
+      "id": "Waimea Malama",
+      "link": "https://www.malamawaimea.org/"
+    },
+    {
+      "id": "Walla Walla Basin Watershed Council",
+      "link": "https://wwbwc.org/"
+    },
+    {
+      "id": "Wallowa Resources",
+      "link": "https://www.wallowaresources.org/"
+    },
+    {
+      "id": "Wapato Island Farm",
+      "link": "https://www.wapatoislandfarm.com/about"
+    },
+    {
+      "id": "Washed Ashore",
+      "link": "https://www.washedashore.org/exhibit-locations/"
+    },
+    {
+      "id": "Washington County Livestock Center",
+      "link": "http://www.washingtoncountylivestock.org/"
+    },
+    {
+      "id": "Wastewater Treatment Plant",
+      "link": null
+    },
+    {
+      "id": "Water Watch of Oregon",
+      "link": "https://waterwatch.org/get-involved/donate/business-partnerships/"
+    },
+    {
+      "id": "Waterbury and Allen Ditch",
+      "link": null
+    },
+    {
+      "id": "Watershed Alliance of SW",
+      "link": "https://thewatershedalliance.org/"
+    },
+    {
+      "id": "WaterWatch of Oregon",
+      "link": "https://waterwatch.org/"
+    },
+    {
+      "id": "West Multnomah SWCD",
+      "link": "https://wmswcd.org/"
+    },
+    {
+      "id": "Western Environmental Law Center",
+      "link": "https://westernlaw.org/"
+    },
+    {
+      "id": "Western Forestry and Conservation Association",
+      "link": "https://www.westernforestry.org/"
+    },
+    {
+      "id": "Western Rivers Conservancy",
+      "link": "https://www.westernrivers.org/"
+    },
+    {
+      "id": "Westwind Stewardship Group",
+      "link": "https://westwind.org/westwind-mission/"
+    },
+    {
+      "id": "Wheat Marketing Center",
+      "link": "https://wmcinc.org/about-us/our-story/"
+    },
+    {
+      "id": "Wheatland Insurance Center",
+      "link": "https://wheatlandins.com/"
+    },
+    {
+      "id": "Whole Foods Market",
+      "link": "https://www.wholefoodsmarket.co.uk/"
+    },
+    {
+      "id": "Wilbur Ellis",
+      "link": "https://www.wilburellis.com/"
+    },
+    {
+      "id": "Wild Columbia Salmon",
+      "link": "https://wildcolumbiasalmon.com/"
+    },
+    {
+      "id": "Wild Rose Foods",
+      "link": "https://wildrosefoods.com/our-story/"
+    },
+    {
+      "id": "Wildlife Warriors",
+      "link": "https://wildlifewarriors.org.au/conservation-projects/"
+    },
+    {
+      "id": "Wildwood Farm Sanctuary and Preserve",
+      "link": "https://woodstocksanctuary.org/"
+    },
+    {
+      "id": "Wildwood Recreation Site",
+      "link": "https://www.blm.gov/visit/wildwood-recreation-site"
+    },
+    {
+      "id": "Willamette Dairy Herd Improvement Association",
+      "link": null
+    },
+    {
+      "id": "Willamette Egg Farms",
+      "link": "https://willametteeggfarms.com/"
+    },
+    {
+      "id": "Willamette Falls Trust",
+      "link": "https://www.willamettefallstrust.org/partners"
+    },
+    {
+      "id": "Willamette Partnership",
+      "link": "https://willamettepartnership.org/about/"
+    },
+    {
+      "id": "Willamette River Preservation Trust",
+      "link": "https://www.wrtrust.org/"
+    },
+    {
+      "id": "Willamette Riverkeeper",
+      "link": "http://willametteriverkeeper.org/business-partners"
+    },
+    {
+      "id": "Willamette Valley Agriculture Association",
+      "link": "https://wvaexpo.com/about-us/sponsors/"
+    },
+    {
+      "id": "Willamette Valley Grazing Cohort",
+      "link": "https://oregonpasturenetwork.org/wvgc/"
+    },
+    {
+      "id": "Willamette Valley Hardy Plant Group",
+      "link": "https://www.thehardyplantgroup.org/"
+    },
+    {
+      "id": "Willamette Valley Oilseed Producers Association",
+      "link": "http://www.wvopa.org/"
+    },
+    {
+      "id": "Willamette Valley Specialty Seed Association",
+      "link": "http://www.thewvssa.org/index.htm"
+    },
+    {
+      "id": "Willow and Oak Farm",
+      "link": "https://www.willowandoakfarm.com/"
+    },
+    {
+      "id": "Willowood USA",
+      "link": "https://www.willowoodhk.com/wl-usa.html"
+    },
+    {
+      "id": "Windy Acres Dairy Farm",
+      "link": "https://windyacresdairy.com/"
+    },
+    {
+      "id": "Working Theory Farm",
+      "link": "https://workingtheoryfarm.org/"
+    },
+    {
+      "id": "World Forestry Center",
+      "link": "https://worldforestry.org/about-us/our-supporters/"
+    },
+    {
+      "id": "World Salmon Council",
+      "link": "https://worldsalmoncouncil.org/about-us/sponsors/"
+    },
+    {
+      "id": "Worthy Garden Club",
+      "link": "https://www.worthygardenclub.org/about"
+    },
+    {
+      "id": "Xast Sqit Good Rain Farm",
+      "link": "https://www.goodrainfarm.com/community"
+    },
+    {
+      "id": "Yamhill County Farm Bureau",
+      "link": null
+    },
+    {
+      "id": "Yamhill County Livestock Association",
+      "link": null
+    },
+    {
+      "id": "Yamhill Soil and Water Conservation District",
+      "link": "https://yamhillswcd.org/"
+    },
+    {
+      "id": "Yamhill Watershed Stewardship Fund",
+      "link": null
+    },
+    {
+      "id": "Youth and Ag of Josephine County",
+      "link": null
+    },
+    {
+      "id": "Zenger Farm",
+      "link": "https://zengerfarm.org/donate-one-time/"
+    },
+    {
+      "id": "Oregon Department of Emergency Management",
+      "link": "https://www.oregon.gov/oem/pages/default.aspx"
+    },
+    {
+      "id": "Seaside Downtown Development Association",
+      "link": "https://www.seasidedowntown.com/sdda-member-listing"
+    },
+    {
+      "id": "US National Weather Service Medford, OR",
+      "link": "https://www.weather.gov/mfr/"
+    },
+    {
+      "id": "Cottage Grove Armory",
+      "link": "https://www.eugenecascadescoast.org/"
+    },
+    {
+      "id": "American Red Cross",
+      "link": "https://www.redcross.org/"
+    },
+    {
+      "id": "Columbia Basin Onion",
+      "link": "https://www.columbiabasinholdings.com/"
+    },
+    {
+      "id": "United Way of the Klamath Basin",
+      "link": "https://unitedwayoftheklamathbasin.org/"
+    },
+    {
+      "id": "Tenmile Lakes Basin Partnership",
+      "link": "https://www.tenmilewatershed.com/partners"
+    },
+    {
+      "id": "Umatilla Basin Watershed Council",
+      "link": "https://ubwc.org/projects"
+    },
+    {
+      "id": "Corvallis Environmental Center",
+      "link": "https://www.corvallisenvironmentalcenter.org/"
+    },
+    {
+      "id": "Pollinator Project Rogue Valley",
+      "link": "https://www.pollinatorprojectroguevalley.org/friends-and-supporters"
+    },
+    {
+      "id": "Bee Way Honey Pollination",
+      "link": "https://www.beewayhoney.com/"
+    },
+    {
+      "id": "Pest & Pollinator LLC",
+      "link": "https://www.pestandpollinator.com/"
+    },
+    {
+      "id": "Urban Pollinators LLC",
+      "link": "https://mason.bees.supply/about-bees/"
+    },
+    {
+      "id": "Xerces Society",
+      "link": "https://xerces.org/pollinator-conservation/companies-suppliers"
+    },
+    {
+      "id": "Pollinator Garden",
+      "link": null
+    },
+    {
+      "id": "Plant Oregon",
+      "link": "https://www.plantoregon.com/pilot.asp"
+    },
+    {
+      "id": "Hardy Plant Society of Oregon",
+      "link": "https://hpso.memberclicks.net/"
+    },
+    {
+      "id": "Natural Plant Products",
+      "link": "https://meadowfoam.com/"
+    },
+    {
+      "id": "Green Leaf Industries",
+      "link": "https://greenleaf.biz/"
+    },
+    {
+      "id": "St John Maintenance",
+      "link": "https://stjohnsmaintenance.com/"
+    },
+    {
+      "id": "The Oak Alliance",
+      "link": "https://oakalliance.org/about-pnoa/#partnerships"
+    },
+    {
+      "id": "Prairie Baptist Church",
+      "link": "https://prairiebaptist.org/"
+    },
+    {
+      "id": "Duckett Barn Information Center",
+      "link": "https://www.nature.org/en-us/membership-and-giving/donate-to-our-mission/become-a-member/"
+    },
+    {
+      "id": "Zumwalt Prairie Preserve",
+      "link": "https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/zumwalt-prairie/"
+    },
+    {
+      "id": "Salem Audubon Society",
+      "link": "https://www.salemaudubon.org/"
+    },
+    {
+      "id": "Audubon Society of Lane County",
+      "link": "https://ccbirdalliance.org/memberships/"
+    },
+    {
+      "id": "National Audubon Society",
+      "link": "https://www.audubon.org/"
+    },
+    {
+      "id": "Umpqua Valley Audubon Society",
+      "link": "https://umpquaaudubon.org/"
+    },
+    {
+      "id": "Portland Audubon Wildlife Care Center",
+      "link": "https://birdallianceoregon.org/get-involved/"
+    },
+    {
+      "id": "1 Old Pier Point",
+      "link": null
+    },
+    {
+      "id": "Oregon State Federation of Garden Clubs lnc",
+      "link": "https://oregongardenclubs.org/"
+    },
+    {
+      "id": "Oregon Association of Nurseries",
+      "link": "https://www.oan.org/"
+    },
+    {
+      "id": "Native American Youth and Family Center",
+      "link": "https://nayapdx.org/"
+    },
+    {
+      "id": "Equitable Giving Circle",
+      "link": "https://www.equitablegivingcircle.org/community-partners"
+    },
+    {
+      "id": "Furnish Hope & Home",
+      "link": "https://www.furnishhope.com/grants-and-community-support"
+    },
+    {
+      "id": "Southern Oregon Sanitation",
+      "link": "https://sosanitation.com/"
+    },
+    {
+      "id": "Autism Society of Oregon",
+      "link": "https://autismsocietyoregon.org/about/our-donors/"
+    },
+    {
+      "id": "Hacienda CDC (Community Development Corporation)",
+      "link": "https://www.haciendacdc.org/partners"
+    },
+    {
+      "id": "Cabinet Connection",
+      "link": "https://cabinetconnection.com/"
+    },
+    {
+      "id": "Oregon Country Fair Administration",
+      "link": "https://www.oregoncountryfair.org/"
+    },
+    {
+      "id": "Green Valley Hunting and Retriever Club",
+      "link": "https://gvhrc.com/"
+    },
+    {
+      "id": "North American Hunting Competition",
+      "link": null
+    },
+    {
+      "id": "Oregon Fishing Club",
+      "link": "https://oregonfishingclub.com/"
+    },
+    {
+      "id": "Tillamook Bay Oregon Fishing Guides",
+      "link": "https://stlaurentguideservice.com/"
+    },
+    {
+      "id": "Oregon Inlet Fishing Center LLC",
+      "link": "https://www.oregon-inlet.com/"
+    },
+    {
+      "id": "PATRIOT Fishing",
+      "link": "https://www.patriot-fishing.com/sponsors"
+    },
+    {
+      "id": "Drift Northwest Fishing",
+      "link": "https://www.driftnorthwestfishing.com/driftnorthwestfishing"
+    },
+    {
+      "id": "Jason's Fishing",
+      "link": "https://jasonsfishingadventures.com/"
+    },
+    {
+      "id": "Northwest Oregon Outfitters",
+      "link": "https://www.nworegonoutfitters.com/"
+    },
+    {
+      "id": "Eastern Oregon River Outfitters",
+      "link": "https://www.granderondeflyfishing.com/"
+    },
+    {
+      "id": "Deschutes River Anglers",
+      "link": "https://www.deschutesriveranglers.com/"
+    },
+    {
+      "id": "Owyhee Fly Fisher",
+      "link": "https://www.owyheeflyfisher.com/"
+    },
+    {
+      "id": "A Helfrich Outfitter, LLC",
+      "link": "https://www.helfrichoutfitter.com/"
+    },
+    {
+      "id": "Willamette Valley Outfitters",
+      "link": "https://www.willamettevalley.org/"
+    },
+    {
+      "id": "Greg Hedrick's Guide Service",
+      "link": "https://www.ghguideservice.com/"
+    },
+    {
+      "id": "Michael Gorman Fly Fishing",
+      "link": "https://michaelgormanflyfishing.com/"
+    },
+    {
+      "id": "Todd Logan's Guide Service",
+      "link": "https://toddloganfishing.com/"
+    },
+    {
+      "id": "Fraternal Order of Eagles",
+      "link": "https://foe.com/"
+    },
+    {
+      "id": "Defenders of Wildlife",
+      "link": "https://defenders.org/"
+    },
+    {
+      "id": "Friends of Cascade Siskiyou National Monument",
+      "link": "https://cascadesiskiyou.org/about/partners/"
+    },
+    {
+      "id": "Oregon Biodiversity Information Center",
+      "link": "https://inr.oregonstate.edu/orbic"
+    },
+    {
+      "id": "Oregon Flora",
+      "link": "https://oregonflora.org/pages/project-participants.php"
+    },
+    {
+      "id": "The Oregon Biodiversity Information Center's",
+      "link": "https://inr.oregonstate.edu/orbic"
+    },
+    {
+      "id": "Portland Toy & Joy Makers",
+      "link": "https://www.toynjoymakers.org/"
+    },
+    {
+      "id": "Friends of the Animals",
+      "link": "https://friendsoftheanimals.co.uk/"
+    },
+    {
+      "id": "New Hope For Eastern Oregon Animals",
+      "link": "https://www.newhopeforanimals.org/home.html"
+    },
+    {
+      "id": "Oregon Friends of Shelter Animals",
+      "link": "https://www.shelteranimalscount.org/"
+    },
+    {
+      "id": "Friends of Coos County Animals",
+      "link": "https://friendsofcooscountyanimals.org/sponsors"
+    },
+    {
+      "id": "Pacific Northwest Invasive Plant Council",
+      "link": "https://depts.washington.edu/waipc/index.shtml"
+    },
+    {
+      "id": "Oregon State Marine Board",
+      "link": "https://www.oregon.gov/osmb/pages/index.aspx"
+    },
+    {
+      "id": "The Xerces Society",
+      "link": "https://xerces.org/"
+    },
+    {
+      "id": "Oregon Mass Timber Coalition",
+      "link": "https://www.masstimbercoalition.org/about-us"
+    },
+    {
+      "id": "Guild of Oregon Woodworkers",
+      "link": "https://guildoforegonwoodworkers.org/page-1863333"
+    },
+    {
+      "id": "Oregon Wood Innovation Center",
+      "link": "https://owic.oregonstate.edu/"
+    },
+    {
+      "id": "Siskiyou Woodcraft Guild",
+      "link": "https://siskiyouwoodcraftguild.org/"
+    },
+    {
+      "id": "Rose City Wood Product",
+      "link": "https://www.orforestdirectory.com/company/rose-city-wood-products"
+    },
+    {
+      "id": "Albany Helping Hands",
+      "link": "https://www.albanyhelpinghands.org/"
+    },
+    {
+      "id": "Oregon Department of Human Services Self Sufficiency Office",
+      "link": "https://www.oregon.gov/odhs/Pages/default.aspx"
+    },
+    {
+      "id": "Oregon Forest Industries Council",
+      "link": "https://ofic.com/about-us/"
+    },
+    {
+      "id": "OSU Extension",
+      "link": "https://extension.osu.edu/home"
+    },
+    {
+      "id": "Oregon Women in Timber",
+      "link": "https://www.orwit.org/auction"
+    },
+    {
+      "id": "Douglas Timber Operators",
+      "link": "https://www.dougtimber.org/membership"
+    },
+    {
+      "id": "Oregon Industrial Lumber Products",
+      "link": "https://oregonindustriallumber.com/"
+    },
+    {
+      "id": "LongHorn Lumber",
+      "link": null
+    },
+    {
+      "id": "Sustainable Northwest Wood",
+      "link": "https://www.snwwood.com/"
+    },
+    {
+      "id": "All American Timber Co",
+      "link": "https://www.orforestdirectory.com/company/all-american-timber-company"
+    },
+    {
+      "id": "Spaeth Lumber",
+      "link": "http://www.spaethlumber.com/"
+    },
+    {
+      "id": "Malheur Lumber",
+      "link": null
+    },
+    {
+      "id": "Rogue Pacific Lumber Co",
+      "link": "https://roguepacific.com/index.html"
+    },
+    {
+      "id": "PARR Lumber Salem",
+      "link": "https://parr.com/general/about-us/"
+    },
+    {
+      "id": "Oregon Wood Specialties",
+      "link": "https://oregonwood.net/"
+    },
+    {
+      "id": "Roseburg Forest Products",
+      "link": "https://www.roseburg.com/"
+    },
+    {
+      "id": "ReClaim It",
+      "link": "https://reclaimit.com/partners-integrations/"
+    },
+    {
+      "id": "Cascade Farm and Outdoor Corporate Office",
+      "link": "https://www.cascadefarmandoutdoor.com/"
+    },
+    {
+      "id": "Shaw Industries",
+      "link": "https://shawinc.com/"
+    },
+    {
+      "id": "Willamette National Forest",
+      "link": "https://www.fs.usda.gov/r06/willamette"
+    },
+    {
+      "id": "US Forest Service Pacific Northwest Research Station",
+      "link": null
+    },
+    {
+      "id": "North Fork John Day Ranger Station - Umatilla National Forest",
+      "link": null
+    },
+    {
+      "id": "Middle Fork Ranger Station Willamette National Forest",
+      "link": "https://www.fs.usda.gov/r06/willamette"
+    },
+    {
+      "id": "Walker Range Fire Patrol Associates",
+      "link": "https://www.walkerrange.org/"
+    },
+    {
+      "id": "McKenzie River Ranger Station",
+      "link": "https://www.fs.usda.gov/r06/willamette"
+    },
+    {
+      "id": "Simnasho Longhouse",
+      "link": "https://warmsprings-nsn.gov/"
+    },
+    {
+      "id": "Self Sufficiency Program",
+      "link": null
+    },
+    {
+      "id": "Laura B. Forest, LCSW",
+      "link": "https://www.discoverywithhorses.com/"
+    },
+    {
+      "id": "West Tuality Habitat for Humanity",
+      "link": "https://www.westtualityhabitat.org/sponsor"
+    },
+    {
+      "id": "Forest*Star Siberians LLC",
+      "link": "https://www.foreststarsiberians.com/"
+    },
+    {
+      "id": "Redmond Air Center",
+      "link": null
+    },
+    {
+      "id": "St Vincent De Paul",
+      "link": "https://crosscatholic.org/blogs/2014/09/st-vincent-de-paul/?gad_source=1&gad_campaignid=20869530143&gbraid=0AAAAADF9sRp6xQW8tjcnEks4ft3TWY2GF&gclid=CjwKCAiA9aPKBhBhEiwAyz82J2-ENFjkyT4gelUYMMGoeqtdHHTXo9kF2LURZ57a7ii99dB7j7ubohoCWfsQAvD_BwE"
+    },
+    {
+      "id": "Democratic Party of Washington County",
+      "link": "https://washcodems.org/"
+    },
+    {
+      "id": "Oregon Department of Forestry Astoria District",
+      "link": "https://www.oregon.gov/ODF/AboutODF/Pages/MapOffices.aspx"
+    },
+    {
+      "id": "Integrated Resource Management",
+      "link": null
+    },
+    {
+      "id": "Natural Resource Consulting",
+      "link": null
+    },
+    {
+      "id": "Professional Reforestation-Or",
+      "link": null
+    },
+    {
+      "id": "Farm Unlimited",
+      "link": "https://farm-unlimited.com/"
+    },
+    {
+      "id": "Oregon Forestry Consulting",
+      "link": "https://oregonforestryconsulting.com/"
+    },
+    {
+      "id": "Newton Forestry, LLC",
+      "link": null
+    },
+    {
+      "id": "Elkhorn Forestry Inc",
+      "link": "https://elkhornforestry.com/"
+    },
+    {
+      "id": "Resilient Forestry, LLC",
+      "link": "https://resilientforestry.com/"
+    },
+    {
+      "id": "Oregon Defensible Space LLC",
+      "link": "https://www.oregondefensiblespace.com/"
+    },
+    {
+      "id": "Atterbury Consultants Inc",
+      "link": "https://www.atterbury.com/"
+    },
+    {
+      "id": "Western Reforestation LLC",
+      "link": null
+    },
+    {
+      "id": "Bland Mountain Fire Lookout Tower",
+      "link": "https://www.dfpa.net/"
+    },
+    {
+      "id": "Foxtrot Forestry LLC",
+      "link": "https://www.foxtrotforestry.com/"
+    },
+    {
+      "id": "Meadowlark Forestry",
+      "link": "https://www.meadowlarkforestry.com/"
+    },
+    {
+      "id": "The Wolf 95.1",
+      "link": null
+    },
+    {
+      "id": "Sunny Valley Adult Foster Home",
+      "link": null
+    },
+    {
+      "id": "Wolf Creek Alliance Comm Church",
+      "link": "https://www.wolfcreekchurch.org/"
+    },
+    {
+      "id": "White Wolf Sanctuary",
+      "link": "https://whitewolfsanctuary.com/"
+    },
+    {
+      "id": "Restore Oregon",
+      "link": "https://restoreoregon.org/"
+    },
+    {
+      "id": "AgAID Institute",
+      "link": "https://agaid.org/agaid-tackling-agriculture-with-ai/"
+    }
+  ],
+  "links": [
+    {
+      "source": "Tualatin River Watershed Council",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Tualatin River Watershed Council",
+      "target": "Network of Oregon Watershed Councils"
+    },
+    {
+      "source": "Tualatin River Watershed Council",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Tualatin River Watershed Council",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Tualatin River Watershed Council",
+      "target": "Oswego Lake Watershed Council"
+    },
+    {
+      "source": "Tualatin River Watershed Council",
+      "target": "The Wetlands Conservancy"
+    },
+    {
+      "source": "Tualatin River Watershed Council",
+      "target": "Tryon Creek Watershed Council"
+    },
+    {
+      "source": "Tualatin River Watershed Council",
+      "target": "Tualatin Riverkeepers"
+    },
+    {
+      "source": "Tualatin River Watershed Council",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Regional Food Business Centers Northwest and Rocky Mountain",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Regional Food Business Centers Northwest and Rocky Mountain",
+      "target": "Oregon State University"
+    },
+    {
+      "source": "Oregon Aglink",
+      "target": "Oregon Ag Fest"
+    },
+    {
+      "source": "Oregon Aglink",
+      "target": "Oregon Agriculture in the Classroom"
+    },
+    {
+      "source": "Oregon Aglink",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Benton County Farm Bureau"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Linn County Farm Bureau"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Marion County Farm Bureau"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Oregon Ag Fest"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Oregon Beef Council"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Oregon Dairy Council"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Oregon Dairy Farmers Association"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Oregon Dairy Women"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Oregon Potato Commission"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Oregon Seed Council"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Oregon Wheat Foundation"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Oregon Women for Agriculture"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Polk County Farm Bureau"
+    },
+    {
+      "source": "Oregon Agriculture in the Classroom",
+      "target": "Yamhill County Farm Bureau"
+    },
+    {
+      "source": "Oregon Wheat Commission",
+      "target": "Oregon State University"
+    },
+    {
+      "source": "Oregon Wheat Commission",
+      "target": "Oregon Wheat Growers League"
+    },
+    {
+      "source": "Oregon Wheat Commission",
+      "target": "Wheat Marketing Center"
+    },
+    {
+      "source": "Oregon Dairy Farmers Association",
+      "target": "Oregonians for Food and Shelter"
+    },
+    {
+      "source": "Oregon Dairy Farmers Association",
+      "target": "Willamette Dairy Herd Improvement Association"
+    },
+    {
+      "source": "Oregon CattleWomen",
+      "target": "Oregon Beef Council"
+    },
+    {
+      "source": "The Network of Oregon Watershed Councils",
+      "target": "Oregon Conservation Education and Assistance Network"
+    },
+    {
+      "source": "The Network of Oregon Watershed Councils",
+      "target": "The Oregon Association of Conservation Districts"
+    },
+    {
+      "source": "The Oregon Association of Conservation Districts",
+      "target": "Coalition of Oregon Land Trusts"
+    },
+    {
+      "source": "The Oregon Association of Conservation Districts",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "The Oregon Association of Conservation Districts",
+      "target": "Network of Oregon Watershed Councils"
+    },
+    {
+      "source": "The Oregon Association of Conservation Districts",
+      "target": "Oregon Association of Conservation Districts"
+    },
+    {
+      "source": "The Oregon Association of Conservation Districts",
+      "target": "Oregon Conservation Education and Assistance Network"
+    },
+    {
+      "source": "The Oregon Association of Conservation Districts",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "The Oregon Association of Conservation Districts",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "The Oregon Association of Conservation Districts",
+      "target": "Soil and Water Conservation Commission"
+    },
+    {
+      "source": "Oregon Conservation Education and Assistance Network",
+      "target": "Coalition of Oregon Land Trusts"
+    },
+    {
+      "source": "Oregon Conservation Education and Assistance Network",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Oregon Conservation Education and Assistance Network",
+      "target": "Oregon Association of Conservation Districts"
+    },
+    {
+      "source": "Oregon Conservation Education and Assistance Network",
+      "target": "Oregon Conservation Partnership"
+    },
+    {
+      "source": "Oregon Conservation Education and Assistance Network",
+      "target": "Network of Oregon Watershed Councils"
+    },
+    {
+      "source": "Oregon Conservation Education and Assistance Network",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Oregon Conservation Partnership",
+      "target": "Coalition of Oregon Land Trusts"
+    },
+    {
+      "source": "Oregon Conservation Partnership",
+      "target": "Network of Oregon Watershed Councils"
+    },
+    {
+      "source": "Oregon Conservation Partnership",
+      "target": "Oregon Association of Conservation Districts"
+    },
+    {
+      "source": "Oregon Conservation Partnership",
+      "target": "Oregon Conservation Education and Assistance Network"
+    },
+    {
+      "source": "Oregon Forage and Grassland Council",
+      "target": "Northwest Oregon Dairy Goat Association"
+    },
+    {
+      "source": "Oregon Forage and Grassland Council",
+      "target": "Oregon Dairy Farmers Association"
+    },
+    {
+      "source": "Oregon Forage and Grassland Council",
+      "target": "Oregon Sheep Growers Association"
+    },
+    {
+      "source": "Oregon Forage and Grassland Council",
+      "target": "Oregon Tilth"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Bird Alliance of Oregon"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Black Oregon Land Trust"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Cerro Gordo Land Conservancy"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Deschutes Land Trust"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "East Multnomah Soil and water"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Forest Park Conservancy"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Friends of the Columbia Gorge Land Trust"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Greenbelt Land Trust"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Helvetia Community Association"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Oregon Agricultural Trust"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Oregon Desert Land Trust"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Southern Oregon Land Conservancy"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "The Wetlands Conservancy"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "View the Future"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Western Rivers Conservancy"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Willamette River Preservation Trust"
+    },
+    {
+      "source": "Coalition of Oregon Land Trusts",
+      "target": "Yamhill Soil and Water Conservation District"
+    },
+    {
+      "source": "View the Future",
+      "target": "Coalition of Oregon Land Trusts"
+    },
+    {
+      "source": "View the Future",
+      "target": "Oregon Community Foundation"
+    },
+    {
+      "source": "View the Future",
+      "target": "Oregon Heritage Tree Committee"
+    },
+    {
+      "source": "Yamhill Soil and Water Conservation District",
+      "target": "Greater Yamhill Watershed Council"
+    },
+    {
+      "source": "Yamhill Soil and Water Conservation District",
+      "target": "Oregon Association of Conservation Districts"
+    },
+    {
+      "source": "Yamhill Soil and Water Conservation District",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Yamhill Soil and Water Conservation District",
+      "target": "USDA Natural Resources Conservation Service"
+    },
+    {
+      "source": "Adelante Mujeres",
+      "target": "CareOregon"
+    },
+    {
+      "source": "Depave",
+      "target": "Columbia Slough Watershed Council"
+    },
+    {
+      "source": "Depave",
+      "target": "Friends of Trees"
+    },
+    {
+      "source": "Depave",
+      "target": "Johnson Creek Watershed Council"
+    },
+    {
+      "source": "Depave",
+      "target": "Lower Columbia Estuary Partnership"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon Community Foundation"
+    },
+    {
+      "source": "Depave",
+      "target": "The Portland Garden Club"
+    },
+    {
+      "source": "Depave",
+      "target": "Verde"
+    },
+    {
+      "source": "The Wetlands Conservancy",
+      "target": "Coalition of Oregon Land Trusts"
+    },
+    {
+      "source": "Eastern Oregon Livestock Shows",
+      "target": "Wheatland Insurance Center"
+    },
+    {
+      "source": "Oregon Small Woodlands Association / Josephine Chapter",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Oregon Small Woodlands Association / Josephine Chapter",
+      "target": "Oregon Forest Industries Council"
+    },
+    {
+      "source": "Oregon Small Woodlands Association / Josephine Chapter",
+      "target": "Oregon Forest Resources Institute"
+    },
+    {
+      "source": "Oregon Small Woodlands Association / Josephine Chapter",
+      "target": "Oregon Tree Farm System"
+    },
+    {
+      "source": "Growing Gardens",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Growing Gardens",
+      "target": "Lan Su Chinese Garden"
+    },
+    {
+      "source": "Growing Gardens",
+      "target": "Portland Nursery"
+    },
+    {
+      "source": "Northwest Berry Foundation",
+      "target": "Oregon Blueberry Commission"
+    },
+    {
+      "source": "Northwest Berry Foundation",
+      "target": "Oregon Raspberry and Blackberry Commission"
+    },
+    {
+      "source": "Northwest Berry Foundation",
+      "target": "Wilbur Ellis"
+    },
+    {
+      "source": "Columbia Gorge Fruit Growers",
+      "target": "Hood River Soil and Water Conservation District"
+    },
+    {
+      "source": "Columbia Gorge Fruit Growers",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Columbia Gorge Fruit Growers",
+      "target": "Oregon Farm Bureau"
+    },
+    {
+      "source": "Columbia Gorge Fruit Growers",
+      "target": "Oregon Sweet Cherry Commission"
+    },
+    {
+      "source": "Columbia Gorge Fruit Growers",
+      "target": "USA Pears"
+    },
+    {
+      "source": "Oregon Cheese Guild",
+      "target": "Oregon Dairy Council"
+    },
+    {
+      "source": "OUR Community Forestry",
+      "target": "Oregon Community Trees"
+    },
+    {
+      "source": "Southern Oregon Forest Restoration Collaborative",
+      "target": "Applegate Partnership and Watershed Council"
+    },
+    {
+      "source": "Southern Oregon Forest Restoration Collaborative",
+      "target": "Lomakatsi Restoration Project"
+    },
+    {
+      "source": "Southern Oregon Forest Restoration Collaborative",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Southern Oregon Forest Restoration Collaborative",
+      "target": "Oregon Forest Resources Institute"
+    },
+    {
+      "source": "Southern Oregon Forest Restoration Collaborative",
+      "target": "Sustainable Northwest"
+    },
+    {
+      "source": "Southern Oregon Forest Restoration Collaborative",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "Oregon Seed Growers League",
+      "target": "Wilbur Ellis"
+    },
+    {
+      "source": "Wheat Marketing Center",
+      "target": "Oregon Wheat Commission"
+    },
+    {
+      "source": "Oregon Small Woodlands Association",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Oregon Small Woodlands Association",
+      "target": "Oregon Forest Industries Council"
+    },
+    {
+      "source": "Oregon Small Woodlands Association",
+      "target": "Oregon Forest Resources Institute"
+    },
+    {
+      "source": "Oregon Small Woodlands Association",
+      "target": "Oregon Tree Farm System"
+    },
+    {
+      "source": "Willamette Valley Agriculture Association",
+      "target": "Oregon Dairy Women"
+    },
+    {
+      "source": "Oregon Truffle Festival",
+      "target": "Oregon State University"
+    },
+    {
+      "source": "Oregon Dairy Industries",
+      "target": "Oregon Dairy Council"
+    },
+    {
+      "source": "Oregon Dairy Industries",
+      "target": "Oregon Dairy Council"
+    },
+    {
+      "source": "Oregon Dairy Industries",
+      "target": "Oregon Dairy Farmers Association"
+    },
+    {
+      "source": "Oregon Dairy Industries",
+      "target": "Oregon State University"
+    },
+    {
+      "source": "Crook County Soil and Water Conservation District",
+      "target": "Crooked River Watershed Council"
+    },
+    {
+      "source": "Crook County Soil and Water Conservation District",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Upper Willamette Soil and Water Conservation District",
+      "target": "McKenzie River Trust"
+    },
+    {
+      "source": "Upper Willamette Soil and Water Conservation District",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Upper Willamette Soil and Water Conservation District",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Upper Willamette Soil and Water Conservation District",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Upper Willamette Soil and Water Conservation District",
+      "target": "Oregon Water Resources Department"
+    },
+    {
+      "source": "Discover Your Forest",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Wheat Marketing Center",
+      "target": "Oregon Wheat Commission"
+    },
+    {
+      "source": "Forest Grove Foundation",
+      "target": "Adelante Mujeres"
+    },
+    {
+      "source": "Forest Grove Foundation",
+      "target": "Behavioral Health Resource Center"
+    },
+    {
+      "source": "Forest Grove Foundation",
+      "target": "Forest Grove/Cornelius Chamber of Commerce"
+    },
+    {
+      "source": "OUR Community Forestry",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "Southern Oregon Forest Restoration Collaborative",
+      "target": "Applegate Partnership and Watershed Council"
+    },
+    {
+      "source": "Southern Oregon Forest Restoration Collaborative",
+      "target": "Lomakatsi Restoration Project"
+    },
+    {
+      "source": "Southern Oregon Forest Restoration Collaborative",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Southern Oregon Forest Restoration Collaborative",
+      "target": "Oregon Forest Resources Institute"
+    },
+    {
+      "source": "Southern Oregon Forest Restoration Collaborative",
+      "target": "Sustainable Northwest"
+    },
+    {
+      "source": "Southern Oregon Forest Restoration Collaborative",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "Cedar Mill Farmers Market",
+      "target": "Miller Paint"
+    },
+    {
+      "source": "Hood River Fruit Loop",
+      "target": "Hood River Cherry Company"
+    },
+    {
+      "source": "National Berry Crops Initiative",
+      "target": "North American Raspberry and Blackberry Association"
+    },
+    {
+      "source": "National Berry Crops Initiative",
+      "target": "Oregon Raspberry and Blackberry Commission"
+    },
+    {
+      "source": "Rhythm Seed Farm",
+      "target": "Portland Nursery"
+    },
+    {
+      "source": "Oregon Aglink",
+      "target": "Oregon Agriculture in the Classroom"
+    },
+    {
+      "source": "Oregon Aglink",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Oregon Aglink",
+      "target": "Oregon Women for Agriculture"
+    },
+    {
+      "source": "Oregon Tree Farm System",
+      "target": "Oregon Small Woodlands Association"
+    },
+    {
+      "source": "Oregon Association of Conservation Districts",
+      "target": "Coalition of Oregon Land Trusts"
+    },
+    {
+      "source": "Oregon Association of Conservation Districts",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Oregon Association of Conservation Districts",
+      "target": "Network of Oregon Watershed Councils"
+    },
+    {
+      "source": "Oregon Association of Conservation Districts",
+      "target": "Oregon Conservation Education and Assistance Network"
+    },
+    {
+      "source": "Oregon Association of Conservation Districts",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Oregon Association of Conservation Districts",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Oregon Association of Conservation Districts",
+      "target": "Soil and Water Conservation Commission"
+    },
+    {
+      "source": "Oregon Association of Conservation Districts",
+      "target": "The Oregon Association of Conservation Districts"
+    },
+    {
+      "source": "Polk SWCD",
+      "target": "Confederated Tribes of Grand Ronde"
+    },
+    {
+      "source": "Polk SWCD",
+      "target": "Greater Yamhill Watershed Council"
+    },
+    {
+      "source": "Polk SWCD",
+      "target": "Institute for Applied Ecology"
+    },
+    {
+      "source": "Polk SWCD",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Polk SWCD",
+      "target": "Oregon Association of Conservation Districts"
+    },
+    {
+      "source": "Polk SWCD",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Polk SWCD",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Upper Willamette SWCD",
+      "target": "McKenzie River Trust"
+    },
+    {
+      "source": "Upper Willamette SWCD",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Upper Willamette SWCD",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Upper Willamette SWCD",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Upper Willamette SWCD",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Upper Willamette SWCD",
+      "target": "Oregon Water Resources Department"
+    },
+    {
+      "source": "Jackson SWCD",
+      "target": "Applegate Partnership and Watershed Council"
+    },
+    {
+      "source": "Jackson SWCD",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Jackson SWCD",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Jackson SWCD",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Jackson SWCD",
+      "target": "Oregon Water Resources Department"
+    },
+    {
+      "source": "Jackson SWCD",
+      "target": "Rogue River Watershed Council"
+    },
+    {
+      "source": "Jackson SWCD",
+      "target": "Southern Oregon Land Conservancy"
+    },
+    {
+      "source": "Jackson SWCD",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Benton SWCD",
+      "target": "Calapooia Watershed Council"
+    },
+    {
+      "source": "Benton SWCD",
+      "target": "Greenbelt Land Trust"
+    },
+    {
+      "source": "Benton SWCD",
+      "target": "Institute for Applied Ecology"
+    },
+    {
+      "source": "Benton SWCD",
+      "target": "Long Tom Watershed Council"
+    },
+    {
+      "source": "Benton SWCD",
+      "target": "Luckiamute Watershed Council"
+    },
+    {
+      "source": "Benton SWCD",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Benton SWCD",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Benton SWCD",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Lower Columbia Estuary Partnership",
+      "target": "Columbia Riverkeeper"
+    },
+    {
+      "source": "Lower Columbia Estuary Partnership",
+      "target": "Oregon State Marine Board"
+    },
+    {
+      "source": "Lower Columbia Estuary Partnership",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Western Rivers Conservancy",
+      "target": "Confederated Tribes of Grand Ronde"
+    },
+    {
+      "source": "Western Rivers Conservancy",
+      "target": "The Conservation Alliance"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Adelante Mujeres"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Black Food Sovereignty Coalition"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Corvallis Environmental Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Gorge Grown Food Network"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Growing Gardens"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Intertribal Timber Council"
+    },
+    {
+      "source": "World Forestry Center",
+      "target": "The Portland Garden Club"
+    },
+    {
+      "source": "North Coast Land Conservanc",
+      "target": "Coalition of Oregon Land Trusts"
+    },
+    {
+      "source": "North Coast Land Conservanc",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "North Coast Land Conservanc",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "North Coast Land Conservanc",
+      "target": "Tillamook Estuaries Partnership"
+    },
+    {
+      "source": "Douglas Forest Protective Association",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Mckenzie Watershed Alliance",
+      "target": "McKenzie River Trust"
+    },
+    {
+      "source": "Upper Deschutes Watershed Council",
+      "target": "Deschutes River Conservancy"
+    },
+    {
+      "source": "Lake County Umbrella Watershed Council",
+      "target": "Lake County Cooperative Weed Management Area"
+    },
+    {
+      "source": "Lake County Umbrella Watershed Council",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Lake County Umbrella Watershed Council",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Long Tom Watershed Council",
+      "target": "Coast Fork Willamette Watershed Council"
+    },
+    {
+      "source": "Long Tom Watershed Council",
+      "target": "Long Tom Watershed Council"
+    },
+    {
+      "source": "Long Tom Watershed Council",
+      "target": "McKenzie River Trust"
+    },
+    {
+      "source": "Long Tom Watershed Council",
+      "target": "Middle Fork Willamette Watershed Council"
+    },
+    {
+      "source": "North Fork John Day Watershed Council",
+      "target": "Oregon Community Foundation"
+    },
+    {
+      "source": "North Fork John Day Watershed Council",
+      "target": "Oregon Water Resources Department"
+    },
+    {
+      "source": "North Fork John Day Watershed Council",
+      "target": "Oregon Wildlife Foundation"
+    },
+    {
+      "source": "North Fork John Day Watershed Council",
+      "target": "South Fork John Day Watershed Council"
+    },
+    {
+      "source": "North Fork John Day Watershed Council",
+      "target": "Sustainable Northwest"
+    },
+    {
+      "source": "North Fork John Day Watershed Council",
+      "target": "The Freshwater Trust"
+    },
+    {
+      "source": "North Fork John Day Watershed Council",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "North Fork John Day Watershed Council",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Siuslaw Watershed Council",
+      "target": "Columbia Slough Watershed Council"
+    },
+    {
+      "source": "Siuslaw Watershed Council",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "Oregon Water Resources Department"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "Rogue River Watershed Council"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "Southern Oregon Forest Restoration Collaborative"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "The Freshwater Trust"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "USDA Natural Resources Conservation Service"
+    },
+    {
+      "source": "Nehalem Watershed Council",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Nehalem Watershed Council",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Nehalem Watershed Council",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "Hood River Watershed Group",
+      "target": "Confederated Tribes of Warm Springs"
+    },
+    {
+      "source": "Hood River Watershed Group",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Powder Basin Watershed Council",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Powder Basin Watershed Council",
+      "target": "Oregon Water Resources Department"
+    },
+    {
+      "source": "Powder Basin Watershed Council",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Midcoast Watersheds Council",
+      "target": "Audubon Society of Portland"
+    },
+    {
+      "source": "Midcoast Watersheds Council",
+      "target": "Institute for Applied Ecology"
+    },
+    {
+      "source": "Midcoast Watersheds Council",
+      "target": "McKenzie River Trust"
+    },
+    {
+      "source": "Midcoast Watersheds Council",
+      "target": "Native Fish Society"
+    },
+    {
+      "source": "Midcoast Watersheds Council",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Midcoast Watersheds Council",
+      "target": "Oregon Department of Environmental Quality"
+    },
+    {
+      "source": "Midcoast Watersheds Council",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Midcoast Watersheds Council",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Midcoast Watersheds Council",
+      "target": "Oregon State University"
+    },
+    {
+      "source": "Midcoast Watersheds Council",
+      "target": "OSU Extension Service"
+    },
+    {
+      "source": "Midcoast Watersheds Council",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "Midcoast Watersheds Council",
+      "target": "The Wetlands Conservancy"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Bonneville Environmental Foundation"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Calapooia Watershed Council"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Confederated Tribes of Grand Ronde"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Greater Yamhill Watershed Council"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Long Tom Watershed Council"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "One Tree Planted"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Oregon Community Foundation"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Oregon Department of Environmental Quality"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Oregon Farm Bureau"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Oregon Small Woodlands Association"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Oregon State University"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Oregon Tilth"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Oregon Wildlife Foundation"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "Pacific Rivers Council"
+    },
+    {
+      "source": "Luckiamute Watershed Council",
+      "target": "South Santiam Watershed Council"
+    },
+    {
+      "source": "Oregon Shores Conservation Coalition",
+      "target": "Sitka Center for Art and Ecology"
+    },
+    {
+      "source": "Oregon Shores Conservation Coalition",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "Oregon Shores Conservation Coalition",
+      "target": "Tillamook Estuaries Partnership"
+    },
+    {
+      "source": "Resource Innovation Institute",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Resource Innovation Institute",
+      "target": "Resource Innovation Institute"
+    },
+    {
+      "source": "Columbia Slough Watershed Council",
+      "target": "Portland Nursery"
+    },
+    {
+      "source": "Cascadia Wildlands",
+      "target": "Whole Foods Market"
+    },
+    {
+      "source": "Smith River Watershed Council",
+      "target": "Roseburg Forest Products"
+    },
+    {
+      "source": "Smith River Watershed Council",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "Audubon Society of Portland"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "Clackamas River Basin Council"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "Columbia Slough Watershed Council"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "Friends of Trees"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "Greater Oregon City Watershed Council"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "Johnson Creek Watershed Council"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "Lower Columbia Estuary Partnership"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "Oregon Department of Environmental Quality"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "The Wetlands Conservancy"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "The Xerces Society"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "Tryon Creek Watershed Council"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "Tualatin River Watershed Council"
+    },
+    {
+      "source": "North Clackamas Watersheds Council",
+      "target": "Willamette Riverkeeper"
+    },
+    {
+      "source": "Siskiyou Mountain Club",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Central Oregon Forest Stewardship Foundation",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Leach Garden Friends",
+      "target": "Johnson Creek Watershed Council"
+    },
+    {
+      "source": "Leach Garden Friends",
+      "target": "Portland Nursery"
+    },
+    {
+      "source": "School Garden Project of Lane County",
+      "target": "Whole Foods Market"
+    },
+    {
+      "source": "Multnomah County Master Gardener Association",
+      "target": "Hardy Plant Society of Oregon"
+    },
+    {
+      "source": "Multnomah County Master Gardener Association",
+      "target": "Portland Nursery"
+    },
+    {
+      "source": "Multnomah County Master Gardener Association",
+      "target": "The Portland Garden Club"
+    },
+    {
+      "source": "Friends of International Rose Test Garden",
+      "target": "Portland Rose Society"
+    },
+    {
+      "source": "Northwest Mothers Milk Bank",
+      "target": "Oregon Community Foundation"
+    },
+    {
+      "source": "Native Woman Share",
+      "target": "Oregon Community Foundation"
+    },
+    {
+      "source": "Xast Sqit Good Rain Farm",
+      "target": "Growing Gardens"
+    },
+    {
+      "source": "Xast Sqit Good Rain Farm",
+      "target": "Native American Youth and Family Center"
+    },
+    {
+      "source": "Agri Business Council Of Oregon",
+      "target": "Oregon Ag Fest"
+    },
+    {
+      "source": "Agri Business Council Of Oregon",
+      "target": "Oregon Agriculture in the Classroom"
+    },
+    {
+      "source": "Agri Business Council Of Oregon",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Agricultural Research Foundation",
+      "target": "Oregon Processed Vegetable Commission"
+    },
+    {
+      "source": "Oregon Taste",
+      "target": "Central Oregon Locavore"
+    },
+    {
+      "source": "Oregon Taste",
+      "target": "Columbia River Inter Tribal Fish Commission"
+    },
+    {
+      "source": "Oregon Taste",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Oregon Taste",
+      "target": "Gorge Grown Food Network"
+    },
+    {
+      "source": "Oregon Taste",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Oregon Taste",
+      "target": "Oregon Farmers Markets Association"
+    },
+    {
+      "source": "Oregon Taste",
+      "target": "Oregon Rural Action"
+    },
+    {
+      "source": "Oregon Taste",
+      "target": "Rogue Farm Corps"
+    },
+    {
+      "source": "Oregon Taste",
+      "target": "Ten Rivers Food Web"
+    },
+    {
+      "source": "Earth Advantage",
+      "target": "Energy Trust of Oregon"
+    },
+    {
+      "source": "Earth Advantage",
+      "target": "New Buildings Institute"
+    },
+    {
+      "source": "Earth Advantage",
+      "target": "Northwest Energy Efficiency Alliance"
+    },
+    {
+      "source": "Earth Advantage",
+      "target": "Oregon Department of Energy"
+    },
+    {
+      "source": "New Buildings Institute",
+      "target": "Energy Trust of Oregon"
+    },
+    {
+      "source": "New Buildings Institute",
+      "target": "Northwest Energy Efficiency Alliance"
+    },
+    {
+      "source": "International Living Future Institute",
+      "target": "Sustainable Northwest Wood"
+    },
+    {
+      "source": "Oregon Seed Council",
+      "target": "Oregon Seed Association"
+    },
+    {
+      "source": "Oregon Seed Council",
+      "target": "Oregon Seed Certification Service"
+    },
+    {
+      "source": "Oregon Seed Council",
+      "target": "Oregon Seed Growers League"
+    },
+    {
+      "source": "Oregon Seed League",
+      "target": "Wilbur Ellis"
+    },
+    {
+      "source": "Native Fish Society Incorporated",
+      "target": "Portland Nursery"
+    },
+    {
+      "source": "Scappoose Bay Watershed Council",
+      "target": "Lower Columbia Estuary Partnership"
+    },
+    {
+      "source": "Scappoose Bay Watershed Council",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Network of Oregon Watershed Councils",
+      "target": "Oregon Association of Conservation Districts"
+    },
+    {
+      "source": "Tryon Creek Watershed Council",
+      "target": "Network of Oregon Watershed Councils"
+    },
+    {
+      "source": "Tryon Creek Watershed Council",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "World Salmon Council",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "World Salmon Council",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Greater Oregon City Watershed Council",
+      "target": "North Clackamas Watersheds Council"
+    },
+    {
+      "source": "Greater Oregon City Watershed Council",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "Jackson Bottom Wetlands Preserve",
+      "target": "Friends of Trees"
+    },
+    {
+      "source": "Jackson Bottom Wetlands Preserve",
+      "target": "Tualatin Riverkeepers"
+    },
+    {
+      "source": "Oregon Sweet Cherry Commission",
+      "target": "Columbia Gorge Fruit Growers"
+    },
+    {
+      "source": "The Oregon Seed Council",
+      "target": "Oregon Seed Association"
+    },
+    {
+      "source": "The Oregon Seed Council",
+      "target": "Oregon Seed Certification Service"
+    },
+    {
+      "source": "The Oregon Seed Council",
+      "target": "Oregon Seed Growers League"
+    },
+    {
+      "source": "Columbia Willamette Clean Cities Coalition",
+      "target": "Oregon Department of Environmental Quality"
+    },
+    {
+      "source": "Verde PDX",
+      "target": "Friends of Trees"
+    },
+    {
+      "source": "Oregon Feed and Grain Association",
+      "target": "Grange Co-op"
+    },
+    {
+      "source": "Oregon Feed and Grain Association",
+      "target": "Wilbur Ellis"
+    },
+    {
+      "source": "Cinder Butte Meat Co",
+      "target": "Oregon Hunters Association"
+    },
+    {
+      "source": "Oregon CattleWomen",
+      "target": "Oregon Beef Council"
+    },
+    {
+      "source": "Oregon Agricultural Chemicals and Fertilizers Association",
+      "target": "Wheatland Insurance Center"
+    },
+    {
+      "source": "Oregon FFA",
+      "target": "Clackamas County Farm Bureau"
+    },
+    {
+      "source": "Oregon FFA",
+      "target": "Linn County Farm Bureau"
+    },
+    {
+      "source": "Oregon FFA",
+      "target": "Oregon Dairy Council"
+    },
+    {
+      "source": "Oregon FFA",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Oregon FFA",
+      "target": "Oregon Women for Agriculture"
+    },
+    {
+      "source": "Oregon FFA",
+      "target": "Willamette Egg Farms"
+    },
+    {
+      "source": "Humane Society of the Ochocos",
+      "target": "Oregon Community Foundation"
+    },
+    {
+      "source": "Newberg Animal Shelter",
+      "target": "Fred Meyer"
+    },
+    {
+      "source": "Oregon Wild Sheep Foundation",
+      "target": "Oregon Wild Sheep Foundation"
+    },
+    {
+      "source": "Around The Bend Farms",
+      "target": "The Environmental Center"
+    },
+    {
+      "source": "Ridgefield National Wildlife Refuge Administrative Office",
+      "target": "Greenbelt Land Trust"
+    },
+    {
+      "source": "Ridgefield National Wildlife Refuge Administrative Office",
+      "target": "Oregon Department of Environmental Quality"
+    },
+    {
+      "source": "Ridgefield National Wildlife Refuge Administrative Office",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Ridgefield National Wildlife Refuge Administrative Office",
+      "target": "Oregon State University"
+    },
+    {
+      "source": "Ridgefield National Wildlife Refuge Administrative Office",
+      "target": "Southern Oregon Forest Restoration Collaborative"
+    },
+    {
+      "source": "North Santiam Watershed",
+      "target": "Bonneville Environmental Foundation"
+    },
+    {
+      "source": "North Santiam Watershed",
+      "target": "Calapooia Watershed Council"
+    },
+    {
+      "source": "North Santiam Watershed",
+      "target": "Linn Soil and Water Conservation District"
+    },
+    {
+      "source": "North Santiam Watershed",
+      "target": "Luckiamute Watershed Council"
+    },
+    {
+      "source": "North Santiam Watershed",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "North Santiam Watershed",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "North Santiam Watershed",
+      "target": "Oregon Department of Environmental Quality"
+    },
+    {
+      "source": "North Santiam Watershed",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "North Santiam Watershed",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "North Santiam Watershed",
+      "target": "South Santiam Watershed Council"
+    },
+    {
+      "source": "North Santiam Watershed",
+      "target": "South Santiam Watershed Council"
+    },
+    {
+      "source": "North Santiam Watershed",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Calapooia Watershed Council",
+      "target": "Bonneville Environmental Foundation"
+    },
+    {
+      "source": "Calapooia Watershed Council",
+      "target": "One Tree Planted"
+    },
+    {
+      "source": "Calapooia Watershed Council",
+      "target": "Oregon Community Foundation"
+    },
+    {
+      "source": "Calapooia Watershed Council",
+      "target": "Oregon State University"
+    },
+    {
+      "source": "Calapooia Watershed Council",
+      "target": "The Freshwater Trust"
+    },
+    {
+      "source": "Calapooia Watershed Council",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "Calapooia Watershed Council",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "Rogue River Watershed Council"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "Southern Oregon Forest Restoration Collaborative"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "The Freshwater Trust"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Applegate Partnership and Watershed Council",
+      "target": "USDA Natural Resources Conservation Service"
+    },
+    {
+      "source": "South Santiam Watershed Council",
+      "target": "Calapooia Watershed Council"
+    },
+    {
+      "source": "South Santiam Watershed Council",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "South Santiam Watershed Council",
+      "target": "Willamette National Forest"
+    },
+    {
+      "source": "Water Watch of Oregon",
+      "target": "Willamette Riverkeeper"
+    },
+    {
+      "source": "Union Soil and Water Conservation District",
+      "target": "Grande Ronde Model Watershed"
+    },
+    {
+      "source": "Union Soil and Water Conservation District",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Union Soil and Water Conservation District",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Union Soil and Water Conservation District",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Union Soil and Water Conservation District",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Polk Soil and Water Conservation District",
+      "target": "Greater Yamhill Watershed Council"
+    },
+    {
+      "source": "Polk Soil and Water Conservation District",
+      "target": "Institute for Applied Ecology"
+    },
+    {
+      "source": "Polk Soil and Water Conservation District",
+      "target": "Luckiamute Watershed Council"
+    },
+    {
+      "source": "Polk Soil and Water Conservation District",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Polk Soil and Water Conservation District",
+      "target": "Oregon Association of Conservation Districts"
+    },
+    {
+      "source": "Polk Soil and Water Conservation District",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Polk Soil and Water Conservation District",
+      "target": "Oregon Department of Environmental Quality"
+    },
+    {
+      "source": "Polk Soil and Water Conservation District",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Polk Soil and Water Conservation District",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Douglas Soil and Water Conservation District",
+      "target": "Douglas County Livestock Association"
+    },
+    {
+      "source": "Douglas Soil and Water Conservation District",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Douglas Soil and Water Conservation District",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Douglas Soil and Water Conservation District",
+      "target": "Partnership for the Umpqua Rivers"
+    },
+    {
+      "source": "Douglas Soil and Water Conservation District",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Marion Soil and Water Conservation",
+      "target": "Marion County Farm Bureau"
+    },
+    {
+      "source": "Marion Soil and Water Conservation",
+      "target": "Oregon Association of Nurseries"
+    },
+    {
+      "source": "Marion Soil and Water Conservation",
+      "target": "Oregon Cattlemen\u2019s Association"
+    },
+    {
+      "source": "Marion Soil and Water Conservation",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Marion Soil and Water Conservation",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Marion Soil and Water Conservation",
+      "target": "Oregon Forest Resources Institute"
+    },
+    {
+      "source": "Marion Soil and Water Conservation",
+      "target": "Oregon Sheep Growers Association"
+    },
+    {
+      "source": "Marion Soil and Water Conservation",
+      "target": "Oregon Wheat Growers League"
+    },
+    {
+      "source": "Marion Soil and Water Conservation",
+      "target": "Oregon Women for Agriculture"
+    },
+    {
+      "source": "Marion Soil and Water Conservation",
+      "target": "OSU Extension Service"
+    },
+    {
+      "source": "Marion Soil and Water Conservation",
+      "target": "Salem Audubon Society"
+    },
+    {
+      "source": "Marion Soil and Water Conservation",
+      "target": "USDA Natural Resources Conservation Service"
+    },
+    {
+      "source": "Native Fish Society",
+      "target": "Portland Nursery"
+    },
+    {
+      "source": "Atterbury Consultants Inc",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Atterbury Consultants Inc",
+      "target": "Oregon State University"
+    },
+    {
+      "source": "Mount Hood National Forest",
+      "target": "Confederated Tribes of Grand Ronde"
+    },
+    {
+      "source": "Mount Hood National Forest",
+      "target": "Confederated Tribes of Warm Springs"
+    },
+    {
+      "source": "Mount Hood National Forest",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Mount Hood National Forest",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Oregon Marine Reserves Partnership",
+      "target": "Bird Alliance of Oregon"
+    },
+    {
+      "source": "Oregon Marine Reserves Partnership",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Oregon Marine Reserves Partnership",
+      "target": "The Nature Conservancy"
+    },
+    {
+      "source": "Seaside Downtown Development Association",
+      "target": "Seaside Downtown Development Association"
+    },
+    {
+      "source": "Tenmile Lakes Basin Partnership",
+      "target": "Oregon Department of Environmental Quality"
+    },
+    {
+      "source": "Tenmile Lakes Basin Partnership",
+      "target": "Willamette Partnership"
+    },
+    {
+      "source": "Umatilla Basin Watershed Council",
+      "target": "Oregon Community Trees"
+    },
+    {
+      "source": "Umatilla Basin Watershed Council",
+      "target": "Umatilla Basin Watershed Council"
+    },
+    {
+      "source": "Umatilla Basin Watershed Council",
+      "target": "US Forest Service"
+    },
+    {
+      "source": "Pollinator Project Rogue Valley",
+      "target": "Friends of Cascade Siskiyou National Monument"
+    },
+    {
+      "source": "Friends of Cascade Siskiyou National Monument",
+      "target": "Cascadia Wildlands"
+    },
+    {
+      "source": "Friends of Cascade Siskiyou National Monument",
+      "target": "Oregon Wild"
+    },
+    {
+      "source": "Friends of Cascade Siskiyou National Monument",
+      "target": "Pollinator Project Rogue Valley"
+    },
+    {
+      "source": "Friends of Cascade Siskiyou National Monument",
+      "target": "Southern Oregon Land Conservancy"
+    },
+    {
+      "source": "Portland Harbor Community Coalition",
+      "target": "Willamette Riverkeeper"
+    },
+    {
+      "source": "Oregon Mass Timber Coalition",
+      "target": "Oregon Department of Forestry"
+    },
+    {
+      "source": "Oregon Mass Timber Coalition",
+      "target": "Oregon State University"
+    },
+    {
+      "source": "Guild of Oregon Woodworkers",
+      "target": "Sustainable Northwest Wood"
+    },
+    {
+      "source": "Oregon Women in Timber",
+      "target": "Roseburg Forest Products"
+    },
+    {
+      "source": "Douglas Timber Operators",
+      "target": "Farm Unlimited"
+    },
+    {
+      "source": "Douglas Timber Operators",
+      "target": "Oregon Hunters Association"
+    },
+    {
+      "source": "Douglas Timber Operators",
+      "target": "Roseburg Forest Products"
+    },
+    {
+      "source": "Benton Soil And Water Conservation District",
+      "target": "Calapooia Watershed Council"
+    },
+    {
+      "source": "Benton Soil And Water Conservation District",
+      "target": "Greenbelt Land Trust"
+    },
+    {
+      "source": "Benton Soil And Water Conservation District",
+      "target": "Institute for Applied Ecology"
+    },
+    {
+      "source": "Benton Soil And Water Conservation District",
+      "target": "Long Tom Watershed Council"
+    },
+    {
+      "source": "Benton Soil And Water Conservation District",
+      "target": "Luckiamute Watershed Council"
+    },
+    {
+      "source": "Benton Soil And Water Conservation District",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Benton Soil And Water Conservation District",
+      "target": "Oregon Department of Agriculture"
+    },
+    {
+      "source": "Benton Soil And Water Conservation District",
+      "target": "Oregon Department of Fish and Wildlife"
+    },
+    {
+      "source": "Benton Soil And Water Conservation District",
+      "target": "OSU Extension Service"
+    },
+    {
+      "source": "Treasure Valley Childrens Relief Nursery",
+      "target": "Hardy Plant Society of Oregon"
+    },
+    {
+      "source": "Treasure Valley Childrens Relief Nursery",
+      "target": "Portland Nursery"
+    },
+    {
+      "source": "Treasure Valley Childrens Relief Nursery",
+      "target": "The Portland Garden Club"
+    },
+    {
+      "source": "Oregon Master Gardener Association",
+      "target": "Multnomah County Master Gardener Association"
+    },
+    {
+      "source": "Linn Soil and Water Conservation District",
+      "target": "Calapooia Watershed Council"
+    },
+    {
+      "source": "Linn Soil and Water Conservation District",
+      "target": "Natural Resources Conservation Service"
+    },
+    {
+      "source": "Linn Soil and Water Conservation District",
+      "target": "South Santiam Watershed Council"
+    },
+    {
+      "source": "AgAID Institute",
+      "target": "Oregon State University"
+    }
+  ]
+}

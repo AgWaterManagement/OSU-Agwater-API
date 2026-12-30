@@ -1,0 +1,259 @@
+{
+  "nodes": [
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Friends_of_Trees"
+    },
+    {
+      "id": "Green_Building_Initiative"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "National_Audubon_Society"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "New_Buildings_Institute"
+    },
+    {
+      "id": "Oregon_Wild"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Friends_of_Trees"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Friends_of_Trees"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Green_Building_Initiative"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Green_Building_Initiative",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "New_Buildings_Institute"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "New_Buildings_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    }
+  ]
+}

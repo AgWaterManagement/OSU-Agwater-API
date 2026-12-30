@@ -1,0 +1,412 @@
+{
+  "nodes": [
+    {
+      "id": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "id": "Friends_of_Trees"
+    },
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "id": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "id": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "id": "Oregon_Garden_Foundation"
+    },
+    {
+      "id": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "id": "Our_Streets"
+    },
+    {
+      "id": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Friends_of_Trees"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Garden_Foundation"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Oregon_Garden_Foundation"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Friends_of_Trees",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Garden_Foundation"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Garden_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Oregon_Garden_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Oregon_Garden_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Department_of_Fish_and_Wildlife"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Garden_Foundation"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Oregon_Garden_Foundation"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_and_Wildlife",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Garden_Foundation",
+      "target": "Oregon_Heritage_Tree_Committee"
+    },
+    {
+      "source": "Oregon_Garden_Foundation",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Garden_Foundation",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Oregon_Garden_Foundation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Garden_Foundation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Heritage_Tree_Committee",
+      "target": "Our_Streets"
+    },
+    {
+      "source": "Oregon_Heritage_Tree_Committee",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Oregon_Heritage_Tree_Committee",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Heritage_Tree_Committee",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Our_Streets",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "The_Oregon_State_Federation_of_Garden_Clubs___Jacksonville_Garden_Club",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    }
+  ]
+}

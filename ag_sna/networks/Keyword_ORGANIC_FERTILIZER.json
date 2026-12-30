@@ -1,0 +1,2932 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "American_Begonia_Society"
+    },
+    {
+      "id": "American_Rose_Society___Rogue_Valley_Rose_Society"
+    },
+    {
+      "id": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "id": "Corvallis_Environmental_Center"
+    },
+    {
+      "id": "Forage_Information_System"
+    },
+    {
+      "id": "GROW_Portland"
+    },
+    {
+      "id": "Grange_Co-op"
+    },
+    {
+      "id": "Horizon_Distributors"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "Jackson_SWCD"
+    },
+    {
+      "id": "LocalHarvest"
+    },
+    {
+      "id": "Marion_Ag"
+    },
+    {
+      "id": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "id": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "id": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_Taste"
+    },
+    {
+      "id": "Organic_Materials_Review_Institute"
+    },
+    {
+      "id": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "id": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "id": "Polk_County_Livestock_Association"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "id": "Salmon_Safe"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "id": "West_Multnomah_SWCD"
+    },
+    {
+      "id": "Wilbur_Ellis"
+    },
+    {
+      "id": "Willamette_Valley_Grazing_Cohort"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "American_Begonia_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "American_Rose_Society___Rogue_Valley_Rose_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Corvallis_Environmental_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "GROW_Portland"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Jackson_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "American_Rose_Society___Rogue_Valley_Rose_Society"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Corvallis_Environmental_Center"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "GROW_Portland"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Jackson_SWCD"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "American_Begonia_Society",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Bonsai_Society_of_Portland_Oregon"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Corvallis_Environmental_Center"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "GROW_Portland"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Jackson_SWCD"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "American_Rose_Society___Rogue_Valley_Rose_Society",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Corvallis_Environmental_Center"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "GROW_Portland"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Jackson_SWCD"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Bonsai_Society_of_Portland_Oregon",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "GROW_Portland"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Jackson_SWCD"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Corvallis_Environmental_Center",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "GROW_Portland"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Jackson_SWCD"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Jackson_SWCD"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "GROW_Portland",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Horizon_Distributors"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Jackson_SWCD"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Jackson_SWCD"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Horizon_Distributors",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Jackson_SWCD"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Jackson_SWCD"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Jackson_SWCD",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Master_Gardener_Association___Jackson_County"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Jackson_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Master_Gardener_Association___Tillamock_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Master_Gardener_Association___Tillamook_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamock_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Monument_Soil_&_Water_Conservation_District_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Tillamook_County",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Monument_Soil_&_Water_Conservation_District_SWCD",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Polk_County_Livestock_Association"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Polk_County_Livestock_Association",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Portland_Fruit_Tree_Project"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Portland_Fruit_Tree_Project",
+      "target": "Salmon_Safe"
+    },
+    {
+      "source": "Portland_Fruit_Tree_Project",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Portland_Fruit_Tree_Project",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Portland_Fruit_Tree_Project",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Portland_Fruit_Tree_Project",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Portland_Fruit_Tree_Project",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Salmon_Safe",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Tree_Ripe_Fruit_Co"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Tree_Ripe_Fruit_Co",
+      "target": "West_Multnomah_SWCD"
+    },
+    {
+      "source": "Tree_Ripe_Fruit_Co",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Tree_Ripe_Fruit_Co",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "West_Multnomah_SWCD",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "West_Multnomah_SWCD",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    },
+    {
+      "source": "Wilbur_Ellis",
+      "target": "Willamette_Valley_Grazing_Cohort"
+    }
+  ]
+}

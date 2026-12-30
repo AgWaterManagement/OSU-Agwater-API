@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "Forests_Forever"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Our_Children's_Trust"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Western_Environmental_Law_Center"
+    }
+  ],
+  "links": [
+    {
+      "source": "Forests_Forever",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Our_Children's_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Our_Children's_Trust",
+      "target": "Western_Environmental_Law_Center"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Western_Environmental_Law_Center"
+    }
+  ]
+}

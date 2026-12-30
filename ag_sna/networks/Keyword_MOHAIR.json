@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "Fruit_Growers_Association_of_Southern_Oregon"
+    },
+    {
+      "id": "High_Desert_Wool_Growers"
+    },
+    {
+      "id": "LocalHarvest"
+    },
+    {
+      "id": "Melibran_Farms_llc"
+    },
+    {
+      "id": "Miller_Paint"
+    },
+    {
+      "id": "SCBGP"
+    },
+    {
+      "id": "Shaniko_Wool_Company"
+    }
+  ],
+  "links": [
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "High_Desert_Wool_Growers"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Melibran_Farms_llc"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Miller_Paint"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Fruit_Growers_Association_of_Southern_Oregon",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "High_Desert_Wool_Growers",
+      "target": "LocalHarvest"
+    },
+    {
+      "source": "High_Desert_Wool_Growers",
+      "target": "Melibran_Farms_llc"
+    },
+    {
+      "source": "High_Desert_Wool_Growers",
+      "target": "Miller_Paint"
+    },
+    {
+      "source": "High_Desert_Wool_Growers",
+      "target": "SCBGP"
+    },
+    {
+      "source": "High_Desert_Wool_Growers",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Melibran_Farms_llc"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Miller_Paint"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "SCBGP"
+    },
+    {
+      "source": "LocalHarvest",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Melibran_Farms_llc",
+      "target": "Miller_Paint"
+    },
+    {
+      "source": "Melibran_Farms_llc",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Melibran_Farms_llc",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "Miller_Paint",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Miller_Paint",
+      "target": "Shaniko_Wool_Company"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Shaniko_Wool_Company"
+    }
+  ]
+}

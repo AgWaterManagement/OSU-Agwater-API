@@ -1,6 +1,8 @@
 from flask import Blueprint, request
+#from apiflask import APIBlueprint
 from services.energy_service import solve_panel_energy_balance
 
+#bp = APIBlueprint('energy', __name__)
 bp = Blueprint('energy', __name__)
 
 @bp.route("/SolvePanelEnergyBalance")

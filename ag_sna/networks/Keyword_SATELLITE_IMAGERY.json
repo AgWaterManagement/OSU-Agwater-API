@@ -1,0 +1,5892 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "id": "Bend_Wastewater_Plant"
+    },
+    {
+      "id": "City_of_Corvallis_Wastewater_Reclamation_Plant"
+    },
+    {
+      "id": "Coalition_of_Oregon_Land_Trusts"
+    },
+    {
+      "id": "Conservation_Biology_Institute"
+    },
+    {
+      "id": "Corvallis_Wastewater_Department"
+    },
+    {
+      "id": "Depave"
+    },
+    {
+      "id": "Duckett_Barn_Information_Center"
+    },
+    {
+      "id": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "id": "Ecotrust"
+    },
+    {
+      "id": "Farm_Forward"
+    },
+    {
+      "id": "Forest_Bridges"
+    },
+    {
+      "id": "Forests_Forever"
+    },
+    {
+      "id": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "id": "Harney_County_Water_Shed"
+    },
+    {
+      "id": "Malheur_Watershed_Council"
+    },
+    {
+      "id": "Marion_Ag"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "Nature_Conservancy"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "One_Tree_Planted"
+    },
+    {
+      "id": "Oregon_Aglink"
+    },
+    {
+      "id": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "id": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "id": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "id": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "id": "Oregon_Forestry_Consulting"
+    },
+    {
+      "id": "Oregon_Hunters_Association"
+    },
+    {
+      "id": "Oregon_Lakes_Association"
+    },
+    {
+      "id": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "Oregon_Wild"
+    },
+    {
+      "id": "Resilient_Forestry,_LLC"
+    },
+    {
+      "id": "River_Restoration_Northwest"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "id": "The_Freshwater_Trust"
+    },
+    {
+      "id": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "id": "The_Nature_Conservancy"
+    },
+    {
+      "id": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "id": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "id": "US_Geological_Survey"
+    },
+    {
+      "id": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "id": "WaterWatch_of_Oregon"
+    },
+    {
+      "id": "Wilbur_Ellis"
+    },
+    {
+      "id": "Xast_Sqit_Good_Rain_Farm"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "AgAID_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "City_of_Corvallis_Wastewater_Reclamation_Plant"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Coalition_of_Oregon_Land_Trusts"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Depave"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Forest_Bridges"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Agri_Business_Council_Of_Oregon"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "City_of_Corvallis_Wastewater_Reclamation_Plant"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Coalition_of_Oregon_Land_Trusts"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Depave"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Forest_Bridges"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Bend_Wastewater_Plant"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "City_of_Corvallis_Wastewater_Reclamation_Plant"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Coalition_of_Oregon_Land_Trusts"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Depave"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Forest_Bridges"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Agri_Business_Council_Of_Oregon",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "City_of_Corvallis_Wastewater_Reclamation_Plant"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Coalition_of_Oregon_Land_Trusts"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Depave"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Forest_Bridges"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Bend_Wastewater_Plant",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Coalition_of_Oregon_Land_Trusts"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Depave"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Forest_Bridges"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "City_of_Corvallis_Wastewater_Reclamation_Plant",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Conservation_Biology_Institute"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Depave"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Forest_Bridges"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Coalition_of_Oregon_Land_Trusts",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Corvallis_Wastewater_Department"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Depave"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Forest_Bridges"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Conservation_Biology_Institute",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Depave"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Forest_Bridges"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Corvallis_Wastewater_Department",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Depave",
+      "target": "Duckett_Barn_Information_Center"
+    },
+    {
+      "source": "Depave",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Depave",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Depave",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Depave",
+      "target": "Forest_Bridges"
+    },
+    {
+      "source": "Depave",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Depave",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Depave",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Depave",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Depave",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Depave",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Depave",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Depave",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Depave",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Depave",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Depave",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Depave",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Depave",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Depave",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Depave",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Depave",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Depave",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Depave",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Depave",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Depave",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Depave",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Depave",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Depave",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Depave",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Depave",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Depave",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Depave",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Depave",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Depave",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Eastern_Oregon_Agricultural_Research_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Forest_Bridges"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Duckett_Barn_Information_Center",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Ecotrust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Forest_Bridges"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Eastern_Oregon_Agricultural_Research_Center",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Farm_Forward"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Forest_Bridges"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Ecotrust",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Forest_Bridges"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Farm_Forward",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Forests_Forever"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Forest_Bridges",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Friends_of_Malheur_National_Wildlife_Refuge"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Forests_Forever",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Harney_County_Water_Shed"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Friends_of_Malheur_National_Wildlife_Refuge",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Malheur_Watershed_Council"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Harney_County_Water_Shed",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Malheur_Watershed_Council",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Nature_Conservancy",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "One_Tree_Planted"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Oregon_Aglink"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "One_Tree_Planted",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Biodiversity_Information_Center"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Aglink",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Department_of_Fish_&_Wildlife_Department"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Biodiversity_Information_Center",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Desert_Land_Trust"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Department_of_Fish_&_Wildlife_Department",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "Oregon_Forest_Industries_Council"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Desert_Land_Trust",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Forestry_Consulting"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Forest_Industries_Council",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "Oregon_Hunters_Association"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Forestry_Consulting",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "Oregon_Lakes_Association"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Hunters_Association",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Oregon_Natural_Desert_Association"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Lakes_Association",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Natural_Desert_Association",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Oregon_Wild"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Resilient_Forestry,_LLC"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Oregon_Wild",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "River_Restoration_Northwest"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Resilient_Forestry,_LLC",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "River_Restoration_Northwest",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Southern_Oregon_Land_Conservancy"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "The_Freshwater_Trust"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "Southern_Oregon_Land_Conservancy",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Institute_for_Water_and_Watersheds"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Freshwater_Trust",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "The_Nature_Conservancy"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Institute_for_Water_and_Watersheds",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Nature_Conservancy_-_Oregon_Conservation_Center"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Nature_Conservancy",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "The_Oregon_Biodiversity_Information_Center's"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Nature_Conservancy_-_Oregon_Conservation_Center",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "The_Oregon_Biodiversity_Information_Center's",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "US_Fish_and_Wildlife_Services"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Services",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Services",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Services",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Services",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "US_Fish_and_Wildlife_Services",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "US_National_Weather_Service_Medford,_OR"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "US_Geological_Survey",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "WaterWatch_of_Oregon"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "US_National_Weather_Service_Medford,_OR",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "WaterWatch_of_Oregon",
+      "target": "Wilbur_Ellis"
+    },
+    {
+      "source": "WaterWatch_of_Oregon",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    },
+    {
+      "source": "Wilbur_Ellis",
+      "target": "Xast_Sqit_Good_Rain_Farm"
+    }
+  ]
+}

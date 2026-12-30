@@ -1,0 +1,177 @@
+{
+    "parameters": {
+        "name": {
+            "label": "Soil Type",
+            "units": null,
+            "description": "The name of the soil type."
+        },
+        "field_capacity": {
+            "label": "Field Capacity",
+            "units": "in/ft",
+            "description": "The field capacity of the soil, in inches per foot."
+        },
+        "wilting_point": {
+            "label": "Wilting Point",
+            "units": "in/ft",
+            "description": "The wilting point of the soil, in inches per foot."
+        },
+        "awc": {
+            "label": "Available Water Capacity",
+            "units": "in/ft",
+            "description": "The available water capacity of the soil, in inches per foot."
+        },
+        "porosity": {
+            "label": "Porosity",
+            "units": "fraction",
+            "description": "The porosity of the soil, as a fraction."
+        },
+        "frac_sand": {
+            "label": "Fraction of Sand",
+            "units": "fraction",
+            "description": "The fraction of sand in the soil, as a decimal between 0 and 1."
+        },
+        "frac_silt": {
+            "label": "Fraction of Silt",
+            "units": "fraction",
+            "description": "The fraction of silt in the soil, as a decimal between 0 and 1."
+        },
+        "frac_clay": {
+            "label": "Fraction of Clay",
+            "units": "fraction",
+            "description": "The fraction of clay in the soil, as a decimal between 0 and 1."
+        }
+    },
+    "soils": {
+        "coarse_sand": {
+            "label": "Coarse Sand",
+            "field_capacity": 1.2,
+            "wilting_point": 0.6,
+            "awc": 0.7,
+            "porosity": 0.417,
+            "frac_sand": 0.9,
+            "frac_silt": 0.05,
+            "frac_clay": 0.05
+        },
+        "fine_sand": {
+            "label": "Fine Sand",
+            "field_capacity": 1.5,
+            "wilting_point": 0.7,
+            "awc": 0.8,
+            "porosity": 0.457,
+            "frac_sand": 0.9,
+            "frac_silt": 0.05,
+            "frac_clay": 0.05
+        },
+        "loamy_sand": {
+            "label": "Loamy Sand",
+            "field_capacity": 2.2,
+            "wilting_point": 1.2,
+            "awc": 1.0,
+            "porosity": 0.437,
+            "frac_sand": 0.86,
+            "frac_silt": 0.07,
+            "frac_clay": 0.07
+        },
+        "sandy_loam": {
+            "label": "Sandy Loam",
+            "field_capacity": 2.7,
+            "wilting_point": 1.3,
+            "awc": 1.4,
+            "porosity": 0.453,
+            "frac_sand": 0.65,
+            "frac_silt": 0.25,
+            "frac_clay": 0.1
+        },
+        "fine_sandy_loam": {
+            "label": "Fine Sandy Loam",
+            "field_capacity": 3.4,
+            "wilting_point": 1.6,
+            "awc": 1.8,
+            "porosity": 0.473,
+            "frac_sand": 0.6,
+            "frac_silt": 0.3,
+            "frac_clay": 0.1
+        },
+        "sandy_clay_loam": {
+            "label": "Sandy Clay Loam",
+            "field_capacity": 4.0,
+            "wilting_point": 2.0,
+            "awc": 2.0,
+            "porosity": 0.398,
+            "frac_sand": 0.58,
+            "frac_silt": 0.15,
+            "frac_clay": 0.27
+        },
+        "loam": {
+            "label": "Loam",
+            "field_capacity": 4.0,
+            "wilting_point": 1.8,
+            "awc": 2.2,
+            "porosity": 0.463,
+            "frac_sand": 0.4,
+            "frac_silt": 0.4,
+            "frac_clay": 0.2
+        },
+        "silt_loam": {
+            "label": "Silt Loam",
+            "field_capacity": 4.3,
+            "wilting_point": 2.0,
+            "awc": 2.3,
+            "porosity": 0.501,
+            "frac_sand": 0.2,
+            "frac_silt": 0.65,
+            "frac_clay": 0.15
+        },
+        "silty_clay_loam": {
+            "label": "Silty Clay Loam",
+            "field_capacity": 4.6,
+            "wilting_point": 2.8,
+            "awc": 1.8,
+            "porosity": 0.471,
+            "frac_sand": 0.1,
+            "frac_silt": 0.57,
+            "frac_clay": 0.33
+        },
+        "clay_loam": {
+            "label": "Clay Loam",
+            "field_capacity": 4.8,
+            "wilting_point": 3.0,
+            "awc": 1.8,
+            "porosity": 0.464,
+            "frac_sand": 0.32,
+            "frac_silt": 0.33,
+            "frac_clay": 0.35
+        },
+        "silty_clay": {
+            "label": "Silty Clay",
+            "field_capacity": 4.8,
+            "wilting_point": 3.2,
+            "awc": 1.6,
+            "porosity": 0.479,
+            "frac_sand": 0.05,
+            "frac_silt": 0.5,
+            "frac_clay": 0.45
+        },
+        "clay": {
+            "name": "clay",
+            "label": "Clay",
+            "field_capacity": 4.8,
+            "wilting_point": 3.4,
+            "awc": 1.4,
+            "porosity": 0.475,
+            "frac_sand": 0.1,
+            "frac_silt": 0.1,
+            "frac_clay": 0.8
+        },
+        "peat_mucks": {
+            "label": "Peat Mucks",
+            "field_capacity": 5.0,
+            "wilting_point": 2.6,
+            "awc": 2.4,
+            "porosity": 0.88,
+            "frac_sand": null,
+            "frac_silt": null,
+            "frac_clay": null
+        }
+    }
+}

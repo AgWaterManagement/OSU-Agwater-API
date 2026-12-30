@@ -1,0 +1,3576 @@
+{
+  "nodes": [
+    {
+      "id": "4-H_Deschutes_County"
+    },
+    {
+      "id": "Draper_Valley_Farms"
+    },
+    {
+      "id": "Forage_Information_System"
+    },
+    {
+      "id": "Grange_Co-op"
+    },
+    {
+      "id": "IFOAM_North_America"
+    },
+    {
+      "id": "International_Living_Future_Institute"
+    },
+    {
+      "id": "Linn_County_Farm_Bureau"
+    },
+    {
+      "id": "Marion_Ag"
+    },
+    {
+      "id": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "id": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "id": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "id": "Natural_Resources_Conservation"
+    },
+    {
+      "id": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "id": "Northwest_Berry_Foundation"
+    },
+    {
+      "id": "OSU_Extension_Service"
+    },
+    {
+      "id": "Ohio_Farm_Bureau"
+    },
+    {
+      "id": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "id": "Oregon_Organic_Coalition"
+    },
+    {
+      "id": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "id": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "id": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Taste"
+    },
+    {
+      "id": "Oregon_Tilth"
+    },
+    {
+      "id": "Organic_Materials_Review_Institute"
+    },
+    {
+      "id": "Organic_Valley_CALF_Building"
+    },
+    {
+      "id": "Organic_Valley_Creamery"
+    },
+    {
+      "id": "Oshala_Farm"
+    },
+    {
+      "id": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "id": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "id": "Polk_SWCD"
+    },
+    {
+      "id": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Pratum_Co-Op"
+    },
+    {
+      "id": "Rhythm_Seed_Farm"
+    },
+    {
+      "id": "SCBGP"
+    },
+    {
+      "id": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "id": "Suterra_LLC"
+    },
+    {
+      "id": "The_Xerces_Society"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "id": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "id": "Xerces_Society"
+    }
+  ],
+  "links": [
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Draper_Valley_Farms"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "4-H_Deschutes_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Forage_Information_System"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Draper_Valley_Farms",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Grange_Co-op"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Forage_Information_System",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "IFOAM_North_America"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Grange_Co-op",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "International_Living_Future_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "SCBGP"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "IFOAM_North_America",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Linn_County_Farm_Bureau"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "SCBGP"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "International_Living_Future_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Marion_Ag"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Linn_County_Farm_Bureau",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Master_Gardener_Association___Josephine_County"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Marion_Ag",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Master_Gardener_Association___Klamath_County"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Josephine_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Mycorrhizal_Applications,_Inc"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Master_Gardener_Association___Klamath_County",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Natural_Resources_Conservation"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Mycorrhizal_Applications,_Inc",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "North_American_Raspberry_and_Blackberry_Association"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Northwest_Berry_Foundation"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "SCBGP"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "North_American_Raspberry_and_Blackberry_Association",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "OSU_Extension_Service"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Northwest_Berry_Foundation",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Ohio_Farm_Bureau"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "OSU_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Department_of_Agriculture"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Ohio_Farm_Bureau",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Organic_Coalition"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Department_of_Agriculture",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Organic_Hazelnuts"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Organic_Coalition",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Organic_Hazelnuts",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_State_University_(OSU)_Extension_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_Grange_Patrons_of_Husbandry_-_117_Warner",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_(OSU)_Extension_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Taste"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oregon_Tilth"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Taste",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Materials_Review_Institute"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oregon_Tilth",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Organic_Valley_CALF_Building"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Materials_Review_Institute",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Organic_Valley_Creamery"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_CALF_Building",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Oshala_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Organic_Valley_Creamery",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Pacific_NW_Csa_Coalition"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Oshala_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Peaceful_Valley_Farm_and_Garden_Supply"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Pacific_NW_Csa_Coalition",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Polk_SWCD"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Peaceful_Valley_Farm_and_Garden_Supply",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Polk_Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_SWCD",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Pratum_Co-Op"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Polk_Soil_and_Water_Conservation_District",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Pratum_Co-Op",
+      "target": "Rhythm_Seed_Farm"
+    },
+    {
+      "source": "Pratum_Co-Op",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Pratum_Co-Op",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Pratum_Co-Op",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Pratum_Co-Op",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Pratum_Co-Op",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Pratum_Co-Op",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Pratum_Co-Op",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "SCBGP"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Rhythm_Seed_Farm",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Soil_and_Water_Conservation_District"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "SCBGP",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "SCBGP",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "SCBGP",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Suterra_LLC"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Soil_and_Water_Conservation_District",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "The_Xerces_Society"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "Suterra_LLC",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "The_Xerces_Society",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service",
+      "target": "Xerces_Society"
+    },
+    {
+      "source": "USDA_Natural_Resources_Conservation_Service_Oregon_State_Office",
+      "target": "Xerces_Society"
+    }
+  ]
+}

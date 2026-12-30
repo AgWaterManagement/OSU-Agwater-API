@@ -1,0 +1,177 @@
+{
+  "nodes": [
+    {
+      "id": "AgAID_Institute"
+    },
+    {
+      "id": "Agricultural_Research_Foundation"
+    },
+    {
+      "id": "National_Audubon_Society"
+    },
+    {
+      "id": "Native_Fish_Society"
+    },
+    {
+      "id": "Native_Fish_Society_Incorporated"
+    },
+    {
+      "id": "Oregon_Mass_Timber_Coalition"
+    },
+    {
+      "id": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "id": "Oregon_Water_Science_Center"
+    },
+    {
+      "id": "US_Geological_Survey"
+    }
+  ],
+  "links": [
+    {
+      "source": "AgAID_Institute",
+      "target": "Agricultural_Research_Foundation"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Native_Fish_Society"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Native_Fish_Society_Incorporated"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Mass_Timber_Coalition"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "AgAID_Institute",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "National_Audubon_Society"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Native_Fish_Society"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Native_Fish_Society_Incorporated"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Mass_Timber_Coalition"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Agricultural_Research_Foundation",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Native_Fish_Society"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Native_Fish_Society_Incorporated"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Mass_Timber_Coalition"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "National_Audubon_Society",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Native_Fish_Society",
+      "target": "Native_Fish_Society_Incorporated"
+    },
+    {
+      "source": "Native_Fish_Society",
+      "target": "Oregon_Mass_Timber_Coalition"
+    },
+    {
+      "source": "Native_Fish_Society",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Native_Fish_Society",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Native_Fish_Society",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Native_Fish_Society_Incorporated",
+      "target": "Oregon_Mass_Timber_Coalition"
+    },
+    {
+      "source": "Native_Fish_Society_Incorporated",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Native_Fish_Society_Incorporated",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Native_Fish_Society_Incorporated",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Mass_Timber_Coalition",
+      "target": "Oregon_State_University_Crop_and_Soil_Science_Department"
+    },
+    {
+      "source": "Oregon_Mass_Timber_Coalition",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_Mass_Timber_Coalition",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "Oregon_Water_Science_Center"
+    },
+    {
+      "source": "Oregon_State_University_Crop_and_Soil_Science_Department",
+      "target": "US_Geological_Survey"
+    },
+    {
+      "source": "Oregon_Water_Science_Center",
+      "target": "US_Geological_Survey"
+    }
+  ]
+}
